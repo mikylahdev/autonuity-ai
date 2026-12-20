@@ -680,7 +680,7 @@ def b_founder(ctx: Ctx, page: Dict[str, Any], b: Dict[str, Any]) -> str:
                 f'<span class="initials" aria-hidden="true">{esc(f["initials"])}</span>'
                 f'<span class="note">{esc(f["portrait_note"])}</span></div>')
     bio = "".join(f"<p>{ctx.mdi(p)}</p>" for p in f["bio"])
-    draft = chip("Your biography of Dec 16, 2026 · two university names held until you release them", "draft") if ctx.dev else ""
+    draft = chip("Draft biography", "draft") if ctx.dev else ""
     left = (f'<div class="stack">{eyebrow("Founder profile")}<h2 id="founder-title">{esc(f["name"])}</h2>'
             f'<p class="lede">{esc(f["headline"])}</p>{draft}<div class="prose">{bio}</div>'
             f'<ul class="profile-facts">{facts}</ul>'
