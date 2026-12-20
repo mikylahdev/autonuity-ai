@@ -310,14 +310,14 @@ class Bios(unittest.TestCase):
     TEST_BIO = "Alex Example is a fictional founder who exists only for this test of the launch switch and its date."
 
     def test_the_launch_bio_is_on(self) -> None:
-        # The public copy keeps the bio to the founder's role and focus (no education or location details).
+        # The public copy keeps the bio to the founder's role and focus.
         launch = self.bios["launch"]
         self.assertEqual((launch["enabled"], launch["confirmed_on"]), (True, "2026-12-16"))
         self.assertIn("independent AI safety and governance researcher. She teaches", launch["text"])
         # It was shown on the workshop pages only, which were retired on Fri Dec 18, 2026 (Prompt 03): no page shows it.
         self.assertNotIn(launch["text"], " ".join(strip_tags("\n".join(self.ctx.files.values())).split()))
         # The front page and the founder page show the founder's own bio of Thu Dec 17, 2026 in full (its paragraphs and
-        # emphasis are markup once rendered). It has no study sentence.
+        # emphasis are markup once rendered).
         paras = [" ".join(p.replace("**", "").split()) for p in self.bios["home"]["text"].split("\n\n")]
         self.assertEqual(len(paras), 3)
         # The front page's panel moved to /discover/ with everything below the first screen (Dec 18, 2026, evening).
