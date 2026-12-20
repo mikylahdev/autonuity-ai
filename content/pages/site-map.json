@@ -1,0 +1,26 @@
+{
+  "url": "/site-map/",
+  "title": "Site map",
+  "description": "Every page on the AUTONUITY website, grouped as in the menu: learning, resources, research, organizations, community, about us and the legal pages.",
+  "search": {
+    "k": "Page",
+    "w": 1
+  },
+  "crumbs": [
+    [
+      "Site map",
+      null
+    ]
+  ],
+  "hero": {
+    "compact": true,
+    "title": "Site map",
+    "lede": "Every page, grouped as in the menu."
+  },
+  "sections": [
+    {
+      "type": "sitemap",
+      "id": "pages"
+    }
+  ]
+}

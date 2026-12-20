@@ -1,0 +1,300 @@
+{
+  "url": "/about/",
+  "section": "about",
+  "title": "About us",
+  "description": "About AUTONUITY: a vendor-neutral organization for AI literacy, human oversight, research and digital safety. Our mission, philosophy, principles, story, divisions and business model.",
+  "crumbs": [
+    [
+      "About",
+      null
+    ]
+  ],
+  "hero": {
+    "eyebrow": "About us",
+    "title": "Human-led, for AI that can be trusted",
+    "lede": "AUTONUITY is a Toronto-based, vendor-neutral AI education and research organization. Its mission is to close the gap between emerging autonomous technologies and everyday human understanding. Canadian-founded, globally inclusive.",
+    "aside": {
+      "type": "definition",
+      "term": "autonuity",
+      "kind": "noun",
+      "text": "The ability to understand, question and use autonomous technologies thoughtfully."
+    }
+  },
+  "sections": [
+    {
+      "type": "split",
+      "id": "mission",
+      "eyebrow": "Our mission",
+      "title": "Understand. Question. Use thoughtfully.",
+      "text": "**AUTONUITY is a vendor-neutral digital education platform for autonomous intelligence, AI literacy, human oversight and digital safety, grounded in research. Through self-paced programmes and practice, we help people of all ages keep human judgment, critical thinking, ethics, privacy and fraud prevention at the centre.**\n\nAI systems are moving from answering questions to taking actions: sending messages, changing records, making purchases and coordinating with other systems. Each step makes them more useful, and makes it more important that the people responsible for them know how to oversee them.",
+      "aside": {
+        "type": "facts",
+        "items": [
+          {
+            "k": "Founder & CEO",
+            "v": "[Mikylah](/about/founder/)"
+          },
+          {
+            "k": "Research began",
+            "v": "November 2024"
+          },
+          {
+            "k": "Based in",
+            "v": "Toronto, Canada"
+          },
+          {
+            "k": "Primary focus",
+            "v": "A digital learning platform"
+          },
+          {
+            "k": "Philosophy",
+            "v": "AI-first. Platform-first. Global-first."
+          },
+          {
+            "k": "Flagship innovation",
+            "v": "[North Star](/academy/north-star/)"
+          },
+          {
+            "k": "Intended beneficiaries",
+            "v": "Humanity"
+          }
+        ]
+      }
+    },
+    {
+      "type": "definition",
+      "id": "philosophy",
+      "eyebrow": "Our philosophy",
+      "title": "autonuity (noun)",
+      "text": "The ability to understand, question and use autonomous technologies thoughtfully."
+    },
+    {
+      "type": "markdown",
+      "id": "our-name",
+      "title": "What our name means",
+      "md": "In 2026, our founder, **Mikylah**, coined *autonuity* to describe the ability to understand, question and use autonomous technologies thoughtfully.\n\nShe later found a second meaning in the name. **Autonomy** is the freedom to choose. **Continuity** means keeping that freedom as technology changes."
+    },
+    {
+      "type": "cards",
+      "id": "offers",
+      "eyebrow": "What we offer",
+      "title": "One digital platform",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "book",
+          "title": "Academy courses",
+          "text": "Structured lessons on how autonomous AI works and is used.",
+          "href": "/academy/start/",
+          "cta": "Start learning",
+          "chip": "Draft curriculum",
+          "chip_kind": "draft"
+        },
+        {
+          "icon": "spark",
+          "title": "Mentor",
+          "text": "A learning guide that will answer your questions with sources and checks. It isn’t open yet: hear when it opens.",
+          "href": "/mentor/",
+          "cta": "About Mentor",
+          "chip": "Not open yet",
+          "chip_kind": "plan"
+        },
+        {
+          "icon": "check",
+          "title": "Free scam check",
+          "text": "Five everyday situations to practise pausing and checking, with no email or account.",
+          "href": "/check/",
+          "cta": "Try the free check"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "id": "gap",
+      "band": true,
+      "chart": false,
+      "impact": false,
+      "actions": [
+        {
+          "label": "See the full picture",
+          "href": "/discover/#gap",
+          "kind": "ghost"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "simplest",
+      "eyebrow": "In its simplest form",
+      "title": "One problem, one solution, one mission",
+      "columns": 4,
+      "items": [
+        {
+          "title": "One problem.",
+          "text": "The human preparedness gap."
+        },
+        {
+          "title": "One flagship solution.",
+          "text": "North Star.",
+          "href": "/academy/north-star/",
+          "cta": "About North Star"
+        },
+        {
+          "title": "One mission.",
+          "text": "Accessible education on autonomous AI and emerging technologies."
+        },
+        {
+          "title": "One beneficiary.",
+          "text": "Humanity."
+        }
+      ]
+    },
+    {
+      "type": "statement",
+      "band": true,
+      "eyebrow": "Our signature statement",
+      "attribution": "The principles behind every decision",
+      "principles": true
+    },
+    {
+      "type": "split",
+      "id": "founder",
+      "eyebrow": "Our founder",
+      "title": "Mikylah",
+      "text": "Mikylah began using generative AI daily in November 2022. In 2023, she started examining algorithmic bias, system limitations, and ethical risks. In November 2024, she began dedicated independent research into AI safety, governance, and human oversight. Two years of independent research culminated in the public launch of **AUTONUITY™** in January 2027.\n\n Through self-paced courses at autonuity.ai, Mikylah helps people understand AI and autonomous systems so they can question them and use them thoughtfully.\n\nA resident checks a call that sounds like family. A student verifies a source. A team decides when to stop an automated action. Each lesson puts human judgment at the centre.",
+      "actions": [
+        {
+          "label": "Meet the founder",
+          "href": "/about/founder/",
+          "kind": "ghost"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "story",
+      "band": true,
+      "eyebrow": "Our story",
+      "title": "How AUTONUITY came to fruition",
+      "text": "In Mikylah's own words.\n\nThe founder's account, lightly edited for grammar. Dedicated independent research began in November 2024, and AUTONUITY launches publicly in January 2027.",
+      "actions": [
+        {
+          "label": "Meet the founder",
+          "href": "/about/founder/",
+          "kind": "ghost"
+        }
+      ],
+      "source": "site.founder.timeline"
+    },
+    {
+      "type": "divisions",
+      "id": "divisions",
+      "eyebrow": "Five divisions",
+      "title": "Our organizational ecosystem",
+      "intro": "Research informs education. Technology enables access. Community enables scale. Each division opens when it is ready to deliver real value."
+    },
+    {
+      "type": "split",
+      "band": true,
+      "eyebrow": "Our logo",
+      "title": "The North Star",
+      "text": "The four points of the star stand for our founding principles: Ethics, Integrity, Innovation and Humanity. The compass ring stands for global interconnectedness and direction, and the luminous centre for humanity guiding intelligent systems.",
+      "aside": {
+        "type": "symbol"
+      },
+      "reverse": true
+    },
+    {
+      "type": "cards",
+      "eyebrow": "How we work",
+      "title": "What you can expect from us",
+      "columns": 4,
+      "items": [
+        {
+          "icon": "users",
+          "title": "Human-led",
+          "text": "AI helps with our work; people make every decision that leaves the building.",
+          "href": "/about/ai-transparency/"
+        },
+        {
+          "icon": "check",
+          "title": "Evidence-labelled",
+          "text": "Every output says what kind of evidence it is.",
+          "href": "/about/editorial-standards/"
+        },
+        {
+          "icon": "scale",
+          "title": "Independent",
+          "text": "We disclose funding and partnership relationships, and protect our findings from them."
+        },
+        {
+          "icon": "book",
+          "title": {
+            "if_commerce": "Open to everyone",
+            "else": "Open to everyone"
+          },
+          "text": {
+            "if_commerce": "Anyone may enrol in any programme, with subsidized and sponsored places for those who need them. The North Star simulator and our public resources open straight away, with no account.",
+            "else": "North Star and our core public education open straight away, with no account."
+          },
+          "href": "/academy/"
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "id": "funding",
+      "band": true,
+      "eyebrow": "How we are funded",
+      "title": {
+        "if_commerce": "Essential ethical AI education, within reach",
+        "else": "Essential ethical AI education, freely available"
+      },
+      "text": {
+        "if_commerce": "We plan to fund the work through AUTONUITY Academy: each programme begins with enrolment, a one-time fee, and schools, organizations and sponsors can pay for places. Subsidized and sponsored places keep every programme within reach, and the North Star simulator and our public resources cost learners nothing.\n\nWe are not a charity, so we do not accept donations. Payments to AUTONUITY Academy, for enrolment or sponsored places, are not donations.",
+        "else": "North Star and our core public education cost learners nothing. Any paid course will show its price before anyone signs up.\n\nWe are not a charity, so we do not accept donations, and nothing on this site takes a payment yet."
+      },
+      "actions": [
+        {
+          "label": "Partner with us",
+          "href": "/community/partnerships/",
+          "kind": "ghost"
+        }
+      ],
+      "aside": {
+        "type": "ticks",
+        "title": "What will not change",
+        "items": [
+          {
+            "if_commerce": "One-time programme enrolment with lifetime access. No recurring payment required",
+            "else": "Free for learners: no fees, subscriptions or course sales"
+          },
+          "Every funding relationship disclosed",
+          "Funders never decide our findings",
+          "Impact reported only when it is verified"
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "title": "Meet the founder, or say hello",
+      "actions": [
+        {
+          "label": "Meet the founder",
+          "href": "/about/founder/"
+        },
+        {
+          "label": "Our impact",
+          "href": "/about/impact/",
+          "kind": "ghost"
+        },
+        {
+          "label": "Contact us",
+          "href": "/contact/",
+          "icon": "mail",
+          "kind": "ghost"
+        }
+      ]
+    }
+  ]
+}

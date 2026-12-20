@@ -1,0 +1,160 @@
+{
+  "format": "autonuity-pricing/1",
+  "version": "2026-12-16.1",
+  "effective_from": "2026-12-16",
+  "source": "Sample data for the test-mode prototype. Every amount is a proposed test value, not a published price.",
+  "commerce": "test",
+  "commerce_note": "off: no fees. test: sandbox payments only, on a local machine; a production build is refused. live: real payments, only with the owner's explicit go-live approval.",
+  "currency": "cad",
+  "currency_label": "Canadian dollars",
+  "fee_type": "one-time programme fee, not a subscription",
+  "individual": [
+    {
+      "id": "standard",
+      "label": "Standard enrolment",
+      "who": "Adults, postsecondary students, children and youth",
+      "amount": 3500,
+      "approval": "none",
+      "usd_reference": 2500
+    },
+    {
+      "id": "subsidized",
+      "label": "Subsidized enrolment",
+      "who": "Eligible learners, including eligible homeschool families",
+      "amount": 500,
+      "approval": "owner"
+    },
+    {
+      "id": "sponsored",
+      "label": "Sponsored enrolment",
+      "who": "Learners with a sponsored place",
+      "amount": 0,
+      "approval": "code-or-owner"
+    }
+  ],
+  "free": [
+    "Public research and educational resources"
+  ],
+  "included": [
+    "Full programme access: every lesson and activity, with progress saved on the learner key, and the programme's own final task and checks",
+    "The digital certificate, at no additional cost, issued only when the programme's conditions are met"
+  ],
+  "terms": {
+    "access": {
+      "status": "proposed",
+      "text": "A place has no end date. Under the proposed retention rule, a learner key that isn't used for 2 years is deleted with its progress, and certificates stay verifiable by their ID. This rule is waiting for privacy review."
+    },
+    "refunds": {
+      "status": "pending",
+      "text": "The refund policy hasn't been decided yet. It will be shown here before any real payment can be made."
+    },
+    "tax": {
+      "status": "pending",
+      "text": "Whether any sales tax applies hasn't been decided yet. No tax is added in this test version."
+    },
+    "support": {
+      "status": "pending",
+      "text": "Questions about a payment: hello@autonuity.ai. This address is still being set up."
+    }
+  },
+  "institutional": {
+    "tiers": [
+      {
+        "students": 25,
+        "per_student": 1500
+      },
+      {
+        "students": 100,
+        "per_student": 1000
+      },
+      {
+        "students": 500,
+        "per_student": 750
+      },
+      {
+        "students": 1000,
+        "per_student": 500
+      },
+      {
+        "students": 5000,
+        "per_student": 400
+      }
+    ],
+    "other_quantities": "quote",
+    "applies_to": "school",
+    "applies_to_note": "The tier rates are for schools (kindergarten to grade 12) only, and only once a person has checked the school's eligibility. Companies, retirement homes, colleges and universities, libraries, public institutions, community organizations and any other institution get a written quotation, unless the founder approves a rate for that kind of institution.",
+    "benchmark": true,
+    "max_students": 100000,
+    "payment": "stripe-invoice",
+    "days_until_due": 30,
+    "confirmation": {
+      "status": "pending",
+      "tiers": [
+        5000
+      ],
+      "note": "Sample tier: unconfirmed."
+    },
+    "currency": "usd",
+    "currency_label": "US dollars"
+  },
+  "sponsorship": {
+    "per_learner": 500,
+    "benchmark": true,
+    "max_learners": 100000,
+    "payment": [
+      "bank",
+      "wise",
+      "stripe-invoice"
+    ],
+    "currency": "usd",
+    "currency_label": "US dollars"
+  },
+  "not_offered": {
+    "advanced_professional": {
+      "status": "proposed",
+      "amount": 4900,
+      "checkout": false,
+      "condition": "Only if a distinct advanced offer is defined and ready: 49 US dollars in total before any tax, with no extra 25 US dollar fee. The current North Star Professional programme keeps its 25 US dollar fee and its name."
+    },
+    "corporate_per_employee": {
+      "status": "proposed",
+      "amount": 9900,
+      "checkout": false,
+      "condition": "Only once the training and the employer reporting are ready: 99 US dollars per employee, so 990 US dollars for ten employees before any tax. Until then a company asks for a quotation."
+    }
+  },
+  "channels": [
+    {
+      "use": "Individual Academy enrolments",
+      "provider": "Stripe Checkout (primary); PayPal Business (alternative)"
+    },
+    {
+      "use": "School enrolments",
+      "provider": "Stripe Invoicing"
+    },
+    {
+      "use": "Corporate training",
+      "provider": "Stripe Invoicing"
+    },
+    {
+      "use": "Corporate sponsorships",
+      "provider": "Bank transfer or Wise Business"
+    }
+  ],
+  "limits": {
+    "checkout_minutes": 60,
+    "application_days": 30,
+    "code_days": 180,
+    "max_learners_per_key": 6
+  },
+  "readiness": {
+    "delivery_costs": false,
+    "provider_fees": false,
+    "settlement_and_exchange": false,
+    "taxes": false,
+    "refund_policy": false,
+    "chargebacks": false,
+    "parental_consent_and_privacy": false,
+    "sponsored_access_eligibility": false
+  }
+}

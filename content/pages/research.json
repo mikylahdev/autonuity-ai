@@ -1,0 +1,147 @@
+{
+  "url": "/research/",
+  "section": "research",
+  "title": "Research",
+  "og": "research",
+  "description": "How can organizations trust autonomous AI agents to act responsibly when people cannot supervise every decision? Our research areas, projects and evidence labels.",
+  "crumbs": [
+    [
+      "Research",
+      null
+    ]
+  ],
+  "search": {
+    "g": [
+      "research",
+      "oversight",
+      "agents"
+    ]
+  },
+  "hero": {
+    "eyebrow": "Research",
+    "title": "Can we trust AI agents we can't supervise?",
+    "lede": "Our research asks how organizations can trust autonomous AI agents to act responsibly when people cannot supervise every decision. We are at the beginning, and we will show our work as it develops.",
+    "actions": [
+      {
+        "label": "Research areas",
+        "href": "/research/areas/"
+      }
+    ],
+    "aside": {
+      "type": "facts",
+      "title": "Where things stand",
+      "items": [
+        {
+          "k": "Stage",
+          "v": "Research programme in formation"
+        },
+        {
+          "k": "Publications",
+          "v": "None yet ([why](/research/publications/))"
+        },
+        {
+          "k": "First outputs",
+          "v": "Research notes, published after review"
+        },
+        {
+          "k": "Ethics",
+          "v": "No studies with human participants until an ethics review process is in place"
+        }
+      ]
+    },
+    "treatment": "ridge"
+  },
+  "sections": [
+    {
+      "type": "markdown",
+      "id": "why-autonuity",
+      "eyebrow": "A short founding essay",
+      "title": "Why we needed the word autonuity",
+      "md": "Imagine an AI assistant drafts an email for you. You like what it says. Then you notice it has attached a private document and chosen the wrong recipient.\n\nWhat did you ask the assistant to do? What did it decide on its own? Knowing the difference lets you keep the draft, remove the file and choose the right recipient. That’s *autonuity* in practice."
+    },
+    {
+      "type": "areas",
+      "id": "areas",
+      "map": true,
+      "eyebrow": "Research areas",
+      "title": "Six areas, one question",
+      "intro": "Each area looks at a different part of what it takes to trust a system that acts on its own.",
+      "link": {
+        "href": "/research/areas/",
+        "label": "Questions in each area"
+      }
+    },
+    {
+      "type": "split",
+      "band": true,
+      "eyebrow": "Honest by default",
+      "title": "What you will, and won't, find here",
+      "text": "We are a new organization. We have not published research yet, and we will not pretend otherwise. When we do publish, each output will carry a label that tells you exactly what it is, from peer-reviewed paper to internal experiment.\n\nWe would rather show a small amount of careful work than a large amount of confident claims.",
+      "aside": {
+        "type": "ticks",
+        "title": "Our commitments",
+        "items": [
+          "State methods and limitations alongside every finding",
+          "Report results that disappoint us, not only the ones that please us",
+          "Never present a preprint or an experiment as peer-reviewed",
+          "Disclose funding, partners and conflicts of interest",
+          "Correct mistakes openly, with the date of the correction"
+        ]
+      }
+    },
+    {
+      "type": "evidence",
+      "id": "labels",
+      "eyebrow": "Evidence labels",
+      "title": "How to read our evidence",
+      "intro": "Every research output, resource and article carries one of these labels.",
+      "only": [
+        "peer-reviewed",
+        "preprint",
+        "technical-report",
+        "working-paper",
+        "internal-experiment",
+        "commentary"
+      ]
+    },
+    {
+      "type": "cards",
+      "eyebrow": "Explore",
+      "title": "Inside the research division",
+      "columns": 4,
+      "items": [
+        {
+          "icon": "layers",
+          "title": "Projects",
+          "href": "/research/projects/",
+          "text": "What we plan to study first, and the real status of each."
+        },
+        {
+          "icon": "book",
+          "title": "Publications & reports",
+          "href": "/research/publications/",
+          "text": "Papers, reports and working papers, clearly labelled."
+        },
+        {
+          "icon": "scale",
+          "title": "Methodology",
+          "href": "/research/methodology/",
+          "text": "How we design, run and report our research."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Follow our research",
+      "title": "Want to hear what we find?",
+      "text": "What our research finds goes into our programmes as teaching material. The newsletter shares research notes as they are published.",
+      "actions": [
+        {
+          "label": "Join the newsletter",
+          "href": "/community/newsletter/",
+          "icon": "mail"
+        }
+      ]
+    }
+  ]
+}

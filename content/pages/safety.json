@@ -1,0 +1,101 @@
+{
+  "url": "/safety/",
+  "section": "safety",
+  "search": {
+    "k": "Page",
+    "w": 2
+  },
+  "title": "Safety",
+  "search_title": "Safety at AUTONUITY",
+  "description": "How AUTONUITY keeps learning safe: education only, fictional practice, nothing sent to an AI service without permission, adults first, honest labels and a person who reads every concern.",
+  "hero": {
+    "compact": true,
+    "eyebrow": "Safety",
+    "title": "Learning safely",
+    "lede": "What our tools do, what they never do, and how to reach us about a concern."
+  },
+  "sections": [
+    {
+      "type": "cards",
+      "id": "commitments",
+      "eyebrow": "How we work",
+      "title": "Six commitments",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "book-open",
+          "title": "Education only",
+          "text": "Our checks and simulations teach. They don’t scan your messages, calls, accounts or devices, and they can’t tell you whether something real is a scam."
+        },
+        {
+          "icon": "play",
+          "title": "Fictional practice",
+          "text": "Every scenario uses fictional names, voices and details. Never type real banking details, passwords or codes into an exercise."
+        },
+        {
+          "icon": "lock",
+          "title": "Nothing sent without permission",
+          "text": "Mentor isn’t open yet, so nothing you type for it leaves your device. When it opens, it will explain how it works before you ask anything."
+        },
+        {
+          "icon": "user",
+          "title": "Adults first",
+          "text": "Mentor will open to adults first. Learners under 18 join only with a parent, guardian or educator, and never give an email address."
+        },
+        {
+          "icon": "eye",
+          "title": "Honest labels",
+          "text": "Anything that isn’t ready says so: Not open yet, Coming, Proposed or Draft."
+        },
+        {
+          "icon": "scale",
+          "title": "Independent teaching",
+          "text": "Sponsors and partners never shape what we teach or publish."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "details",
+      "band": true,
+      "eyebrow": "The details",
+      "title": "Read more",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "lock",
+          "title": "Privacy notice",
+          "text": "What we collect, why, and how long we keep it.",
+          "href": "/privacy/",
+          "cta": "Read the privacy notice"
+        },
+        {
+          "icon": "cpu",
+          "title": "How we use AI",
+          "text": "Where AI is used in our work, and the limits we set on it.",
+          "href": "/about/ai-transparency/",
+          "cta": "Read how we use AI"
+        },
+        {
+          "icon": "check",
+          "title": "Accessibility",
+          "text": "What works today, what still needs work, and how to tell us about a barrier.",
+          "href": "/accessibility/",
+          "cta": "Read the statement"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "id": "concern",
+      "title": "Raise a concern",
+      "text": "If something on this site worries you, or you think a lesson is wrong or unsafe, tell us. A person reads every message.",
+      "actions": [
+        {
+          "label": "Contact us",
+          "href": "/contact/"
+        }
+      ]
+    }
+  ]
+}

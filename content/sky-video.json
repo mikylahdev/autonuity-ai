@@ -1,0 +1,64 @@
+{
+  "fps": 30,
+  "frames": 660,
+  "source": "Autonuity_Midnight_Calm.mp4",
+  "source_sha256": "17bf1e29b2a02c750d46f52c6f5c7df039514683bfde023fdf27ff02364e0fed",
+  "stills": {
+    "desktop": {
+      "height": 1000,
+      "width": 1600,
+      "widths": [
+        960,
+        1280,
+        1600
+      ]
+    },
+    "mobile": {
+      "height": 1600,
+      "width": 758,
+      "widths": [
+        430,
+        645,
+        758
+      ]
+    }
+  },
+  "videos": [
+    {
+      "bytes": 2119501,
+      "height": 1140,
+      "kbps": 750,
+      "media": "(max-aspect-ratio: 4/5)",
+      "src": "/static/video/midnight-calm-portrait-hevc.mp4",
+      "type": "video/mp4; codecs=\"hvc1.1.6.L93.B0\"",
+      "width": 540
+    },
+    {
+      "bytes": 3026025,
+      "height": 1140,
+      "kbps": 1100,
+      "media": "(max-aspect-ratio: 4/5)",
+      "src": "/static/video/midnight-calm-portrait.mp4",
+      "type": "video/mp4; codecs=\"avc1.64001F\"",
+      "width": 540
+    },
+    {
+      "bytes": 6145158,
+      "height": 1200,
+      "kbps": 2200,
+      "media": "",
+      "src": "/static/video/midnight-calm-landscape-hevc.mp4",
+      "type": "video/mp4; codecs=\"hvc1.1.6.L150.B0\"",
+      "width": 1920
+    },
+    {
+      "bytes": 8252789,
+      "height": 1200,
+      "kbps": 3000,
+      "media": "",
+      "src": "/static/video/midnight-calm-landscape.mp4",
+      "type": "video/mp4; codecs=\"avc1.640032\"",
+      "width": 1920
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "url": "/resources/glossary/",
+  "reading": true,
+  "section": "resources",
+  "title": "Glossary",
+  "search_title": "Glossary of AI and agentic AI terms",
+  "description": "Plain-language definitions of the key terms in AI and agentic AI, from approval gates to prompt injection.",
+  "crumbs": [
+    [
+      "Resources",
+      "/resources/"
+    ],
+    [
+      "Glossary",
+      null
+    ]
+  ],
+  "search": {
+    "k": "Glossary",
+    "w": 3
+  },
+  "hero": {
+    "eyebrow": "Resources",
+    "title": "Glossary",
+    "lede": "Plain-language definitions of the terms you will meet in AI and agentic AI. Where a definition draws on a published source, we say which."
+  },
+  "sections": [
+    {
+      "type": "glossary"
+    },
+    {
+      "type": "cta",
+      "title": "Missing a term?",
+      "actions": [
+        {
+          "label": "Suggest a term",
+          "href": "/community/contribute/?type=resource"
+        }
+      ]
+    }
+  ]
+}

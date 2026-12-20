@@ -1,0 +1,179 @@
+{
+  "url": "/academy/institutions/",
+  "section": "academy",
+  "title": "For institutions",
+  "search_title": "Resources for institutions",
+  "description": {
+    "if_commerce": "Courses on autonomous AI and emerging technologies for schools, universities and colleges, public libraries, community organizations, educators, public institutions and employers, built around North Star: per-student rates for institutional enrolment, quotations for other numbers and sponsored places.",
+    "else": "Courses on autonomous AI and emerging technologies for schools, universities and colleges, public libraries, community organizations, educators, public institutions, employers and partners, built around North Star."
+  },
+  "crumbs": [
+    [
+      "Academy",
+      "/academy/"
+    ],
+    [
+      "For institutions",
+      null
+    ]
+  ],
+  "search": {
+    "k": "Academy",
+    "w": 3
+  },
+  "scripts": [
+    {
+      "if_commerce": "module:/static/js/academy-pay.js",
+      "else": null
+    }
+  ],
+  "hero": {
+    "eyebrow": "Enterprise · Licensed digital access",
+    "title": {
+      "if_commerce": "Education through the institutions people trust",
+      "else": "Free education, through the institutions people trust"
+    },
+    "lede": {
+      "if_commerce": "Schools, universities, libraries, community organizations, public institutions and employers reach far more people than we could alone. Schools pay from {{price.institution_to}} down to {{price.institution_from}} per student, by size, once we have checked their eligibility. Every other institution receives a written quotation, and sponsors can fund places for underserved students, schools and communities.",
+      "else": "Schools, universities, libraries, community organizations, public institutions and employers reach far more people than we could alone. We are preparing resources so that each can bring North Star and our core education to its own people."
+    },
+    "actions": [
+      {
+        "requires_commerce": true,
+        "label": "Request institutional enrolment",
+        "href": "#enrolment"
+      },
+      {
+        "requires_commerce": true,
+        "label": "Sponsor learners",
+        "href": "/academy/sponsor/",
+        "kind": "ghost"
+      },
+      {
+        "label": "Staff portal",
+        "href": "/academy/institutions/portal/",
+        "kind": "ghost"
+      },
+      {
+        "without_commerce": true,
+        "label": "Start a conversation",
+        "href": "/community/partnerships/?interest=education#form-partnerships"
+      },
+      {
+        "without_commerce": true,
+        "label": "About North Star",
+        "href": "/academy/north-star/",
+        "kind": "ghost"
+      }
+    ],
+    "treatment": "horizon"
+  },
+  "sections": [
+    {
+      "type": "audiences",
+      "id": "audiences",
+      "eyebrow": "Choose your setting",
+      "title": "Resources for your institution",
+      "intro": "Each page says what is available now, what is in preparation and how to start."
+    },
+    {
+      "type": "split",
+      "id": "how",
+      "band": true,
+      "eyebrow": "How it works",
+      "title": {
+        "if_commerce": "North Star: curriculum · simulator · facilitator toolkit",
+        "else": "North Star: curriculum · simulator · facilitator toolkit"
+      },
+      "text": {
+        "if_commerce": "Institutions bring the learners and the setting; we provide the curriculum, the simulator and the guidance to run it. Each learner place opens the full programme, with saved progress, the assessments and the certificate.\n\n**Global educational reach.** Canada as our starting point. Humanity as our beneficiary.",
+        "else": "Institutions bring the learners and the setting; we provide the curriculum, the simulator and the guidance to run it.\n\n**Global educational reach.** Canada as our starting point. Humanity as our beneficiary."
+      },
+      "aside": {
+        "type": "ticks",
+        "title": "What stays true everywhere",
+        "items": [
+          {
+            "if_commerce": "Programme guides and the simulator open to everyone",
+            "else": "Core education is free for learners and institutions"
+          },
+          {
+            "if_commerce": "Learners use keys and codes, never names or email addresses",
+            "else": "No account is needed to use North Star"
+          },
+          {
+            "if_commerce": "One-time programme enrolment per learner place, with lifetime access. No recurring payment required",
+            "else": "Nothing is sold through these pages"
+          },
+          {
+            "if_commerce": "Every learner gets the same programme, whatever pays for the place",
+            "else": null
+          },
+          "Results are reported only when they are verified"
+        ]
+      }
+    },
+    {
+      "type": "academy-classroom",
+      "id": "classroom",
+      "eyebrow": "Classroom use",
+      "title": "Teaching a group with AUTONUITY Academy"
+    },
+    {
+      "requires_commerce": true,
+      "type": "pricing-institutional",
+      "id": "enrolment",
+      "band": true,
+      "eyebrow": "Institutional enrolment",
+      "title": "Per-student rates for schools and organizations",
+      "intro": "For school enrolment and corporate training: a one-time fee per learner place, invoiced through Stripe and payable online within 30 days. These rates are planning benchmarks, subject to validation, and any other number of students is priced in a quotation."
+    },
+    {
+      "requires_commerce": true,
+      "type": "pricing-mode",
+      "id": "test-mode"
+    },
+    {
+      "requires_commerce": true,
+      "type": "academy-app",
+      "app": "institution-request",
+      "id": "request",
+      "label": "Request institutional enrolment"
+    },
+    {
+      "requires_commerce": true,
+      "type": "split",
+      "id": "sponsored-places",
+      "eyebrow": "Sponsored places",
+      "title": "Places funded by sponsors, for schools and communities that need them",
+      "text": "Through AUTONUITY Access, individuals, companies, foundations and philanthropic organizations can fund places for underserved students, schools and communities. A sponsored place is free to the learner and the school, and gives exactly the same programme.",
+      "actions": [
+        {
+          "label": "Sponsor learners",
+          "href": "/academy/sponsor/"
+        }
+      ]
+    },
+    {
+      "type": "notice",
+      "kind": "info",
+      "text": "No institutional partnerships are confirmed yet. When one is, it will be listed here with the institution's agreement."
+    },
+    {
+      "type": "cta",
+      "title": "Start a conversation",
+      "text": "Tell us about your setting and what your people need. We reply personally.",
+      "actions": [
+        {
+          "label": "Start a conversation",
+          "href": "/community/partnerships/?interest=education#form-partnerships"
+        },
+        {
+          "label": "Try North Star",
+          "href": "/academy/north-star/simulator/",
+          "kind": "ghost"
+        }
+      ]
+    }
+  ]
+}

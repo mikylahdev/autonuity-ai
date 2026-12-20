@@ -1,0 +1,68 @@
+{
+  "agent_loop": {
+    "eyebrow": "Interactive guide",
+    "title": "How an AI agent works, and where people stay in control",
+    "intro": "Agents work in a loop: they decide on a step, take it, look at the result and decide again. Select each part to see what happens, and where a person keeps control.",
+    "chips": [
+      "Educational",
+      "Simplified model"
+    ],
+    "tabs_label": "Parts of the agent loop",
+    "stages_label": "The loop",
+    "checks_label": "Human oversight",
+    "gate_label": "Approval",
+    "core_title": "Person in charge",
+    "core_text": "Sets limits · approves · can stop",
+    "stages": [
+      {
+        "id": "goal",
+        "n": "01",
+        "title": "Goal",
+        "kicker": "Step 01 · A person sets it",
+        "text": "A person gives the agent a goal and sets its limits: which tools and data it may use, what it must never do and when it has to ask first. The agent keeps checking its progress against that goal."
+      },
+      {
+        "id": "decide",
+        "n": "02",
+        "title": "Decide",
+        "kicker": "Step 02 · The agent reasons",
+        "text": "The agent works out what to do next. A language model reasons about the goal and what it knows so far, then chooses a step, such as searching, drafting or calling a tool."
+      },
+      {
+        "id": "act",
+        "n": "03",
+        "title": "Act",
+        "kicker": "Step 03 · The agent uses a tool",
+        "text": "The agent takes the step with a tool: it might search the web, write a file, update a record or send a message. This is where its actions start to have real consequences."
+      },
+      {
+        "id": "observe",
+        "n": "04",
+        "title": "Observe",
+        "kicker": "Step 04 · The agent checks the result",
+        "text": "The agent looks at what happened, such as a search result, an error or a reply, and goes back to deciding. The loop repeats until the goal is met, a limit is reached or a person stops it."
+      }
+    ],
+    "checks": [
+      {
+        "id": "approval",
+        "title": "Approval gate",
+        "kicker": "Human oversight · before consequential actions",
+        "text": "Before anything consequential, meaning external, costly or irreversible, the agent pauses and waits for a person's explicit yes. In the diagram, the signal waits at the gate."
+      },
+      {
+        "id": "records",
+        "title": "Activity records",
+        "kicker": "Human oversight · after the fact",
+        "text": "Every step leaves a record of what the agent did, with which tool and why. Records let people review decisions, spot problems and learn from incidents."
+      },
+      {
+        "id": "stop",
+        "title": "Pause or stop",
+        "kicker": "Human oversight · at any time",
+        "text": "A person can pause the agent, stop it or take over at any point. Well-designed systems make this easy, and make sure that stopping really works."
+      }
+    ],
+    "note": "A simplified teaching model: real agents differ in how they plan, which tools they use and how they are overseen. Learn more in [What is agentic AI?](/resources/what-is-agentic-ai/) and our [human oversight checklist](/resources/human-oversight-checklist/)."
+  }
+}

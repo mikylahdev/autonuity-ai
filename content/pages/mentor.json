@@ -1,0 +1,177 @@
+{
+  "url": "/mentor/",
+  "section": "academy",
+  "search": {
+    "k": "Academy",
+    "w": 3
+  },
+  "title": "Mentor",
+  "search_title": "AUTONUITY Mentor",
+  "description": "AUTONUITY Mentor will answer questions about autonomous technology with sources and checks. It isn’t open yet: your question stays on your device, and you can hear when it opens.",
+  "crumbs": [
+    [
+      "Programmes",
+      "/academy/"
+    ],
+    [
+      "Mentor",
+      null
+    ]
+  ],
+  "scripts": [
+    "module:/static/js/mentor.js",
+    "module:/static/js/mentor-allowance.js"
+  ],
+  "hero": {
+    "compact": true,
+    "eyebrow": "AUTONUITY Mentor",
+    "title": "Mentor isn’t open yet",
+    "lede": "Mentor will be AUTONUITY’s learning guide: ask about autonomous technology and get a clear explanation, with sources and a way to check it. Until it opens, nothing you type is sent to an AI service.",
+    "chips": [
+      {
+        "text": "Not open yet",
+        "kind": "plan"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "mentor",
+      "id": "question",
+      "eyebrow": "Your question",
+      "title": "Find related pages while you wait",
+      "intro": "We look for pages on this site that match your words. It’s a search of our library, not an answer from Mentor.",
+      "label": "Your question",
+      "note": "It stays in this browser tab and is removed when you close it. It is never sent to us or to an AI service.",
+      "submit": "Find related pages",
+      "clear": "Clear from this device",
+      "nojs": "Turn on JavaScript to look for related pages, or browse the [resource library](/resources/).",
+      "messages": {
+        "empty": "Type a question first.",
+        "cleared": "Your question was removed from this device.",
+        "looking": "Looking through our library…",
+        "offline": "The library couldn’t be reached. Check your connection and try again.",
+        "found": "{n} related pages found.",
+        "none": "No page matched your words. Try the resource library or the glossary.",
+        "heading": "Pages from our library",
+        "disclaimer": "Matched on your words by a site search. This isn’t an answer from Mentor."
+      },
+      "allowance": {
+        "live_title": "Ask Mentor",
+        "signin": "Sign in to ask Mentor. Free accounts get 15 responses a month, with no card.",
+        "signin_link": "Sign in or get started",
+        "age": "I am 18 or older",
+        "start": "Start using Mentor",
+        "age_needed": "Please confirm you are 18 or older.",
+        "label": "Your question for Mentor",
+        "submit": "Ask Mentor",
+        "asking": "Mentor is thinking…",
+        "remaining": "{n} free Mentor responses remaining",
+        "remaining_one": "1 free Mentor response remaining",
+        "exhausted": "You’ve used your {total} free Mentor responses for this month.",
+        "renews": "Your free allowance renews on {date}.",
+        "keeps": "You can still use free learning and keep your saved progress:",
+        "continue": "Continue free learning",
+        "continue_href": "/check/",
+        "upgrade": "Upgrade to Individual: {price}",
+        "terms": "Individual costs {price}, billed monthly until you cancel. It includes {allowance} Mentor responses each month. You can cancel at any time from your account; access continues to the end of the month you paid for.",
+        "terms_test": "Test mode: no real payment is taken.",
+        "confirm": "Continue to secure checkout",
+        "cancel": "Not now",
+        "no_upgrade": "Paid plans aren’t available yet.",
+        "invite": "Want to keep going? Individual, at {price} (Canadian dollars), will include a higher monthly Mentor allowance. Paid plans open soon.",
+        "invite_link": "Compare the plans",
+        "invite_href": "/pricing/#plans",
+        "not_counted": "Not counted against your allowance.",
+        "incomplete": "This answer was interrupted. It wasn’t counted; you can ask again.",
+        "refused": "Mentor can’t help with that request. It wasn’t counted.",
+        "error": "Something went wrong. Nothing was counted.",
+        "answer_heading": "Mentor’s answer",
+        "plan_link": "Your plan and usage",
+        "plan_href": "/account/plan/",
+        "live_hero_title": "Ask Mentor",
+        "live_hero_lede": "AUTONUITY’s learning guide. Ask about AI and autonomous technology, then keep the conversation going with follow-up questions.",
+        "hide_when_live": "waitlist,how-it-will-work",
+        "ai_note": "Mentor’s answers come from Anthropic’s Claude AI, so your question and this conversation are sent to Anthropic to be answered. AUTONUITY keeps only counts, never your words. Please don’t include private details. Mentor can make mistakes: check anything important with a trusted source.",
+        "log_label": "Your conversation with Mentor",
+        "you": "You",
+        "mentor": "Mentor",
+        "follow_label": "Ask a follow-up question",
+        "follow_ups": "You could ask next:",
+        "again": "Explain it another way",
+        "new_convo": "New conversation",
+        "cleared": "Started a new conversation. The earlier one was removed from this device.",
+        "empty": "Type a question first.",
+        "level_label": "Explain it for someone",
+        "level_any": "who wants a clear answer",
+        "level_new": "new to AI",
+        "level_some": "with some experience",
+        "level_confident": "confident with technology"
+      }
+    },
+    {
+      "type": "form",
+      "id": "waitlist",
+      "form": "mentor",
+      "band": true,
+      "eyebrow": "Waitlist",
+      "title": "One email when Mentor opens",
+      "text": "We’ll write when Mentor opens. Your question is never sent with your address, and you can unsubscribe at any time."
+    },
+    {
+      "type": "cards",
+      "id": "how-it-will-work",
+      "eyebrow": "Before it opens",
+      "title": "What Mentor is designed to do",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "book-open",
+          "title": "Teach, with sources",
+          "text": "Explain how autonomous technology works, show where an explanation comes from, and suggest a way to check it."
+        },
+        {
+          "icon": "lock",
+          "title": "Ask before it sends",
+          "text": "Explain how it uses an AI service, and send your question only after you agree."
+        },
+        {
+          "icon": "shield",
+          "title": "Stay within education",
+          "text": "It won’t scan your messages or devices, give legal or financial advice, or act for you. It will open to adults first."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "meanwhile",
+      "band": true,
+      "eyebrow": "Start today",
+      "title": "Learn now, without Mentor",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "check",
+          "title": "Find my programme",
+          "text": "A short, ungraded check that suggests where to begin.",
+          "href": "/academy/find/",
+          "cta": "Take the check"
+        },
+        {
+          "icon": "play",
+          "title": "Try a free simulation",
+          "text": "Practise one fictional situation from North Star, at your own pace.",
+          "href": "/academy/north-star/try/",
+          "cta": "Try it"
+        },
+        {
+          "icon": "shield",
+          "title": "The free scam check",
+          "text": "Five everyday situations to practise pausing and checking.",
+          "href": "/check/",
+          "cta": "Try the check"
+        }
+      ]
+    }
+  ]
+}

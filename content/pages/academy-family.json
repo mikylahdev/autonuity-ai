@@ -1,0 +1,104 @@
+{
+  "url": "/academy/family/",
+  "section": "academy",
+  "title": "Learn together as a family",
+  "description": "Each person learns about AI on their own path and at their own pace. Start with something free you can do together, and see how learners under 18 join with a parent or guardian.",
+  "noindex": true,
+  "crumbs": [
+    [
+      "Academy",
+      "/academy/"
+    ],
+    [
+      "Families",
+      null
+    ]
+  ],
+  "hero": {
+    "eyebrow": "For families",
+    "title": "Learn about AI together, at every age",
+    "lede": "Each person learns on their own path, at their own pace. Start with something free you can do together today.",
+    "actions": [
+      {
+        "label": "Try the free scam check",
+        "href": "/check/"
+      }
+    ],
+    "chips": [
+      {
+        "text": "Private preview",
+        "kind": "draft"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "cards",
+      "id": "together",
+      "eyebrow": "Free for everyone",
+      "title": "Three things to try together",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "shield",
+          "title": "The free AI Scam Readiness Check",
+          "text": "Five everyday situations to talk through together, with no account, email or timer.",
+          "href": "/check/",
+          "cta": "Start the check"
+        },
+        {
+          "icon": "search",
+          "title": "Find each person's programme",
+          "text": "A short check suggests a programme and where to begin, for each learner.",
+          "href": "/academy/find/",
+          "cta": "Find my programme"
+        },
+        {
+          "icon": "book-open",
+          "title": "The free AI basics guide",
+          "text": "A guided path from the basics of AI to the questions that matter most.",
+          "href": "/resources/start-here/",
+          "cta": "Open the guide"
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "id": "under-18",
+      "eyebrow": "Children and teenagers",
+      "title": "Learners under 18 join with a parent or guardian",
+      "text": "A parent, legal guardian or school manages registration, consent, payment and the certificate for every learner under 18. Children never pay or give an email address.",
+      "aside": {
+        "type": "ticks",
+        "title": "Our rules for learners under 18",
+        "items": [
+          "No promotions or advertising",
+          "No email address from a child",
+          "No personal tracking"
+        ]
+      }
+    },
+    {
+      "type": "household",
+      "id": "passes",
+      "band": true,
+      "eyebrow": "Keep practising at home",
+      "title": "Passes and family sessions",
+      "planned": "The Household Pass isn’t for sale yet: checkout opens once its access term, number of places and refund policy are confirmed."
+    },
+    {
+      "type": "cta",
+      "id": "family-onward",
+      "eyebrow": "Keep practising",
+      "title": "Learn the basics at your own pace",
+      "text": "A guided path from the basics of AI to the questions that matter most for agents. No technical background needed.",
+      "actions": [
+        {
+          "label": "Free AI basics guide",
+          "href": "/resources/start-here/",
+          "icon": "book-open"
+        }
+      ]
+    }
+  ]
+}

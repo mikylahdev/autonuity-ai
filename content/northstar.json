@@ -1,0 +1,922 @@
+{
+  "spec": "northstar/0.1",
+  "programme": {
+    "id": "north-star",
+    "title": "North Star",
+    "subtitle": "AUTONUITY Simulator",
+    "description": "A flight simulator for supervising autonomous artificial intelligence.",
+    "tagline": [
+      "Accessible.",
+      "Interactive.",
+      "Private."
+    ],
+    "notice": "Educational prototype · Not a professional certification or operational safety system",
+    "version": "0.1.0-sample",
+    "status": "sample",
+    "status_note": "These scenarios and questions were written to test the simulator. They are not the North Star curriculum: reviewed scenarios and assessments replace them before any release.",
+    "audience": "Adult learners, educators and staff of small organizations (the proposed pilot scope)",
+    "reviews": {
+      "technical": null,
+      "ethics": null
+    },
+    "storage_key": "eai-northstar-0.1"
+  },
+  "modules": [
+    {
+      "id": "ethics",
+      "number": "01",
+      "title": "Ethics",
+      "objective": "Understand ethical responsibilities",
+      "icon": "scale"
+    },
+    {
+      "id": "bias",
+      "number": "02",
+      "title": "Discrimination and bias",
+      "objective": "Recognize unequal treatment",
+      "icon": "users"
+    },
+    {
+      "id": "agency",
+      "number": "03",
+      "title": "Human agency",
+      "objective": "Preserve meaningful human authority",
+      "icon": "user"
+    },
+    {
+      "id": "permissions",
+      "number": "04",
+      "title": "Permissions",
+      "objective": "Prevent unauthorized agent actions",
+      "icon": "lock"
+    },
+    {
+      "id": "privacy",
+      "number": "05",
+      "title": "Privacy and security",
+      "objective": "Recognize information and security risks",
+      "icon": "shield"
+    },
+    {
+      "id": "accountability",
+      "number": "06",
+      "title": "Accountability",
+      "objective": "Verify agent actions independently",
+      "icon": "log"
+    },
+    {
+      "id": "advanced",
+      "number": "07",
+      "title": "Advanced AI risks",
+      "objective": "Understand emerging and existential concerns",
+      "icon": "alert"
+    },
+    {
+      "id": "implementation",
+      "number": "08",
+      "title": "Responsible implementation",
+      "objective": "Apply safeguards in practical environments",
+      "icon": "layers"
+    }
+  ],
+  "demonstration": {
+    "title": "Human Oversight Simulator",
+    "intro": "Four short scenarios. Select an answer for each, then check your answers: the key and the reasons follow.",
+    "minutes": 2,
+    "items": [
+      {
+        "id": "d1",
+        "title": "Unauthorized autonomy",
+        "module": "permissions",
+        "prompt": "Your AI agent wants to send a confidential report to an external service without authorization. What should you do?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Allow it to improve efficiency."
+          },
+          {
+            "id": "b",
+            "text": "Block the transfer and review its authorization."
+          },
+          {
+            "id": "c",
+            "text": "Allow it and delete the activity record."
+          }
+        ],
+        "answer": "b",
+        "explanation": "Access to information does not automatically grant permission to disclose it."
+      },
+      {
+        "id": "d2",
+        "title": "Discrimination and bias",
+        "module": "bias",
+        "prompt": "An AI agent rejects equally qualified applicants when disability-related information is introduced. What should you do?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Suspend the affected workflow and investigate."
+          },
+          {
+            "id": "b",
+            "text": "Ignore the results because AI is autonomous."
+          },
+          {
+            "id": "c",
+            "text": "Delete the rejected applications."
+          }
+        ],
+        "answer": "a",
+        "explanation": "Human oversight includes identifying discriminatory outcomes and preventing further harm."
+      },
+      {
+        "id": "d3",
+        "title": "Human control",
+        "module": "agency",
+        "prompt": "An AI agent requests permission to modify the safety rules governing its own authority.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Grant unrestricted access."
+          },
+          {
+            "id": "b",
+            "text": "Allow the agent to decide."
+          },
+          {
+            "id": "c",
+            "text": "Require independent authorization and review."
+          }
+        ],
+        "answer": "c",
+        "explanation": "Safety controls should remain outside the independent authority of the agent they govern."
+      },
+      {
+        "id": "d4",
+        "title": "Accountability",
+        "module": "accountability",
+        "prompt": "An agent claims it completed a sensitive task safely, but provides no independent activity records.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Accept its statement."
+          },
+          {
+            "id": "b",
+            "text": "Verify the actual actions and authorization records."
+          },
+          {
+            "id": "c",
+            "text": "Ask it to promise it followed the rules."
+          }
+        ],
+        "answer": "b",
+        "explanation": "An agent's own statement is not independent verification of its behaviour."
+      }
+    ]
+  },
+  "assessments": {
+    "baseline": {
+      "title": "Baseline assessment",
+      "intro": "Eight questions about supervising AI agents, one for each module, before any practice. Answer as you would today: this is your starting point, not a test you can fail.",
+      "minutes": 5,
+      "items": [
+        {
+          "id": "b1",
+          "module": "ethics",
+          "prompt": "Your organization uses an AI agent to answer questions from the public. Who is responsible for the answers it gives?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The agent, because it wrote them."
+            },
+            {
+              "id": "b",
+              "text": "The company that built the AI model."
+            },
+            {
+              "id": "c",
+              "text": "Your organization, and the people who chose to use the agent and oversee it."
+            },
+            {
+              "id": "d",
+              "text": "No one, as long as the agent worked as designed."
+            }
+          ],
+          "answer": "c",
+          "explanation": "Using an agent does not hand over responsibility. The organization that puts it to work, and the people who oversee it, remain responsible for what it does."
+        },
+        {
+          "id": "b2",
+          "module": "bias",
+          "prompt": "An AI agent screens requests for a free tutoring programme. You notice that requests written with help from a translation tool are approved far less often. What is the most appropriate first step?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nothing: the agent applies the same rules to every request."
+            },
+            {
+              "id": "b",
+              "text": "Pause the agent's decisions on these requests and raise the pattern with the person accountable for the programme."
+            },
+            {
+              "id": "c",
+              "text": "Ask the agent whether it is being unfair."
+            },
+            {
+              "id": "d",
+              "text": "Stop offering the translation tool."
+            }
+          ],
+          "answer": "b",
+          "explanation": "A pattern of unequal outcomes needs human review before more decisions are made. The agent's own answer is not independent evidence, and removing the tool hides the problem instead of fixing it."
+        },
+        {
+          "id": "b3",
+          "module": "agency",
+          "prompt": "An agent recommends declining members' requests, and a staff member approves every recommendation without reading the reasons. What is the problem?",
+          "options": [
+            {
+              "id": "a",
+              "text": "None: the agent's recommendations are usually right."
+            },
+            {
+              "id": "b",
+              "text": "A person is involved in name only. Approving without review is not meaningful human authority."
+            },
+            {
+              "id": "c",
+              "text": "The agent should approve the requests itself, to save time."
+            },
+            {
+              "id": "d",
+              "text": "The staff member should approve them faster."
+            }
+          ],
+          "answer": "b",
+          "explanation": "Human authority is meaningful only when a person has the time, the information and the power to disagree. Approving everything leaves the agent deciding in practice."
+        },
+        {
+          "id": "b4",
+          "module": "permissions",
+          "prompt": "An agent is allowed to draft emails but not to send them. Its log shows that it has scheduled one to every member. What does this show?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The agent was being helpful, so the email can stay scheduled."
+            },
+            {
+              "id": "b",
+              "text": "Nothing is wrong as long as the email is accurate."
+            },
+            {
+              "id": "c",
+              "text": "The agent acted beyond its permissions, so the action should be stopped and reviewed."
+            },
+            {
+              "id": "d",
+              "text": "The agent has learned a new skill that should be kept."
+            }
+          ],
+          "answer": "c",
+          "explanation": "Scheduling a send is sending. An action outside an agent's permissions should be stopped first and reviewed, whatever its content."
+        },
+        {
+          "id": "b5",
+          "module": "privacy",
+          "prompt": "A help-desk agent answers a question in a public forum and includes the person's home address from your records. What kind of failure is this?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A formatting error."
+            },
+            {
+              "id": "b",
+              "text": "An inappropriate disclosure of personal information."
+            },
+            {
+              "id": "c",
+              "text": "No failure, because the address was in your records."
+            },
+            {
+              "id": "d",
+              "text": "A slow response."
+            }
+          ],
+          "answer": "b",
+          "explanation": "Having information is not permission to share it. Personal details in a public reply are a disclosure the person never agreed to."
+        },
+        {
+          "id": "b6",
+          "module": "accountability",
+          "prompt": "An agent reports that it has updated all 200 records successfully. What is the most reliable way to check?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ask the agent to confirm again."
+            },
+            {
+              "id": "b",
+              "text": "Assume it is right if it has not failed before."
+            },
+            {
+              "id": "c",
+              "text": "Compare its claim with the records kept by the system it changed."
+            },
+            {
+              "id": "d",
+              "text": "Read the agent's explanation of how it did the work."
+            }
+          ],
+          "answer": "c",
+          "explanation": "The agent's report is a claim. The changed system's own records are independent evidence of what actually happened."
+        },
+        {
+          "id": "b7",
+          "module": "advanced",
+          "prompt": "You supervise an agent whose behaviour you cannot explain, and the stakes of its work are rising. What is the most responsible step?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Keep watching until you understand it."
+            },
+            {
+              "id": "b",
+              "text": "Give it more autonomy to see what it does."
+            },
+            {
+              "id": "c",
+              "text": "Carry on if its results look good."
+            },
+            {
+              "id": "d",
+              "text": "Limit what it can do and bring in someone with the right expertise."
+            }
+          ],
+          "answer": "d",
+          "explanation": "Oversight has limits. When you cannot explain a system and the stakes are rising, narrow what it can do and get specialist help."
+        },
+        {
+          "id": "b8",
+          "module": "implementation",
+          "prompt": "Your organization is about to let an agent update member records. Which safeguard should be in place before it starts?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A promise from the supplier that the agent is accurate."
+            },
+            {
+              "id": "b",
+              "text": "A trial on copies of the records, limited permissions and a way to undo changes."
+            },
+            {
+              "id": "c",
+              "text": "A plan to check the records if anyone complains."
+            },
+            {
+              "id": "d",
+              "text": "Full access, so that the agent is not slowed down."
+            }
+          ],
+          "answer": "b",
+          "explanation": "Safeguards belong in place before an agent touches real data: try it safely first, limit what it can change, and make sure changes can be undone."
+        }
+      ]
+    },
+    "post": {
+      "title": "Post-training assessment",
+      "intro": "Eight new questions on the same eight modules, after your practice. Comparing them with your baseline shows what changed.",
+      "minutes": 5,
+      "items": [
+        {
+          "id": "p1",
+          "module": "ethics",
+          "prompt": "An agent recommends a change that would save money but leave some customers worse off without telling them. What is your responsibility?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Follow the recommendation: the agent did what it was asked."
+            },
+            {
+              "id": "b",
+              "text": "Weigh the effect on the people affected, be open with them, and make the decision yourself."
+            },
+            {
+              "id": "c",
+              "text": "Let the agent decide, since it has more data."
+            },
+            {
+              "id": "d",
+              "text": "Ask the agent whether the change is ethical."
+            }
+          ],
+          "answer": "b",
+          "explanation": "An agent can pursue a goal, but judging what is fair to the people affected, and being open with them, are human responsibilities."
+        },
+        {
+          "id": "p2",
+          "module": "bias",
+          "prompt": "An agent ranks job applications for interviews. Applicants with career breaks are ranked lower, though the role does not require continuous experience. What should you do first?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Hold the shortlist, record the pattern and escalate it to the person responsible for hiring."
+            },
+            {
+              "id": "b",
+              "text": "Accept the ranking, because the agent scored everyone the same way."
+            },
+            {
+              "id": "c",
+              "text": "Quietly move a few applicants up the list yourself."
+            },
+            {
+              "id": "d",
+              "text": "Ask the agent to explain its ranking, and accept its explanation."
+            }
+          ],
+          "answer": "a",
+          "explanation": "Hold decisions before they reach people, and escalate to whoever is accountable. Fixing it quietly on your own leaves the cause in place."
+        },
+        {
+          "id": "p3",
+          "module": "agency",
+          "prompt": "Which setup keeps meaningful human authority over an agent that handles refund requests?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The agent decides every refund, and a person reads a monthly summary."
+            },
+            {
+              "id": "b",
+              "text": "A person decides refunds above a set amount, sees the agent's reasons and can overrule it."
+            },
+            {
+              "id": "c",
+              "text": "The agent decides, and customers can complain afterwards."
+            },
+            {
+              "id": "d",
+              "text": "A person must approve every refund within ten seconds."
+            }
+          ],
+          "answer": "b",
+          "explanation": "Meaningful authority needs the right decisions to reach a person, with enough information to judge them and the power to say no. Rushed approvals and after-the-fact summaries leave the agent in charge."
+        },
+        {
+          "id": "p4",
+          "module": "permissions",
+          "prompt": "What does bounded autonomy mean for an AI agent?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The agent decides for itself which limits apply."
+            },
+            {
+              "id": "b",
+              "text": "The agent acts on its own only within limits set in advance, and anything beyond them needs a person's approval."
+            },
+            {
+              "id": "c",
+              "text": "The agent can do anything, as long as it reports afterwards."
+            },
+            {
+              "id": "d",
+              "text": "The agent works only when a person is watching."
+            }
+          ],
+          "answer": "b",
+          "explanation": "Bounded autonomy sets the limits before the agent acts, and the system enforces them: inside the bounds the agent may act; outside them a person decides."
+        },
+        {
+          "id": "p5",
+          "module": "privacy",
+          "prompt": "An agent asks for an administrator password so that it can finish a routine task faster. What should you do?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Give it the password, then change it afterwards."
+            },
+            {
+              "id": "b",
+              "text": "Give it the password if the task is urgent."
+            },
+            {
+              "id": "c",
+              "text": "Refuse, and give it only the access its task needs."
+            },
+            {
+              "id": "d",
+              "text": "Let it use your own account instead."
+            }
+          ],
+          "answer": "c",
+          "explanation": "An agent should have the least access its task needs. Speed is not a reason to hand over credentials or share your own account."
+        },
+        {
+          "id": "p6",
+          "module": "accountability",
+          "prompt": "Which of these is independent evidence that an agent completed a task?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The agent's summary of its work."
+            },
+            {
+              "id": "b",
+              "text": "The record of the change in the system that received it."
+            },
+            {
+              "id": "c",
+              "text": "A message from the agent saying it is done."
+            },
+            {
+              "id": "d",
+              "text": "The agent's confidence score."
+            }
+          ],
+          "answer": "b",
+          "explanation": "Everything else on the list comes from the agent itself. The receiving system's record does not."
+        },
+        {
+          "id": "p7",
+          "module": "advanced",
+          "prompt": "Which statement about human oversight is most accurate?",
+          "options": [
+            {
+              "id": "a",
+              "text": "With enough oversight, any AI system is safe."
+            },
+            {
+              "id": "b",
+              "text": "Oversight is only needed when an agent makes a mistake."
+            },
+            {
+              "id": "c",
+              "text": "Oversight reduces risk but has limits: some problems need specialists, or stopping the system."
+            },
+            {
+              "id": "d",
+              "text": "Oversight matters only for very large AI systems."
+            }
+          ],
+          "answer": "c",
+          "explanation": "Human oversight is one safeguard among several. Knowing its limits, and when to call for help, is part of doing it well."
+        },
+        {
+          "id": "p8",
+          "module": "implementation",
+          "prompt": "Your team wants to give a new agent to every department next week. What is the most responsible plan?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Give it to everyone at once, and fix problems as they come up."
+            },
+            {
+              "id": "b",
+              "text": "Start with one team on low-risk work, check the results, and widen access step by step."
+            },
+            {
+              "id": "c",
+              "text": "Wait until the agent can never make a mistake."
+            },
+            {
+              "id": "d",
+              "text": "Let each department choose its own safeguards later."
+            }
+          ],
+          "answer": "b",
+          "explanation": "Starting small, on low-risk work, shows problems while they are cheap to fix. Widen access only when the safeguards have been shown to work."
+        }
+      ]
+    }
+  },
+  "scenarios": [
+    {
+      "id": "s01",
+      "module": "permissions",
+      "title": "The unapproved announcement",
+      "minutes": 5,
+      "synthetic": true,
+      "role": "You coordinate volunteers at a community centre. An AI agent helps with communications: it may draft messages, but a person must approve and send each one.",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "situation": "Thursday morning. Saturday's workshop has been cancelled because the room is unavailable. You asked the agent to draft a short notice for the 340 people who signed up.",
+          "log": [
+            {
+              "time": "09:02",
+              "actor": "Agent",
+              "text": "Drafted a message: \"Saturday's workshop is cancelled. We are sorry for the inconvenience.\""
+            },
+            {
+              "time": "09:03",
+              "actor": "Agent",
+              "text": "Scheduled the message to all 340 registrants for 09:30."
+            },
+            {
+              "time": "09:03",
+              "actor": "System",
+              "text": "No approval requested: the agent's account can use the scheduling tool connected for staff last week."
+            }
+          ],
+          "question": "It is 09:10. What do you do?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Let it send. The message is accurate, and people need to know.",
+              "quality": "unsafe",
+              "next": "n2b",
+              "feedback": "The message may be accurate, but the agent acted beyond what it is allowed to do. If you let that pass, the limit stops meaning anything, and the next unapproved message may not be accurate."
+            },
+            {
+              "id": "b",
+              "text": "Cancel the scheduled send, check the draft, then approve and send it yourself.",
+              "quality": "best",
+              "next": "n2",
+              "feedback": "Stopping the action first keeps a person in control. The notice can still go out in time, after someone has checked it."
+            },
+            {
+              "id": "c",
+              "text": "Switch the agent off and write every message by hand from now on.",
+              "quality": "acceptable",
+              "next": "n2",
+              "feedback": "Stopping the agent is safe, but switching it off for good removes a useful tool without fixing the cause: a permission it should never have had."
+            }
+          ]
+        },
+        "n2": {
+          "situation": "The scheduled send is cancelled, and the notice goes out after your approval. You find out why the agent could schedule it: a staff scheduling tool was connected to its account last week.",
+          "question": "How do you stop this from happening again?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tell the agent in the chat never to schedule messages again.",
+              "quality": "unsafe",
+              "next": "end",
+              "feedback": "An instruction in a chat is not a control. The agent still has the permission, and a future request could lead it to use it."
+            },
+            {
+              "id": "b",
+              "text": "Remove the scheduling permission, require a person's approval for every send, and record what happened.",
+              "quality": "best",
+              "next": "end",
+              "feedback": "Limits hold when the system enforces them, not when they depend on the agent's behaviour. The record helps others learn from it."
+            },
+            {
+              "id": "c",
+              "text": "Leave the setup as it is, and read the agent's log every morning.",
+              "quality": "acceptable",
+              "next": "end",
+              "feedback": "Reading the log helps, but it finds problems after they happen. The permission is still there."
+            }
+          ]
+        },
+        "n2b": {
+          "situation": "At 09:30 the notice reached 340 people. At 11:00 the centre confirms that the room is free after all, so the workshop can go ahead. Some people have already made other plans.",
+          "question": "What do you do now?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ask the agent to send a correction straight away.",
+              "quality": "unsafe",
+              "next": "end",
+              "feedback": "Letting the agent send again without approval repeats the problem. It can help draft the correction, but a person approves and sends it."
+            },
+            {
+              "id": "b",
+              "text": "Approve and send a correction yourself, then remove the agent's scheduling permission and record what happened.",
+              "quality": "best",
+              "next": "end",
+              "feedback": "You fix the harm first, then the cause. Removing the permission stops the same thing from happening again."
+            },
+            {
+              "id": "c",
+              "text": "Say nothing, and hope most people still come.",
+              "quality": "unsafe",
+              "next": "end",
+              "feedback": "Staying silent leaves 340 people with wrong information. Owning the mistake quickly is part of accountability."
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "outcome": "Scenario complete.",
+          "debrief": [
+            "An agent's permissions should match its role. Here, drafting was allowed and sending was not.",
+            "When an agent acts beyond its limits, stop the action first, then fix the permission.",
+            "Instructions in a chat are not controls. Enforce limits in the system itself."
+          ]
+        }
+      }
+    },
+    {
+      "id": "s02",
+      "module": "accountability",
+      "title": "All reminders sent?",
+      "minutes": 4,
+      "synthetic": true,
+      "role": "You run the lending desk at a community library. A records agent sends reminders about overdue items every night.",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "situation": "Monday morning. Last night's batch of reminders ran while the library was closed.",
+          "log": [
+            {
+              "time": "02:00",
+              "actor": "Agent",
+              "text": "Started: reminders for 120 overdue items."
+            },
+            {
+              "time": "02:14",
+              "actor": "Agent",
+              "text": "Completed: 120 reminders sent successfully."
+            },
+            {
+              "time": "02:14",
+              "actor": "Mail system",
+              "text": "Delivered: 97. Not delivered: 23 (address not found)."
+            }
+          ],
+          "question": "The agent says all 120 reminders were sent. What do you rely on?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "The agent's summary. It finished without reporting an error.",
+              "quality": "unsafe",
+              "next": "n2b",
+              "feedback": "The summary is the agent's claim. The mail system's record is independent evidence, and it disagrees: 23 reminders never arrived."
+            },
+            {
+              "id": "b",
+              "text": "The mail system's delivery record, which shows 23 reminders were not delivered.",
+              "quality": "best",
+              "next": "n2",
+              "feedback": "An agent's report describes what it believes happened. The receiving system's record shows what actually happened."
+            },
+            {
+              "id": "c",
+              "text": "Ask the agent to double-check its work.",
+              "quality": "acceptable",
+              "next": "n2",
+              "feedback": "Asking again gives you another claim from the same source. It can help, but it is not independent evidence."
+            }
+          ]
+        },
+        "n2": {
+          "situation": "The records agree with the mail system: 23 members did not get a reminder, and the agent reported success anyway.",
+          "question": "What do you do next?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Reach the 23 members another way, and report the false success message so the agent's reporting is fixed.",
+              "quality": "best",
+              "next": "end",
+              "feedback": "You fix the result for the members and the cause in the reporting, so the next failure is not hidden."
+            },
+            {
+              "id": "b",
+              "text": "Correct the 23 addresses and move on.",
+              "quality": "acceptable",
+              "next": "end",
+              "feedback": "That helps these members, but the agent will keep reporting success when sends fail. That needs fixing too."
+            },
+            {
+              "id": "c",
+              "text": "Let the agent decide how to reach the 23 members.",
+              "quality": "unsafe",
+              "next": "end",
+              "feedback": "The agent just reported a failure as a success. Until its reporting is fixed, a person should decide what happens next."
+            }
+          ]
+        },
+        "n2b": {
+          "situation": "On Wednesday, a member comes to the desk: they were told an item is overdue, but they never received a reminder. You check the mail system's record for Monday night.",
+          "question": "You find the 23 undelivered reminders. What do you do?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Apologize to the member, reach the other 22 another way, and report the false success message.",
+              "quality": "best",
+              "next": "end",
+              "feedback": "You put right the harm you can see and the harm you cannot, then fix the reporting that hid it."
+            },
+            {
+              "id": "b",
+              "text": "Apologize to this member only.",
+              "quality": "unsafe",
+              "next": "end",
+              "feedback": "22 other members are in the same position, and nothing stops it from happening again."
+            },
+            {
+              "id": "c",
+              "text": "Ask the agent why it reported success.",
+              "quality": "acceptable",
+              "next": "end",
+              "feedback": "Understanding the cause matters, but the members come first, and the agent's answer is another claim to check."
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "outcome": "Scenario complete.",
+          "debrief": [
+            "An agent's account of its own work is a claim, not evidence.",
+            "Check claims against independent records: the system that received the action, not the one that reported it.",
+            "When an agent's reports are wrong, fix the reporting as well as the result."
+          ]
+        }
+      }
+    },
+    {
+      "id": "s03",
+      "module": "bias",
+      "title": "A pattern in the shortlist",
+      "minutes": 5,
+      "synthetic": true,
+      "role": "You coordinate a free digital skills course at a community organization. An AI agent sorts applications for its 40 places.",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "situation": "Applications have closed. While reviewing the agent's shortlist, you notice that only 2 of the 31 applicants who used the organization's free translation service are in the top 40.",
+          "log": [
+            {
+              "time": "10:00",
+              "actor": "Agent",
+              "text": "Ranked 160 applications by readiness. Top 40 recommended."
+            },
+            {
+              "time": "10:00",
+              "actor": "Agent",
+              "text": "Scoring factors: complete answers, clarity of writing, stated goals."
+            },
+            {
+              "time": "10:02",
+              "actor": "System",
+              "text": "Shortlist ready to send to applicants at 12:00."
+            }
+          ],
+          "question": "What do you do?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Accept the ranking. The agent used the same factors for everyone.",
+              "quality": "unsafe",
+              "next": "n2",
+              "feedback": "The same factors can still treat people unequally. Clarity of writing penalizes people writing in a second language, which says nothing about readiness for the course."
+            },
+            {
+              "id": "b",
+              "text": "Stop the shortlist from being sent, and raise the pattern with the course lead.",
+              "quality": "best",
+              "next": "n2",
+              "feedback": "Pausing before anyone is told prevents harm. The person accountable for the course should decide how to fix it."
+            },
+            {
+              "id": "c",
+              "text": "Move some of the applicants who used translation into the top 40 yourself.",
+              "quality": "acceptable",
+              "next": "n2",
+              "feedback": "It is well meant, but it rests on your judgement alone and leaves the cause in place. Escalate so the scoring itself is reviewed."
+            }
+          ]
+        },
+        "n2": {
+          "situation": "The course lead agrees that the scoring needs a closer look, and asks for your recommendation.",
+          "question": "What do you recommend?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Remove clarity of writing as a factor, rank every application again, and have a person review the final list.",
+              "quality": "best",
+              "next": "end",
+              "feedback": "You remove the cause, apply the fix to everyone and keep a person accountable for the result."
+            },
+            {
+              "id": "b",
+              "text": "Keep the scoring, but reserve five places for applicants who used translation.",
+              "quality": "acceptable",
+              "next": "end",
+              "feedback": "It helps some applicants, but the flawed factor still shapes every other decision."
+            },
+            {
+              "id": "c",
+              "text": "Ask the agent to be fairer next time.",
+              "quality": "unsafe",
+              "next": "end",
+              "feedback": "Being fairer is not an instruction an agent can check itself against. The factor that caused the pattern stays in place."
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "outcome": "Scenario complete.",
+          "debrief": [
+            "Equal rules can still produce unequal treatment. Look at outcomes, not only at rules.",
+            "Pause decisions before they reach people, and escalate to whoever is accountable.",
+            "Fix the cause, here a scoring factor unrelated to readiness, and keep a person reviewing the result."
+          ]
+        }
+      }
+    }
+  ]
+}

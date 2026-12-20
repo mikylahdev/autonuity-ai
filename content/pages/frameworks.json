@@ -1,0 +1,68 @@
+{
+  "url": "/resources/frameworks/",
+  "section": "resources",
+  "title": "Frameworks & reading list",
+  "description": "Standards, laws, principles and research papers on responsible AI and AI agents, each with its publisher and the date we last checked the source.",
+  "crumbs": [
+    [
+      "Resources",
+      "/resources/"
+    ],
+    [
+      "Frameworks & reading list",
+      null
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Resources",
+    "title": "Frameworks & reading list",
+    "lede": "Standards, laws, principles and papers that shape responsible AI, chosen for people working with agents. Each entry shows who published it and when we last checked the source."
+  },
+  "sections": [
+    {
+      "type": "notice",
+      "kind": "info",
+      "title": "A note on inclusion:",
+      "text": "Listing a document here does not mean we endorse all of it, or that its publisher has any relationship with us. Entries marked “verification pending” are waiting for us to check them against the official source."
+    },
+    {
+      "type": "resources",
+      "id": "frameworks",
+      "eyebrow": "Frameworks, standards and laws",
+      "title": "The governance landscape",
+      "filter": {
+        "availability": "external",
+        "format": [
+          "framework",
+          "law"
+        ]
+      }
+    },
+    {
+      "type": "resources",
+      "id": "papers",
+      "band": true,
+      "eyebrow": "Reports and research",
+      "title": "Papers and reports worth reading",
+      "filter": {
+        "availability": "external",
+        "format": [
+          "paper",
+          "report",
+          "guide"
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "title": "Suggest an addition",
+      "text": "We add sources that are credible, current and useful to people working with agents.",
+      "actions": [
+        {
+          "label": "Suggest a resource",
+          "href": "/community/contribute/?type=resource"
+        }
+      ]
+    }
+  ]
+}

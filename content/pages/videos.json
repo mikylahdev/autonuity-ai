@@ -1,0 +1,54 @@
+{
+  "url": "/resources/videos/",
+  "section": "resources",
+  "title": "Videos",
+  "description": "Short video explainers on agentic AI and human oversight from AUTONUITY.",
+  "crumbs": [
+    [
+      "Resources",
+      "/resources/"
+    ],
+    [
+      "Videos",
+      null
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Resources",
+    "title": "Videos",
+    "lede": "Short explainers on agentic AI and oversight. Our first videos are planned, and this page will fill as they are published."
+  },
+  "sections": [
+    {
+      "type": "resources",
+      "eyebrow": "Planned",
+      "title": "First videos",
+      "filter": {
+        "format": "video"
+      }
+    },
+    {
+      "type": "split",
+      "band": true,
+      "eyebrow": "Privacy",
+      "title": "Videos that don't track you before you press play",
+      "text": "When videos are published here, they will play from YouTube's privacy-enhanced mode, and nothing is loaded from YouTube until you choose to play. Each video will have captions and a written summary.",
+      "aside": {
+        "type": "ticks",
+        "items": [
+          "No YouTube request until you press play",
+          "Captions on every video",
+          "A written summary for every video"
+        ]
+      }
+    },
+    {
+      "type": "newsletter",
+      "title": "Hear when the first video is out",
+      "text": "New videos are announced in the newsletter.",
+      "points": [
+        "One email for everything we publish"
+      ]
+    }
+  ]
+}

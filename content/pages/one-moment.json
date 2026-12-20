@@ -1,0 +1,49 @@
+{
+  "url": "/one-moment/",
+  "chapter": "one-moment",
+  "title": "One Moment · Chapter One",
+  "og": "one-moment",
+  "description": "Chapter One: six ages, one moment. The moment a person stops before they tap, forward, approve or pay, and checks, as the draft curriculum teaches it at every age, and every piece of the chapter as it is published.",
+  "crumbs": [
+    [
+      "One Moment",
+      null
+    ]
+  ],
+  "search": {
+    "k": "Page",
+    "w": 2
+  },
+  "hero": {
+    "eyebrow": "Chapter One",
+    "title": "One Moment",
+    "lede": "The moment a person stops before they tap, forward, approve or pay, and checks. The draft curriculum teaches it at all six ages, each time in words for that age."
+  },
+  "sections": [
+    {
+      "type": "moment",
+      "id": "one-moment",
+      "chapter": "one-moment",
+      "eyebrow": "From the draft curriculum"
+    },
+    {
+      "type": "pieces",
+      "id": "pieces",
+      "chapter": "one-moment",
+      "band": true,
+      "eyebrow": "The chapter",
+      "title": "Every piece, as it is published",
+      "intro": "Chapter One is told in pieces: films, articles, a card and the newsletter. Each is listed here once it is published, and the list stays when the chapter closes.",
+      "empty": "Each piece of Chapter One is listed here as it is published."
+    },
+    {
+      "type": "newsletter",
+      "title": "Follow the chapter",
+      "text": "Each issue of the newsletter is an episode of the chapter.",
+      "points": [
+        "One lesson in each issue, and how it was made",
+        "Unsubscribe in one click"
+      ]
+    }
+  ]
+}

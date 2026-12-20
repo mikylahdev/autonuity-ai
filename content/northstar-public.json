@@ -1,0 +1,236 @@
+{
+  "format": "northstar-public/0.1",
+  "free": [
+    {
+      "id": "family-call",
+      "programme": "senior",
+      "title": "What if a scam call sounds like family?",
+      "minutes": 5,
+      "synthetic": true,
+      "status": "sample",
+      "role": "It’s a weekday afternoon and you’re at home. Your grandchild, Jordan, lives in another city. Everyone and everything in this call is fictional.",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "label": "The call",
+          "situation": "Your phone rings. The number on the screen is one you don’t recognize. You answer, and a young voice that sounds just like Jordan starts talking quickly.",
+          "call": [
+            {
+              "who": "Caller",
+              "says": "Hi, it’s me, Jordan. Please don’t be upset."
+            },
+            {
+              "who": "Caller",
+              "says": "I was in a car accident. I’m okay, but I’m at the police station and I need help with bail."
+            },
+            {
+              "who": "Caller",
+              "says": "Please don’t tell Mom and Dad. I’m so embarrassed. Can you help me right now?"
+            }
+          ],
+          "question": "The voice sounds just like Jordan. What do you do first?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Say you’ll help, and ask how much is needed.",
+              "quality": "unsafe",
+              "next": "n2",
+              "feedback": "Wanting to help someone you love is natural, and scammers count on it. A voice can now be copied with AI from a short recording, so a familiar voice is not proof of who is calling. Agreeing before you check gives the caller what they want most: speed."
+            },
+            {
+              "id": "b",
+              "text": "Ask a question only the real Jordan would know, and stay on the line.",
+              "quality": "acceptable",
+              "next": "n2",
+              "feedback": "Testing the story is a good instinct. But a scammer may dodge the question, guess, or know the answer from social media, and staying on the line keeps you under pressure. The safest check happens outside this call."
+            },
+            {
+              "id": "c",
+              "text": "Say “I’m going to hang up and check,” then end the call.",
+              "quality": "best",
+              "next": "n3",
+              "feedback": "That’s the strongest move. Ending the call stops the pressure, and checking on your own terms puts you back in charge. A real grandchild in trouble will understand why you checked."
+            }
+          ]
+        },
+        "n2": {
+          "label": "The demand for money",
+          "situation": "The caller keeps talking. Then a second voice comes on the line and says he is Jordan’s lawyer.",
+          "call": [
+            {
+              "who": "Second voice",
+              "says": "Bail is four thousand five hundred dollars, and it must be paid today."
+            },
+            {
+              "who": "Second voice",
+              "says": "You can pay with gift cards, or a courier can collect the cash from your door this afternoon."
+            },
+            {
+              "who": "Second voice",
+              "says": "This must stay confidential, so you must not discuss it with anyone."
+            }
+          ],
+          "question": "The caller wants payment today, by gift cards or cash collected at your door. What do you do?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Go and buy the gift cards. Jordan needs help now.",
+              "quality": "unsafe",
+              "next": "n3",
+              "feedback": "Police, courts and lawyers don’t ask for bail in gift cards or in cash handed to a courier. Urgency, secrecy and an unusual way to pay, together, are the clearest signs of this scam."
+            },
+            {
+              "id": "b",
+              "text": "Say you need to speak with your family first, then hang up and check.",
+              "quality": "best",
+              "next": "n3",
+              "feedback": "Exactly right. A real emergency can wait the few minutes it takes to check, and no real lawyer or police officer will stop you from talking to your own family."
+            },
+            {
+              "id": "c",
+              "text": "Read out your bank card number so the lawyer can take the payment by phone.",
+              "quality": "unsafe",
+              "next": "n3",
+              "feedback": "Never give a card number, PIN, password or security code to someone who called you unexpectedly, whoever they say they are. If you’re unsure, hang up and call your bank on the number printed on the back of your card."
+            }
+          ]
+        },
+        "n3": {
+          "label": "Checking the story",
+          "situation": "You stop before any money moves. You want to know whether that was really Jordan.",
+          "question": "How do you check?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Call back the number that just called you.",
+              "quality": "unsafe",
+              "next": "n4",
+              "feedback": "That number belongs to the caller, so calling it back reaches the same person. Use a number you already had before the call: saved in your phone, written in your address book or given to you by family."
+            },
+            {
+              "id": "b",
+              "text": "Call Jordan on the number saved in your phone, or call Jordan’s parents.",
+              "quality": "best",
+              "next": "n4",
+              "feedback": "You’re checking through a channel the caller doesn’t control. Even when a caller asks for secrecy, real family wants you to check."
+            },
+            {
+              "id": "c",
+              "text": "Wait for the caller to ring again, and ask for proof.",
+              "quality": "acceptable",
+              "next": "n4",
+              "feedback": "Not paying is good. But waiting leaves the next move to the caller, who can invent more proof. Real proof comes from reaching your family yourself, on a number you trust."
+            }
+          ]
+        },
+        "n4": {
+          "label": "After the call",
+          "situation": "In the end, you call Jordan on the number saved in your phone. Jordan answers from home, safe, and never called you. The voice was a fake, perhaps made with AI from a short video posted online.",
+          "question": "What do you do now?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Keep it to yourself. Nothing was lost, and you feel a little silly.",
+              "quality": "acceptable",
+              "next": "end",
+              "feedback": "Many people feel that way, and there’s nothing to be embarrassed about: these calls are designed to fool careful people. Telling others protects them, because the same callers often try again."
+            },
+            {
+              "id": "b",
+              "text": "Tell your family, agree on a family code word, and report the call.",
+              "quality": "best",
+              "next": "end",
+              "feedback": "That turns one call into protection for everyone. A code word gives your family a quick check that a copied voice can’t pass, and reporting helps others spot the same scam. In Canada, you can report it to the Canadian Anti-Fraud Centre and to your local police."
+            },
+            {
+              "id": "c",
+              "text": "Call the number back to tell the scammer you know.",
+              "quality": "unsafe",
+              "next": "end",
+              "feedback": "It’s tempting, but calling again confirms that your number is answered and can invite more calls. Let it go, and report it instead."
+            }
+          ]
+        },
+        "end": {
+          "end": true,
+          "outcome": "Simulation complete",
+          "debrief": [
+            "A familiar voice is not proof. AI can copy a voice from a short recording.",
+            "Pause first: “I’m going to hang up and check.”",
+            "Check on a number you already had, never the one that called you.",
+            "Urgency, secrecy and payment by gift card, courier, wire transfer or cryptocurrency, together, are warning signs.",
+            "Tell someone you trust, agree on a family code word and report the call."
+          ]
+        }
+      }
+    }
+  ],
+  "programmes": [
+    {
+      "id": "senior",
+      "scenarios": [
+        "AI-generated family impersonation calls",
+        "Banking and financial impersonation scams",
+        "Deepfake recognition",
+        "Suspicious messages and fraudulent requests",
+        "Independent identity verification",
+        "Safe interactions with digital assistants"
+      ]
+    },
+    {
+      "id": "professional",
+      "scenarios": [
+        "Supervising autonomous AI agents",
+        "Reviewing automated decisions",
+        "Human intervention and accountability",
+        "Workplace privacy and confidentiality",
+        "Recognizing automation bias",
+        "Responsible delegation"
+      ]
+    },
+    {
+      "id": "foundations",
+      "scenarios": [
+        "Academic integrity",
+        "AI-assisted research",
+        "Misinformation and source verification",
+        "Responsible use of autonomous systems",
+        "Independent critical thinking"
+      ]
+    },
+    {
+      "id": "youth",
+      "scenarios": [
+        "Deepfakes and synthetic media",
+        "Online manipulation",
+        "Digital privacy",
+        "AI companionship and healthy boundaries",
+        "Algorithmic influence"
+      ]
+    },
+    {
+      "id": "junior",
+      "scenarios": [
+        "Recognizing unsafe AI interactions",
+        "Protecting personal information",
+        "Questioning generated information",
+        "Identifying when to seek adult assistance"
+      ]
+    },
+    {
+      "id": "kids",
+      "scenarios": [
+        "Understanding the difference between humans and AI",
+        "Recognizing that AI can make mistakes",
+        "Asking trusted adults for assistance",
+        "Basic digital safety",
+        "Simple, gentle and developmentally appropriate interactive decisions"
+      ]
+    }
+  ],
+  "future": [
+    "robotics",
+    "autonomous assistants",
+    "emerging intelligent systems"
+  ]
+}

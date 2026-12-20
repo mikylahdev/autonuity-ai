@@ -1,0 +1,50 @@
+{
+  "url": "/academy/family/gift-card/",
+  "section": "academy",
+  "title": "Household Pass gift card",
+  "description": "A printable card for one Household Pass invitation, with To and From fields. A private preview: the pass is not for sale.",
+  "noindex": true,
+  "opens_with": "holiday-four",
+  "crumbs": [
+    [
+      "Academy",
+      "/academy/"
+    ],
+    [
+      "Families",
+      "/academy/family/"
+    ],
+    [
+      "Gift card",
+      null
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Household Pass",
+    "title": "A gift card for each invitation",
+    "lede": "Print one card for each person. Write who it is for, who it is from and one invitation code.",
+    "chips": [
+      {
+        "text": "Private preview",
+        "kind": "draft"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "gift-card",
+      "id": "card",
+      "offer": "holiday-four",
+      "eyebrow": "Printable card",
+      "title": "Fill it in, then print",
+      "card_title": "A place to learn, for one person",
+      "card_text": "This invitation gives one person their own learning path in AUTONUITY Academy, at their own pace, with their own progress.",
+      "how": "To use it, open the AUTONUITY Academy enrolment page, choose a programme, choose “I have a code” and enter the code. A parent or guardian sets up the place for a learner under 18.",
+      "test_line": "Test mode: the Household Pass is not for sale. This card is a preview, not a gift.",
+      "note": "Nothing you type here is sent or saved. Each code works once, for one person.",
+      "print": "Print this card",
+      "no_js": "To print, use your browser’s Print command.",
+      "terms_title": "How the invitations work"
+    }
+  ]
+}

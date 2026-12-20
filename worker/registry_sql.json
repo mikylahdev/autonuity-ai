@@ -1,0 +1,15 @@
+{
+  "_about": "Every query on the early interest registry (the Global Summit's list, closed when the summit was retired on Dec 15, 2026: docs/28), shared by worker/registry.js (Cloudflare D1: leaving only), generator/registry.py (the local prototype, the request tool and the tests, which still make fictional entries to test leaving and the export) and tools/registry_export.py, so all of them run the same SQL. Parameters are numbered: ?1, ?2 and so on. The tables are in worker/migrations/.",
+  "add_wording": "INSERT OR IGNORE INTO consent_wordings (hash, wording, first_used) VALUES (?1, ?2, ?3)",
+  "add_entry": "INSERT INTO registry (ref, created_at, email, email_key, first_name, last_name, country, affiliation, interest, consent_hash, page, review) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12)",
+  "log_given": "INSERT INTO consent_log (ref, email_key, event, at, consent_hash, method, page) VALUES (?1, ?2, 'given', ?3, ?4, ?5, ?6)",
+  "find_entry": "SELECT r.email_key AS email_key, (SELECT COUNT(*) FROM registry x WHERE x.email_key = r.email_key AND x.withdrawn_at IS NULL) AS active FROM registry r WHERE r.ref = ?1",
+  "withdraw": "UPDATE registry SET withdrawn_at = ?2, email = NULL, first_name = NULL, last_name = NULL, country = NULL, affiliation = NULL, interest = NULL WHERE email_key = ?1 AND withdrawn_at IS NULL",
+  "log_withdrawn": "INSERT INTO consent_log (ref, email_key, event, at, consent_hash, method, page) VALUES (?1, ?2, 'withdrawn', ?3, NULL, ?4, NULL)",
+  "export_active": "SELECT ref, created_at, email, email_key, first_name, last_name, country, affiliation, interest, consent_hash, page FROM registry WHERE review = 'ok' AND withdrawn_at IS NULL ORDER BY created_at, ref",
+  "export_flagged": "SELECT ref, created_at, email, email_key, first_name, last_name, country, affiliation, interest, consent_hash, page FROM registry WHERE review = 'spam' AND withdrawn_at IS NULL ORDER BY created_at, ref",
+  "export_withdrawn": "SELECT ref, email_key, withdrawn_at FROM registry WHERE withdrawn_at IS NOT NULL ORDER BY withdrawn_at, ref",
+  "export_wordings": "SELECT hash, wording, first_used FROM consent_wordings ORDER BY first_used, hash",
+  "export_log": "SELECT ref, email_key, event, at, consent_hash, method, page FROM consent_log ORDER BY id",
+  "counts": "SELECT review, CASE WHEN withdrawn_at IS NULL THEN 0 ELSE 1 END AS withdrawn, COUNT(*) AS entries FROM registry GROUP BY 1, 2 ORDER BY 1, 2"
+}

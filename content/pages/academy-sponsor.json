@@ -1,0 +1,72 @@
+{
+  "url": "/academy/sponsor/",
+  "section": "academy",
+  "requires_commerce": true,
+  "search": {
+    "k": "Academy",
+    "w": 2
+  },
+  "title": "AUTONUITY Access",
+  "search_title": "Sponsor learners at AUTONUITY Academy",
+  "description": "AUTONUITY Access: individuals, companies, foundations and philanthropic organizations can fund AUTONUITY Academy places for underserved students, schools and communities.",
+  "crumbs": [
+    [
+      "Academy",
+      "/academy/"
+    ],
+    [
+      "Sponsor learners",
+      null
+    ]
+  ],
+  "scripts": [
+    "module:/static/js/academy-pay.js"
+  ],
+  "hero": {
+    "compact": true,
+    "eyebrow": "Sponsored digital places",
+    "title": "AUTONUITY Access",
+    "lede": "Fund AUTONUITY Academy places for underserved students, schools and communities. A sponsored place is free to the learner and gives exactly the same programme, assessments and certificate as any other.",
+    "chips": [
+      {
+        "text": "Planning benchmark",
+        "kind": "draft"
+      }
+    ],
+    "treatment": "horizon"
+  },
+  "sections": [
+    {
+      "type": "split",
+      "id": "how",
+      "eyebrow": "How sponsorship works",
+      "title": "{{price.sponsor}} per sponsored learner, as a planning benchmark",
+      "text": "We use {{price.sponsor}} per sponsored learner as an initial planning benchmark, subject to future validation. At that rate, 1,000 sponsored learners would be 5,000 US dollars.\n\nTell us how many learners you would like to fund, and for whom. We reply with what the places would fund and how to pay: by bank transfer, through Wise Business or with an invoice paid online through Stripe. Nothing is charged by this form.\n\nA sponsored place includes the programme’s North Star scenarios as each is reviewed and released: realistic, fictional practice with feedback on every decision.",
+      "aside": {
+        "type": "ticks",
+        "title": "What stays true",
+        "items": [
+          "Every sponsored learner gets the same programme, assessments and certificate",
+          "Places go to underserved students, schools or communities, or wherever the need is greatest",
+          "Reports to sponsors show how many places were used, never who the learners are",
+          "AUTONUITY does not issue official donation receipts for income tax purposes"
+        ]
+      }
+    },
+    {
+      "type": "pricing-mode",
+      "id": "test-mode"
+    },
+    {
+      "type": "academy-app",
+      "app": "sponsor",
+      "id": "sponsor",
+      "label": "Offer to sponsor learners"
+    },
+    {
+      "type": "notice",
+      "kind": "info",
+      "text": "No sponsorships are confirmed yet. A sponsor will be named here only with its agreement."
+    }
+  ]
+}

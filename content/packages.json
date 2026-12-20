@@ -1,0 +1,211 @@
+{
+  "format": "autonuity-packages/1",
+  "pages": {
+    "/academy/institutions/corporations/": {
+      "packages": {
+        "eyebrow": "Workshops for teams",
+        "title": "Practical AI productivity and human oversight",
+        "intro": "For Ontario teams that draft client messages, check research or summarize reports. Bring a workflow your team wants to improve: we practise on fictional examples.",
+        "notes": [
+          "Choose on-site or virtual delivery. Certificates document completed learning. Have the appropriate internal owner review policy drafts before adoption.",
+          "Prices are in Canadian dollars, as are AUTONUITY Academy's learner fees. Applicable taxes, dates and licence terms are confirmed in writing."
+        ]
+      },
+      "after_packages": [
+        {
+          "type": "table",
+          "id": "agenda",
+          "eyebrow": "The working session",
+          "title": "What your team practises in three hours",
+          "columns": [
+            "Time",
+            "What you practise"
+          ],
+          "rows": [
+            [
+              "0 to 35 minutes",
+              "See how a convincing draft can contain invented details. Identify a claim that needs a primary source."
+            ],
+            [
+              "35 to 80 minutes",
+              "Check a draft for accuracy, tone and bias, privacy, and the required reviewer. Name who can approve it."
+            ],
+            [
+              "80 to 135 minutes",
+              "Take a short break. Compare a public summary, an internal draft and a client reply. Remove unnecessary inputs."
+            ],
+            [
+              "135 to 180 minutes",
+              "Classify new requests as green, yellow or red. Practise stopping a task and reporting a mistake."
+            ]
+          ]
+        }
+      ],
+      "request": {
+        "eyebrow": "Ask for dates",
+        "text": "Tell us your organization, how many people would take part and two dates that could work. We reply to talk through your team's tasks and the right scope.",
+        "after": [
+          "We reply to your work email to talk through the scope and dates.",
+          "The scope, dates and terms are agreed in writing.",
+          "Nothing is booked until an agreement is signed."
+        ]
+      }
+    },
+    "/academy/institutions/schools/": {
+      "packages": {
+        "eyebrow": "Workshops and school-year partnerships",
+        "title": "AI literacy for schools and camps",
+        "intro": "A voice assistant suggests an answer. A video looks real. What could a child do next? Our activities give students time to ask questions, look for evidence and decide with a trusted adult.",
+        "notes": [
+          "Learners under 18 always join through their school or camp. A request never needs a student's name or details, and no student needs an email address.",
+          "Ask about a separate shorter activity for ages 4 to 7.",
+          "Prices are in Canadian dollars, as are AUTONUITY Academy's learner fees. Applicable taxes, dates and licence terms are confirmed in writing."
+        ]
+      },
+      "after_packages": [
+        {
+          "type": "table",
+          "id": "ages",
+          "eyebrow": "By age",
+          "title": "What each age group practises",
+          "columns": [
+            "Age group",
+            "Learning goal",
+            "Activity"
+          ],
+          "rows": [
+            [
+              "Kids, 4 to 7",
+              "Tell a person from a smart toy. Keep names, photos and addresses private.",
+              "A 45-minute session of stories, sorting cards and movement. No personal device required."
+            ],
+            [
+              "Junior, 8 to 12",
+              "Recognize that systems learn patterns and can make a mistake.",
+              "Pairs compare two headlines, find the original source and spot missing information."
+            ],
+            [
+              "Youth, 13 to 17",
+              "Check claims, consider bias and follow classroom integrity rules.",
+              "Review a fictional assignment. Decide what help is allowed, verify a source and explain the work."
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "id": "camp-week",
+          "eyebrow": "The five-day camp module",
+          "title": "What a week looks like",
+          "items": [
+            {
+              "title": "Monday",
+              "text": "Sort people and tools."
+            },
+            {
+              "title": "Tuesday",
+              "text": "Compare two claims."
+            },
+            {
+              "title": "Wednesday",
+              "text": "Protect a fictional profile."
+            },
+            {
+              "title": "Thursday",
+              "text": "Check a source."
+            },
+            {
+              "title": "Friday",
+              "text": "Teach the group one verification habit."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "id": "school-year",
+          "band": true,
+          "eyebrow": "A school-year partnership",
+          "title": "A sample year",
+          "text": "For the 2027–28 school year, give faculty, students and families a shared way to check information, explain acceptable help and keep private details out of AI tools.",
+          "items": [
+            {
+              "title": "August or September",
+              "text": "Train faculty and agree on age groups, access, family communication and assessment, with approved identifiers and a named school administrator."
+            },
+            {
+              "title": "Fall and winter",
+              "text": "Run division activities and involve families. Compare how students check sources before and after practice, and adjust delivery to the school's needs."
+            },
+            {
+              "title": "Spring",
+              "text": "Review aggregate participation, completion and next steps. Learners receive a completion certificate after the agreed requirements are met."
+            }
+          ]
+        }
+      ],
+      "request": {
+        "eyebrow": "Ask for dates",
+        "text": "Tell us your school or camp, about how many students would take part and two dates that could work. We reply to talk through age groups, safeguards and the right package.",
+        "after": [
+          "We reply to your work email to talk through age groups, safeguards and dates.",
+          "The scope, dates and terms are agreed in writing.",
+          "Nothing is booked until an agreement is signed."
+        ]
+      }
+    },
+    "/academy/institutions/universities-and-colleges/": {
+      "packages": {
+        "eyebrow": "Orientation workshop",
+        "title": "AI at university and college",
+        "intro": "A practical orientation session for students aged 18 to 24. How can you use AI to study, check its work and stay within the rules for a specific assignment?",
+        "notes": [
+          "After orientation, the host can assign 50 places in the Foundations programme. Each learner completes practice and assessment individually. AUTONUITY certificates describe completed learning. Your institution sets its own academic rules.",
+          "Prices are in Canadian dollars, as are AUTONUITY Academy's learner fees. Applicable taxes, dates and licence terms are confirmed in writing."
+        ]
+      },
+      "after_packages": [
+        {
+          "type": "table",
+          "id": "agenda",
+          "eyebrow": "The session",
+          "title": "Sixty minutes of practice",
+          "columns": [
+            "Time",
+            "Focus",
+            "What students practise"
+          ],
+          "rows": [
+            [
+              "0 to 15 minutes",
+              "Check the course rules",
+              "Compare two fictional syllabi. One allows brainstorming with disclosure; the other requires independent work. Practise asking the instructor before using a tool."
+            ],
+            [
+              "15 to 30 minutes",
+              "Check the source",
+              "Find a citation in the library catalogue or publisher record. Look up the author, date and underlying claim. Leave unsupported references out of the assignment."
+            ],
+            [
+              "30 to 45 minutes",
+              "Use your own judgement",
+              "Compare a study outline with the assigned reading. Find one missing perspective and rewrite the idea in your own words."
+            ],
+            [
+              "45 to 60 minutes",
+              "Apply the habit at work",
+              "Turn the same check into a workplace hand-off. Decide which data to remove, what needs confirmation and who approves the message."
+            ]
+          ]
+        }
+      ],
+      "request": {
+        "eyebrow": "Ask for dates",
+        "text": "Residence teams, student societies and orientation leads can request dates. Tell us your college or team, about how many students and two dates that could work.",
+        "after": [
+          "We reply to your work email to talk through the session and dates.",
+          "The scope, dates and terms are agreed in writing.",
+          "Nothing is booked until an agreement is signed."
+        ]
+      }
+    }
+  }
+}

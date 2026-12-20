@@ -1,0 +1,105 @@
+{
+  "url": "/academy/enrolment/",
+  "section": "academy",
+  "requires_commerce": true,
+  "search": {
+    "k": "Academy",
+    "w": 3
+  },
+  "title": "Enrolment and fees",
+  "search_title": "AUTONUITY Academy enrolment and fees",
+  "description": "AUTONUITY Academy enrolment: a programme fee of {{price.standard}}, which opens every lesson. One-time programme enrolment with lifetime access. No recurring payment required. Subsidized enrolment is {{price.subsidized}}, and sponsored places are free to the learner.",
+  "crumbs": [
+    [
+      "Academy",
+      "/academy/"
+    ],
+    [
+      "Enrolment and fees",
+      null
+    ]
+  ],
+  "scripts": [
+    "module:/static/js/academy-pay.js"
+  ],
+  "hero": {
+    "compact": true,
+    "treatment": "strip",
+    "eyebrow": "AUTONUITY Academy",
+    "title": "Enrolment and fees",
+    "lede": "A programme fee in {{currency}}: one-time programme enrolment with lifetime access. No recurring payment required. Enrolment opens every lesson and activity, with saved progress, the programme’s own final check and its certificate.",
+    "chips": [
+      {
+        "text": "One-time fee",
+        "kind": "ok"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "pricing-mode",
+      "id": "test-mode"
+    },
+    {
+      "type": "pricing-individual",
+      "id": "fees",
+      "eyebrow": "Fees",
+      "title": "Three ways to enrol",
+      "intro": "Choose the pathway that fits. Whatever pays for the place, every learner gets the same programme, the same assessments and the same certificate."
+    },
+    {
+      "type": "academy-app",
+      "app": "enrol",
+      "id": "enrol",
+      "label": "Enrol in a programme"
+    },
+    {
+      "type": "split",
+      "id": "included",
+      "band": true,
+      "eyebrow": "What enrolment includes",
+      "title": "Everything in the programme, once",
+      "text": "One fee covers the whole programme for one learner: there is nothing more to buy. Retakes are included.\n\n**Learners under 18.** A parent, legal guardian or authorized educational institution manages registration, consent, payment and the certificate. Children are never asked for a personal email address, and they never pay.",
+      "aside": {
+        "type": "ticks",
+        "title": "Included",
+        "items": [
+          "Full programme access: every lesson and activity, with saved progress, retakes included",
+          "The programme’s final check: a graded assessment and task, or, in Kids and Junior, an adult’s check",
+          "The programme’s certificate, at no additional cost, issued only when its conditions are met",
+          "A receipt by email"
+        ]
+      }
+    },
+    {
+      "type": "academy-credentials",
+      "id": "certificates",
+      "eyebrow": "Certificates",
+      "title": "What each programme awards",
+      "intro": "Each programme has its own certificate. This is shown again in the order summary before any payment."
+    },
+    {
+      "type": "cards",
+      "id": "other-ways",
+      "eyebrow": "Other ways in",
+      "title": "Schools, organizations and sponsors",
+      "columns": 2,
+      "items": [
+        {
+          "icon": "cap",
+          "title": "Institutional enrolment",
+          "href": "/academy/institutions/#enrolment",
+          "cta": "See the per-student rates",
+          "text": "School rates run from {{price.institution_to}} per student for {{institution.smallest}} students to {{price.institution_from}} for {{institution.largest}}, once we have checked the school’s eligibility. Any other number, and any other kind of institution, is priced in a written quotation before anything is invoiced."
+        },
+        {
+          "icon": "handshake",
+          "title": "Sponsor learners",
+          "href": "/academy/sponsor/",
+          "cta": "Sponsor learners",
+          "text": "Individuals, companies, foundations and philanthropic organizations can fund places for underserved students, schools and communities."
+        }
+      ]
+    }
+  ]
+}

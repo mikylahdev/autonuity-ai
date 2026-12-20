@@ -1,0 +1,344 @@
+{
+ "_about": "Made by build.py from content/enquiries.json and content/catalogue.json: never edit by hand.",
+ "schema": "workshop.enquiry.v1",
+ "catalogue_version": "2026-12-16.1",
+ "timezone": "America/Toronto",
+ "max_days_ahead": 730,
+ "room_options": [
+  "step-free",
+  "hearing-loop",
+  "display",
+  "audio",
+  "virtual"
+ ],
+ "consent": {
+  "purpose": "workshop-news",
+  "version": "workshop-news-v1:e1eac0c0a05e"
+ },
+ "messages": {
+  "origin": "This form only accepts requests from this site.",
+  "closed": "Workshop requests open when the website launches. Until then, nothing is stored or sent.",
+  "unavailable": "We couldn't save your request just now, so nothing was saved. Please try again in a few minutes.",
+  "too_large": "That request is too large.",
+  "unreadable": "We couldn't read that request. Please reload the page and try again.",
+  "slow_down": "Too many requests from this connection. Please wait a minute and try again.",
+  "spam_check": "Please complete the spam check and try again.",
+  "review": "We already have a request with this reference but different details. We've kept both for a person to check, and nothing was changed.",
+  "stale": "This form is out of date. Please reload the page and try again.",
+  "unexpected": "This form sent something we don't accept. Please reload the page and try again.",
+  "invalid": "Please choose one of the options.",
+  "required": "Please fill this in.",
+  "choose_offer": "Please choose a package.",
+  "offer": "Please choose one of the packages listed.",
+  "email": "Please enter a valid work email, like name@organization.org.",
+  "phone": "Please enter a phone number with 7 to 15 digits, or leave it blank.",
+  "date": "Please enter a date as year-month-day, like 2027-03-15.",
+  "date_future": "Please choose a date after today.",
+  "date_far": "Please choose a date within the next two years.",
+  "date_twice": "Please choose two different dates, or leave the second one blank.",
+  "headcount": "Please enter a number from 1 to {max}.",
+  "check": "Please check the highlighted fields.",
+  "too_short": "Please enter at least 2 characters.",
+  "too_long": "Please keep this under {max} characters.",
+  "name_only": "Please enter a name only: no email addresses, links or long numbers.",
+  "duplicate": "We already had this request, so nothing new was created.",
+  "local": "This private preview keeps the request on this computer. No email was sent and nothing was passed on.",
+  "offline": "You seem to be offline. Your answers are still here: please try again when you're connected.",
+  "timeout": "We couldn't confirm that your request was saved. Please try again: pressing the button again won't create a second request.",
+  "sending": "Sending your request…"
+ },
+ "labels": {
+  "offer": "Package",
+  "organization": "Organization",
+  "contact_name": "Your name",
+  "work_email": "Work email",
+  "phone": "Phone (optional)",
+  "date_1": "Preferred date",
+  "date_2": "Second choice (optional)",
+  "part_of_day": "Time of day",
+  "headcount": "Expected number of people",
+  "room": "Room needs (optional)",
+  "marketing": "Workshop news (optional)"
+ },
+ "success": {
+  "title": "Request received",
+  "paragraphs": [
+   "Thank you. Your request is saved. It is free and provisional: it doesn't reserve a date or commit you to anything.",
+   "We'll reply to your work email to talk through dates and details. Nothing is booked until an agreement is signed."
+  ]
+ },
+ "routes": {
+  "/workshops/seniors/": {
+   "offers": {},
+   "fields": {
+    "organization": {
+     "required": true,
+     "max": 120
+    },
+    "contact_name": {
+     "required": true,
+     "max": 100
+    },
+    "work_email": {
+     "required": true
+    },
+    "phone": {
+     "required": false
+    },
+    "date_1": {
+     "required": true
+    },
+    "date_2": {
+     "required": false
+    },
+    "part_of_day": {
+     "required": false
+    },
+    "headcount": {
+     "required": true,
+     "max": 200
+    },
+    "room": {
+     "required": false,
+     "options": [
+      "step-free",
+      "hearing-loop",
+      "display",
+      "audio"
+     ]
+    },
+    "marketing": {
+     "required": false
+    }
+   },
+   "labels": {
+    "offer": "Package",
+    "organization": "Residence or organization",
+    "contact_name": "Your name",
+    "work_email": "Work email",
+    "phone": "Phone (optional)",
+    "date_1": "Preferred date",
+    "date_2": "Second choice (optional)",
+    "part_of_day": "Time of day",
+    "headcount": "Expected number of residents",
+    "room": "Room needs (optional)",
+    "marketing": "Workshop news (optional)"
+   },
+   "success": {
+    "title": "Request received",
+    "paragraphs": [
+     "Thanks for your interest. Your request is saved. It is free and provisional: it doesn't reserve a date or commit you to anything.",
+     "We'll check the dates and contact you about the room and materials. A date is reserved only once the agreement is signed and the reservation payment has cleared."
+    ]
+   }
+  },
+  "/workshops/sponsor/": {
+   "offers": {},
+   "fields": {
+    "organization": {
+     "required": true,
+     "max": 120
+    },
+    "contact_name": {
+     "required": true,
+     "max": 100
+    },
+    "work_email": {
+     "required": true
+    },
+    "phone": {
+     "required": false
+    },
+    "marketing": {
+     "required": false
+    }
+   },
+   "labels": {
+    "offer": "Sponsorship",
+    "organization": "Business or organization",
+    "contact_name": "Your name",
+    "work_email": "Work email",
+    "phone": "Phone (optional)",
+    "date_1": "Preferred date",
+    "date_2": "Second choice (optional)",
+    "part_of_day": "Time of day",
+    "headcount": "Expected number of people",
+    "room": "Room needs (optional)",
+    "marketing": "Workshop news (optional)"
+   }
+  },
+  "/academy/institutions/corporations/": {
+   "offers": {},
+   "fields": {
+    "organization": {
+     "required": true,
+     "max": 120
+    },
+    "contact_name": {
+     "required": true,
+     "max": 100
+    },
+    "work_email": {
+     "required": true
+    },
+    "phone": {
+     "required": false
+    },
+    "date_1": {
+     "required": true
+    },
+    "date_2": {
+     "required": false
+    },
+    "part_of_day": {
+     "required": false
+    },
+    "headcount": {
+     "required": true,
+     "max": 1000
+    },
+    "room": {
+     "required": false,
+     "options": [
+      "display",
+      "audio",
+      "step-free",
+      "hearing-loop",
+      "virtual"
+     ]
+    },
+    "marketing": {
+     "required": false
+    }
+   },
+   "labels": {
+    "offer": "Package",
+    "organization": "Company or organization",
+    "contact_name": "Your name",
+    "work_email": "Work email",
+    "phone": "Phone (optional)",
+    "date_1": "Preferred date",
+    "date_2": "Second choice (optional)",
+    "part_of_day": "Time of day",
+    "headcount": "Expected number of participants",
+    "room": "Room needs (optional)",
+    "marketing": "Workshop news (optional)"
+   }
+  },
+  "/academy/institutions/schools/": {
+   "offers": {},
+   "fields": {
+    "organization": {
+     "required": true,
+     "max": 120
+    },
+    "contact_name": {
+     "required": true,
+     "max": 100
+    },
+    "work_email": {
+     "required": true
+    },
+    "phone": {
+     "required": false
+    },
+    "date_1": {
+     "required": true
+    },
+    "date_2": {
+     "required": false
+    },
+    "part_of_day": {
+     "required": false
+    },
+    "headcount": {
+     "required": true,
+     "max": 5000
+    },
+    "room": {
+     "required": false,
+     "options": [
+      "display",
+      "audio",
+      "step-free",
+      "hearing-loop"
+     ]
+    },
+    "marketing": {
+     "required": false
+    }
+   },
+   "labels": {
+    "offer": "Package",
+    "organization": "School, board or camp",
+    "contact_name": "Your name (staff member)",
+    "work_email": "Work email (staff address, never a student's)",
+    "phone": "Phone (optional)",
+    "date_1": "Preferred date",
+    "date_2": "Second choice (optional)",
+    "part_of_day": "Time of day",
+    "headcount": "Expected number of learners",
+    "room": "Room needs (optional)",
+    "marketing": "Workshop news (optional)"
+   }
+  },
+  "/academy/institutions/universities-and-colleges/": {
+   "offers": {},
+   "fields": {
+    "organization": {
+     "required": true,
+     "max": 120
+    },
+    "contact_name": {
+     "required": true,
+     "max": 100
+    },
+    "work_email": {
+     "required": true
+    },
+    "phone": {
+     "required": false
+    },
+    "date_1": {
+     "required": true
+    },
+    "date_2": {
+     "required": false
+    },
+    "part_of_day": {
+     "required": false
+    },
+    "headcount": {
+     "required": true,
+     "max": 2000
+    },
+    "room": {
+     "required": false,
+     "options": [
+      "display",
+      "audio",
+      "step-free",
+      "hearing-loop",
+      "virtual"
+     ]
+    },
+    "marketing": {
+     "required": false
+    }
+   },
+   "labels": {
+    "offer": "Package",
+    "organization": "College, university or team",
+    "contact_name": "Your name",
+    "work_email": "Work email",
+    "phone": "Phone (optional)",
+    "date_1": "Preferred date",
+    "date_2": "Second choice (optional)",
+    "part_of_day": "Time of day",
+    "headcount": "Expected number of students",
+    "room": "Room needs (optional)",
+    "marketing": "Workshop news (optional)"
+   }
+  }
+ }
+}

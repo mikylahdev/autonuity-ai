@@ -1,0 +1,47 @@
+{
+  "url": "/contact/",
+  "section": "about",
+  "title": "Contact",
+  "description": "Contact AUTONUITY: general enquiries, media requests, research and privacy requests. A person reads every message.",
+  "crumbs": [
+    [
+      "Contact",
+      null
+    ]
+  ],
+  "search": {
+    "g": [
+      "email",
+      "contact",
+      "media",
+      "press"
+    ],
+    "w": 3
+  },
+  "hero": {
+    "eyebrow": "Contact",
+    "title": "Contact us",
+    "lede": "A person reads every message. Choose the route that fits, or use the form below."
+  },
+  "sections": [
+    {
+      "type": "contacts",
+      "keys": [
+        "general",
+        "privacy"
+      ],
+      "columns": 2
+    },
+    {
+      "type": "form",
+      "form": "contact",
+      "eyebrow": "Message us",
+      "title": "Prefer a form?",
+      "text": "It reaches the same inbox. For [partnerships](/community/partnerships/) or [article pitches](/community/write-for-us/), the dedicated forms help us reply faster.",
+      "points": [
+        "Based in Toronto, Canada",
+        "We aim to reply within five business days"
+      ]
+    }
+  ]
+}

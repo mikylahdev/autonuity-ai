@@ -1,0 +1,383 @@
+{
+  "hub_url": "/academy/institutions/",
+  "statuses": {
+    "available": [
+      "Available now",
+      "ok"
+    ],
+    "preparing": [
+      "In preparation",
+      "target"
+    ],
+    "planned": [
+      "Planned",
+      "plan"
+    ]
+  },
+  "shared": {
+    "free_note": {
+      "if_commerce": "Our public resources are free for every institution, now and later. Learner places, which open the full programme with progress, assessments and certificates, are priced per student, and sponsored places are free to learners.",
+      "else": "Our core education is free, for every institution, now and later. Nothing on these pages is for sale."
+    },
+    "honesty_note": "No institutional partnerships are confirmed yet. When one is, it will be listed here with the institution's agreement."
+  },
+  "audiences": [
+    {
+      "id": "schools",
+      "title": "Schools",
+      "icon": "cap",
+      "summary": "For teachers and school leaders preparing to talk with students and colleagues about AI that acts.",
+      "lede": "Students are growing up alongside AI systems that act on their own. Teachers and school leaders need to understand those systems first, and to know when a person must step in.",
+      "who": "Teachers, school leaders and support staff",
+      "why": "Schools are adopting AI tools quickly, often before staff have had time to learn how they work. Educators who understand oversight can make safer choices for their students, and teach the judgement behind them.",
+      "offers": [
+        {
+          "title": "North Star for school staff",
+          "text": "The simulator's practice scenarios, for teachers and leaders to explore on their own or together.",
+          "status": "preparing"
+        },
+        {
+          "title": "Free guides for the staff room",
+          "text": "Plain-language explanations of AI, agentic AI and human oversight, each labelled with its evidence.",
+          "status": "available",
+          "href": "/resources/start-here/"
+        },
+        {
+          "title": "A version for students",
+          "text": "North Star's pilot is for adults. Any version for students will come only after review for their age and needs.",
+          "status": "planned"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Start with the guides",
+          "text": "Share the free [Start here](/resources/start-here/) path with your staff."
+        },
+        {
+          "title": "Tell us about your school",
+          "text": "What your staff need decides what we prepare next."
+        },
+        {
+          "title": "Join the pilot",
+          "text": "Staff can take part in North Star's pilot once it opens."
+        }
+      ]
+    },
+    {
+      "id": "universities-and-colleges",
+      "title": "Universities and colleges",
+      "icon": "book",
+      "summary": "For instructors, programme leads and student services bringing AI oversight into courses and training.",
+      "lede": "Graduates will supervise AI agents in almost every field. Universities and colleges can make that judgement part of what they teach, in any discipline.",
+      "who": "Instructors, programme leads, teaching centres and student services",
+      "why": "Today's students will be responsible for AI systems at work. Practising oversight decisions in a safe setting builds judgement that lectures alone cannot.",
+      "offers": [
+        {
+          "title": "North Star in a course",
+          "text": "Practice scenarios an instructor can set as an activity, with the baseline and post-training assessments to show what changed.",
+          "status": "preparing"
+        },
+        {
+          "title": "A facilitator guide",
+          "text": "How to run a North Star session, lead the discussion and adapt it to a discipline.",
+          "status": "preparing"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Try the simulator",
+          "text": "See how [North Star](/academy/north-star/) works, with its sample scenarios."
+        },
+        {
+          "title": "Tell us about your course",
+          "text": "Its subject and its students help us plan the next scenarios."
+        },
+        {
+          "title": "Run a pilot session",
+          "text": "Once the pilot opens, use North Star with a class and share what you learn."
+        }
+      ]
+    },
+    {
+      "id": "libraries",
+      "title": "Public libraries",
+      "icon": "archive",
+      "summary": "For library staff who help their communities make sense of new technology.",
+      "lede": "Libraries are where many people go to learn about new technology. North Star is designed so that library staff can learn it, then share it.",
+      "who": "Library staff, digital literacy teams and programme coordinators",
+      "why": "Everyone deserves to understand the AI systems that increasingly act on their behalf, not only people who work in technology. Libraries reach people that other programmes miss.",
+      "offers": [
+        {
+          "title": "North Star for staff and patrons",
+          "text": "Practice scenarios set in familiar places, such as a community centre or a library desk.",
+          "status": "preparing"
+        },
+        {
+          "title": "A ready-to-run session",
+          "text": "A facilitator guide and printable materials for a drop-in or scheduled programme.",
+          "status": "preparing"
+        },
+        {
+          "title": "Free guides and a glossary",
+          "text": "Plain-language explanations to share with patrons, at no cost.",
+          "status": "available",
+          "href": "/resources/glossary/"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Explore the guides",
+          "text": "Start with [What is agentic AI?](/resources/what-is-agentic-ai/) and the [glossary](/resources/glossary/)."
+        },
+        {
+          "title": "Tell us about your library",
+          "text": "Your community and your programmes help us shape the materials."
+        },
+        {
+          "title": "Host a session",
+          "text": "When the facilitator guide is ready, run North Star as a library programme."
+        }
+      ]
+    },
+    {
+      "id": "community-organizations",
+      "title": "Community organizations",
+      "icon": "users",
+      "summary": "For nonprofits and community groups adopting AI tools with small teams and big responsibilities.",
+      "lede": {
+        "if_commerce": "Small organizations are adopting AI tools with few staff and no specialists. North Star gives their people practical oversight skills.",
+        "else": "Small organizations are adopting AI tools with few staff and no specialists. North Star gives their people practical oversight skills."
+      },
+      "who": "Staff and volunteers of nonprofits, charities and community groups",
+      "why": "When an AI agent schedules, sorts or replies on a community organization's behalf, the people it serves feel its mistakes first. Their staff deserve the skills to catch them.",
+      "offers": [
+        {
+          "title": "North Star for small teams",
+          "text": "Short scenarios about everyday tasks, such as messages, applications and records.",
+          "status": "preparing"
+        },
+        {
+          "title": "The human oversight checklist",
+          "text": "A practical checklist for deciding who approves what an agent does.",
+          "status": "available",
+          "href": "/resources/human-oversight-checklist/"
+        },
+        {
+          "title": "A session for your team",
+          "text": "Materials to run a group session at a staff or volunteer meeting.",
+          "status": "preparing"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Use the checklist",
+          "text": "Try the [human oversight checklist](/resources/human-oversight-checklist/) with your team."
+        },
+        {
+          "title": "Tell us how you use AI",
+          "text": "The tools you use help us write scenarios that fit your work."
+        },
+        {
+          "title": "Join the pilot",
+          "text": "Small-organization staff are part of North Star's proposed pilot audience."
+        }
+      ]
+    },
+    {
+      "id": "public-institutions",
+      "title": "Public institutions",
+      "icon": "scale",
+      "summary": "For public bodies whose staff will oversee AI agents that serve the public.",
+      "lede": {
+        "if_commerce": "When a public service uses AI agents, the people who oversee them answer to everyone it serves. North Star helps public servants practise that oversight.",
+        "else": "When a public service uses AI agents, the people who oversee them answer to everyone it serves. North Star helps public servants practise that oversight."
+      },
+      "who": "Staff of government departments, agencies, municipalities and other public bodies",
+      "why": "Decisions in public services affect people who often cannot choose another provider. Staff who supervise AI agents there need to recognize unequal treatment, unauthorized actions and unreliable reports before they reach the public.",
+      "offers": [
+        {
+          "title": "North Star for public servants",
+          "text": "Scenarios set in public services: applications, records and public enquiries.",
+          "status": "planned"
+        },
+        {
+          "title": "The human oversight checklist",
+          "text": "A practical checklist for deciding who approves what an agent does.",
+          "status": "available",
+          "href": "/resources/human-oversight-checklist/"
+        },
+        {
+          "title": "Briefings for teams",
+          "text": "Short sessions for teams preparing to introduce AI agents.",
+          "status": "planned"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Try North Star",
+          "text": "Try the [demonstration](/academy/north-star/simulator/#ns-demo): four short scenarios, about two minutes."
+        },
+        {
+          "title": "Share the checklist",
+          "text": "Use the [human oversight checklist](/resources/human-oversight-checklist/) in your next planning discussion."
+        },
+        {
+          "title": "Start a conversation",
+          "text": "Tell us how your teams are adopting AI, and what they need to oversee it."
+        }
+      ]
+    },
+    {
+      "id": "educators",
+      "title": "Educators",
+      "icon": "pen",
+      "summary": "Toolkits for anyone who teaches: facilitator guides, session plans and materials to download.",
+      "lede": "We create the curriculum once, then equip educators and facilitators to teach it again and again. This is where their toolkits will live.",
+      "who": "Teachers, trainers, librarians and community facilitators",
+      "why": "One facilitator can reach many learners. Toolkits that are free, clear and easy to adapt turn one well-made curriculum into learning in many places.",
+      "offers": [
+        {
+          "title": "Facilitator guide",
+          "text": "How to run North Star with a group: timing, discussion prompts and how to adapt it.",
+          "status": "preparing"
+        },
+        {
+          "title": "Session plans and printable materials",
+          "text": "Ready-to-use plans and handouts, free to download.",
+          "status": "preparing"
+        },
+        {
+          "title": "Guides and downloads",
+          "text": "Our free guides and checklists, available today.",
+          "status": "available",
+          "href": "/resources/downloads/"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Try North Star yourself",
+          "text": "Work through the [simulator](/academy/north-star/simulator/) as a learner first."
+        },
+        {
+          "title": "Tell us what you teach",
+          "text": "Your setting helps us decide what the toolkit needs."
+        },
+        {
+          "title": "Facilitate a pilot session",
+          "text": "Help us test the facilitator guide with a real group."
+        }
+      ]
+    },
+    {
+      "id": "corporations",
+      "title": "Corporations",
+      "icon": "layers",
+      "summary": "For companies whose people supervise AI agents at work, or soon will.",
+      "lede": "When a company deploys AI agents, its people become their supervisors. North Star helps them practise that role before it matters.",
+      "who": "Teams that use, govern or are about to adopt AI agents",
+      "why": "Safeguards are only as good as the people who apply them. Staff who know when to intervene make every other control work better.",
+      "offers": [
+        {
+          "title": "North Star for your staff",
+          "text": {
+            "if_commerce": "The same scenarios, for teams to work through together. The assessments come with learner places.",
+            "else": "The same scenarios and assessments, for teams to work through together."
+          },
+          "status": "preparing"
+        },
+        {
+          "title": "Support our mission",
+          "text": {
+            "if_commerce": "Organizations can fund sponsored places, free to learners, with no influence on what we teach or publish.",
+            "else": "Organizations will be able to support free education through sponsorship, under rules that keep us independent."
+          },
+          "status": {
+            "if_commerce": "available",
+            "else": "planned"
+          },
+          "href": {
+            "if_commerce": "/academy/sponsor/",
+            "else": "/community/partnerships/"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "title": "Try the simulator",
+          "text": "See the [North Star](/academy/north-star/) approach for yourself."
+        },
+        {
+          "title": "Start a conversation",
+          "text": "Tell us about your teams and how they use AI agents."
+        },
+        {
+          "title": "Bring it to your people",
+          "text": "Use North Star with your teams once the pilot opens."
+        }
+      ]
+    },
+    {
+      "id": "partners",
+      "title": "Institutional partners",
+      "icon": "handshake",
+      "summary": {
+        "if_commerce": "For institutions that want to help distribute ethical AI education, or fund sponsored places.",
+        "else": "For institutions that want to help distribute free ethical AI education, or fund it."
+      },
+      "lede": {
+        "if_commerce": "We hope to work with institutions that share our mission: to deliver North Star to their communities, or to fund sponsored places, at no cost to learners.",
+        "else": "We hope to work with institutions that share our mission: to deliver North Star to their communities, or to bring our core education to everyone."
+      },
+      "who": "Associations, public bodies, foundations, universities and companies",
+      "why": "Distribution is how one curriculum reaches many people. Partners who share our mission can bring it to communities we could never reach alone.",
+      "offers": [
+        {
+          "title": "Distribution partnerships",
+          "text": {
+            "if_commerce": "Deliver North Star and its toolkits through your network, with sponsored places at no cost to learners.",
+            "else": "Deliver North Star and its toolkits through your network."
+          },
+          "status": "planned"
+        },
+        {
+          "title": {
+            "if_commerce": "Sponsored places",
+            "else": "Sponsorship of free education"
+          },
+          "text": {
+            "if_commerce": "Support that funds sponsored places, free to learners, with no influence on what we teach or publish.",
+            "else": "Support that keeps our education free, with no influence on what we teach or publish."
+          },
+          "status": {
+            "if_commerce": "available",
+            "else": "planned"
+          },
+          "href": {
+            "if_commerce": "/academy/sponsor/",
+            "else": null
+          }
+        },
+        {
+          "title": "Partnership principles",
+          "text": "The rules every partnership follows, whatever its size.",
+          "status": "available",
+          "href": "/community/partnerships/"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Read our principles",
+          "text": "See [how we partner](/community/partnerships/) and what we never accept."
+        },
+        {
+          "title": "Start a conversation",
+          "text": "Tell us what you have in mind."
+        },
+        {
+          "title": "Agree it in writing",
+          "text": "A partnership begins only with a signed agreement, and only then appears on this site."
+        }
+      ]
+    }
+  ]
+}

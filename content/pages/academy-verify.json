@@ -1,0 +1,38 @@
+{
+  "url": "/academy/verify/",
+  "section": "academy",
+  "search": {
+    "k": "Academy",
+    "w": 2
+  },
+  "title": "Check a certificate",
+  "search_title": "Check a AUTONUITY Academy certificate",
+  "description": "Check a AUTONUITY Academy certificate with its credential ID or QR code: what it was awarded for, when it was issued and whether it is still valid.",
+  "crumbs": [
+    [
+      "Academy",
+      "/academy/"
+    ],
+    [
+      "Check a certificate",
+      null
+    ]
+  ],
+  "scripts": [
+    "module:/static/js/academy-verify.js"
+  ],
+  "hero": {
+    "compact": true,
+    "eyebrow": "AUTONUITY Academy",
+    "title": "Check a certificate",
+    "lede": "Every certificate has a unique credential ID and a QR code. Nobody’s results are ever public."
+  },
+  "sections": [
+    {
+      "type": "academy-app",
+      "app": "verify",
+      "id": "verify",
+      "label": "Check a certificate"
+    }
+  ]
+}

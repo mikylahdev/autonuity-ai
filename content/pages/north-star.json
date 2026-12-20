@@ -1,0 +1,261 @@
+{
+  "url": "/academy/north-star/",
+  "section": "academy",
+  "title": "North Star, the AUTONUITY Simulator",
+  "search_title": "North Star",
+  "description": "North Star, the AUTONUITY Simulator: an interactive learning environment where people of all ages practise understanding, questioning and supervising autonomous technologies through realistic, simulated scenarios.",
+  "crumbs": [
+    [
+      "Academy",
+      "/academy/"
+    ],
+    [
+      "North Star",
+      null
+    ]
+  ],
+  "search": {
+    "k": "Academy",
+    "w": 3
+  },
+  "hero": {
+    "eyebrow": "AUTONUITY Academy · Interactive simulator",
+    "title": "North Star",
+    "subtitle": "The AUTONUITY Simulator",
+    "lede": "An interactive learning environment where people of all ages practise understanding, questioning and supervising autonomous technologies through realistic, simulated scenarios.",
+    "support": "Develop the confidence to recognize risks, exercise independent judgment and know when human intervention is necessary.",
+    "chips": [
+      {
+        "text": "Educational prototype",
+        "kind": "draft"
+      }
+    ],
+    "actions": [
+      {
+        "label": "Try a Free Simulation",
+        "href": "/academy/north-star/try/"
+      },
+      {
+        "label": "Explore the Simulator",
+        "href": "/academy/north-star/simulator/"
+      }
+    ],
+    "aside": {
+      "type": "symbol",
+      "caption": "The North Star. As intelligence evolves, ethics must remain our North Star."
+    }
+  },
+  "sections": [
+    {
+      "type": "split",
+      "id": "practice",
+      "eyebrow": "From knowledge to practice",
+      "title": "Practise the decisions before they are real",
+      "text": "North Star is AUTONUITY’s signature learning simulator, part of AUTONUITY Academy. Learners step into realistic, fictional situations, make decisions and receive explanatory feedback, so the safer response is familiar before a real one is needed.\n\nEach scenario puts you in a fictional situation: you read what is happening, decide what to do, and see why your choice was strong, acceptable or unsafe. Your decisions change what happens next.",
+      "actions": [
+        {
+          "label": "Explore the Simulator",
+          "href": "/academy/north-star/simulator/"
+        }
+      ],
+      "aside": {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Baseline assessment",
+            "text": "A few short questions, before any practice, so you can see where you started."
+          },
+          {
+            "title": "Practice scenarios",
+            "text": "Fictional situations, an activity log to read and decisions to make, with feedback on every choice."
+          },
+          {
+            "title": "Post-training assessment",
+            "text": "New questions on the same modules, to compare with your baseline."
+          },
+          {
+            "title": "Record of completion",
+            "text": "Print or save it, with your name if you want it there. It is not a certification."
+          }
+        ]
+      }
+    },
+    {
+      "type": "split",
+      "id": "try",
+      "band": true,
+      "eyebrow": "Free simulation",
+      "title": "What if a scam call sounds like family?",
+      "text": "Our first free simulation, written for the Senior programme and open to anyone. A familiar-sounding caller asks for urgent help with money. You decide how to respond, pause, check the request on a number you trust and find the right help, with feedback on every choice and the chance to try again.\n\nNo account, nothing to download, and nothing real is ever asked of you: every name and detail is fictional. For a quicker start, the five-question AI Scam Readiness Check asks about five everyday situations.",
+      "actions": [
+        {
+          "label": "Try a Free Simulation",
+          "href": "/academy/north-star/try/"
+        },
+        {
+          "label": "Take the five-question check",
+          "href": "/check/",
+          "kind": "ghost"
+        }
+      ],
+      "aside": {
+        "type": "ticks",
+        "title": "Built for every learner",
+        "items": [
+          "Larger text and higher contrast, at the top of the simulation",
+          "Works with a keyboard and a screen reader",
+          "A complete text version, with every choice explained",
+          "No time limit, no account, nothing to download"
+        ]
+      }
+    },
+    {
+      "type": "ns-programmes",
+      "id": "programmes",
+      "eyebrow": "One simulator, six programmes",
+      "title": "Scenarios for every age",
+      "intro": "North Star is shared by all six Academy programmes, with scenarios whose language, accessibility and difficulty suit each age. Senior comes first, and every age is designed in from the start."
+    },
+    {
+      "type": "ns-curriculum",
+      "id": "curriculum",
+      "band": true,
+      "eyebrow": "The curriculum",
+      "title": "Eight modules, one learning objective each",
+      "intro": "The prototype covers the modules with sample questions and three sample scenarios. The reviewed curriculum, written and checked with independent reviewers, will replace them before any public release."
+    },
+    {
+      "type": "cards",
+      "id": "access",
+      "eyebrow": "Ways to practise",
+      "title": "How people use North Star",
+      "columns": 3,
+      "intro": "There is no separate North Star subscription or checkout. People reach it through the Academy, AUTONUITY Access and institutional licences, at the prices already set for each.",
+      "items": [
+        {
+          "icon": "play",
+          "title": "Free public access",
+          "text": "Selected introductory simulations, open to anyone with no account, each with an invitation to explore the programme it comes from.",
+          "href": "/academy/north-star/try/",
+          "cta": "Try a free simulation"
+        },
+        {
+          "icon": "cap",
+          "title": "Paid digital programmes",
+          "text": "Programme-specific simulations and applied exercises inside each Academy programme, with progress where supported, assessments and a certificate once the programme’s requirements are met.",
+          "href": "/academy/enrolment/",
+          "cta": "Enrolment and fees"
+        },
+        {
+          "icon": "handshake",
+          "title": "AUTONUITY Access",
+          "text": "Sponsored digital places in Academy programmes, with privacy-protective, aggregate impact reports. Sponsors never shape what is taught.",
+          "href": "/academy/sponsor/",
+          "cta": "About AUTONUITY Access"
+        },
+        {
+          "icon": "layers",
+          "title": "Institutional licences",
+          "text": "For schools, libraries, employers and community organizations: the relevant simulation library and updated scenarios as they are released, with group learning, administration and aggregate learning outcomes.",
+          "href": "/academy/institutions/",
+          "cta": "For institutions"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "principles",
+      "eyebrow": "Accessible. Interactive. Private.",
+      "title": "Built for everyone who will supervise AI",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "users",
+          "title": "Accessible",
+          "text": "Plain language and no time limits. It works with a keyboard, a screen reader and browser zoom, and respects reduced motion."
+        },
+        {
+          "icon": "play",
+          "title": "Interactive",
+          "text": "Scenarios branch on your decisions, and every choice comes with feedback that explains it."
+        },
+        {
+          "icon": "lock",
+          "title": "Private",
+          "text": "No account. Your progress stays in your own browser, nothing is sent to us, and you can clear it at any time."
+        }
+      ],
+      "band": true
+    },
+    {
+      "type": "split",
+      "id": "next",
+      "band": false,
+      "eyebrow": "What comes next",
+      "title": "From prototype to a reviewed pilot",
+      "text": "The eventual product will go beyond the demonstration to include practical simulations, permission configuration, audit-record inspection, baseline assessments and measurable learning outcomes.\n\nA reviewed pilot comes first: original branching scenarios, a short curriculum, a facilitator guide, and separate baseline and post-training assessments. It uses fictional settings, synthetic data and simulated tools only, and nothing reaches learners before technical and ethics review.\n\nNorth Star is built to grow with the technology. The same scenario format can take in robotics, autonomous assistants and other emerging intelligent systems as they reach people’s lives.",
+      "aside": {
+        "type": "ticks",
+        "title": "Before any public release",
+        "items": [
+          "Independent technical review",
+          "Independent ethics review",
+          "A pilot with adult learners first",
+          "Results reported with their sample size, drop-outs and limits"
+        ]
+      }
+    },
+    {
+      "type": "split",
+      "id": "educators",
+      "eyebrow": "For educators and facilitators",
+      "title": "Built to be taught",
+      "text": "North Star is designed for groups as well as individuals. A facilitator guide and an educator toolkit are in preparation, so that schools, universities, libraries, community organizations, public institutions and employers can run it with their own people.",
+      "actions": [
+        {
+          "label": "Resources for institutions",
+          "href": "/academy/institutions/"
+        },
+        {
+          "label": "Start a conversation",
+          "href": "/community/partnerships/?interest=education#form-partnerships",
+          "kind": "ghost"
+        }
+      ],
+      "aside": {
+        "type": "card",
+        "icon": "book",
+        "title": "Curriculum · Simulator · Facilitator toolkit",
+        "chip": "In preparation",
+        "chip_kind": "target",
+        "text": {
+          "if_commerce": "The three parts of North Star that institutions will be able to use. The simulator and the facilitator toolkit come at no charge; the curriculum comes with learner places, priced per student, with progress, assessments and certificates.",
+          "else": "The three parts of North Star that institutions will be able to use at no charge."
+        }
+      },
+      "band": true
+    },
+    {
+      "type": "notice",
+      "kind": "info",
+      "title": "Educational prototype",
+      "text": "North Star is education. It is not a professional certification or an operational safety system, it is not a security guarantee, and it does not solve every risk from advanced AI. The current version holds sample content, written to test the simulator."
+    },
+    {
+      "type": "cta",
+      "title": "Try North Star",
+      "text": "In your browser, with no account.",
+      "actions": [
+        {
+          "label": "Try a Free Simulation",
+          "href": "/academy/north-star/try/"
+        },
+        {
+          "label": "Explore the Simulator",
+          "href": "/academy/north-star/simulator/",
+          "kind": "ghost"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "url": "/about/impact/",
+  "section": "about",
+  "title": "Our impact",
+  "search_title": "Impact, verified",
+  "description": {
+    "if_commerce": "What AUTONUITY's education achieves, reported only when it is verified: learner completions, educational outcomes, institutional partnerships and research contributions.",
+    "else": "What AUTONUITY's free education achieves, reported only when it is verified: learner completions, educational outcomes, institutional partnerships and research contributions."
+  },
+  "crumbs": [
+    [
+      "About",
+      "/about/"
+    ],
+    [
+      "Impact",
+      null
+    ]
+  ],
+  "search": {
+    "k": "About",
+    "w": 2
+  },
+  "hero": {
+    "eyebrow": "About · Impact",
+    "title": "Impact you can check",
+    "lede": "We report what our education achieves only when it is verified, with its date and its source. Until then, each measure says so.",
+    "chips": [
+      {
+        "text": "Nothing reported yet",
+        "kind": "plan"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "cards",
+      "id": "intended",
+      "eyebrow": "Our intended impact",
+      "title": "What we are working toward",
+      "intro": "These are the outcomes our education is designed to produce. They are intentions, not results.",
+      "columns": 3,
+      "chip": "Intended",
+      "chip_kind": "plan",
+      "items": [
+        {
+          "icon": "shield",
+          "title": "Safer AI adoption",
+          "text": "People who adopt AI agents know how to supervise them."
+        },
+        {
+          "icon": "scale",
+          "title": "Reduced discrimination",
+          "text": "People recognize unequal treatment by automated systems, and act on it."
+        },
+        {
+          "icon": "user",
+          "title": "Human agency",
+          "text": "People keep meaningful authority over the systems that act for them."
+        },
+        {
+          "icon": "users",
+          "title": "Educated communities",
+          "text": {
+            "if_commerce": "Education reaches people through the institutions they already trust.",
+            "else": "Free education reaches people through the institutions they already trust."
+          }
+        },
+        {
+          "icon": "lock",
+          "title": "Stronger safeguards",
+          "text": "Safeguards work better when the people running them understand them."
+        },
+        {
+          "icon": "globe",
+          "title": "Global human empowerment",
+          "text": "Canada as our starting point. Humanity as our beneficiary."
+        }
+      ]
+    },
+    {
+      "type": "impact",
+      "id": "verified",
+      "band": true,
+      "eyebrow": "Verified results"
+    },
+    {
+      "type": "split",
+      "id": "progress",
+      "eyebrow": "Where we are",
+      "title": "What we have done, and what comes next",
+      "text": "We are a Canadian education company, preparing to launch. So far we have done the groundwork, and we say so plainly: none of it is a learner outcome yet.",
+      "aside": {
+        "type": "ticks",
+        "title": "Done so far",
+        "items": [
+          "Established our organizational identity and mission",
+          "Defined the human preparedness gap",
+          "Chose our focus: a digital learning platform",
+          "Established North Star's educational concept",
+          "Created an interactive conceptual demonstration",
+          {
+            "if_commerce": "Developed the curriculum framework",
+            "else": "Developed the curriculum framework"
+          },
+          "Developed the institutional distribution strategy"
+        ]
+      }
+    },
+    {
+      "type": "split",
+      "id": "next",
+      "band": true,
+      "reverse": true,
+      "eyebrow": "Still to do",
+      "title": "What comes next",
+      "text": "Each of these will be reported here, with evidence, when it happens.",
+      "aside": {
+        "type": "ticks",
+        "title": "Next",
+        "items": [
+          "Complete the legal and privacy review before launch",
+          "Complete independent curriculum and technical reviews",
+          "Build the full North Star platform and run the first educational pilot",
+          "Build institutional partnerships",
+          "Secure grants and sponsorships",
+          "Confirm our participation in Toronto Tech Week",
+          "Deliver and measure educational programmes, and publish verified findings"
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "title": "Help us measure what matters",
+      "text": "Institutions that run North Star with their learners help us learn what works.",
+      "actions": [
+        {
+          "label": "Resources for institutions",
+          "href": "/academy/institutions/"
+        },
+        {
+          "label": "Try North Star",
+          "href": "/academy/north-star/simulator/",
+          "kind": "ghost"
+        }
+      ]
+    }
+  ]
+}

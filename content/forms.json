@@ -1,0 +1,705 @@
+{
+  "version": 1,
+  "privacy_note": "We use your details only to respond to this submission, and we never sell personal information. Read our [privacy notice](/privacy/).",
+  "consent_texts": {
+    "newsletter": "**Yes, email me the AUTONUITY newsletter:** research notes, new resources and platform news. I can unsubscribe at any time.",
+    "academy": "**Yes, email me when the Academy opens** and when new learning resources are published. I can unsubscribe at any time.",
+    "optin": "Also send me the AUTONUITY newsletter. Optional; I can unsubscribe at any time.",
+    "editorial": "I have read the [editorial standards](/about/editorial-standards/), and this pitch is my own work, with any AI assistance described above.",
+    "notify": "**Yes, email me when what I ticked opens.** I can unsubscribe at any time.",
+    "mentor": "**Yes, email me when Mentor opens.** I can unsubscribe at any time."
+  },
+  "registry": {
+    "unsubscribe": {
+      "title": "Leave the Early Interest Registry",
+      "lede": "Select the button below to leave the AUTONUITY early interest list and stop all email from it.",
+      "button": "Leave the registry",
+      "keep": "Changed your mind? Simply close this page: nothing changes unless you select the button.",
+      "done_title": "You have left the registry",
+      "done": "We will not email you from this list again. We have deleted your name and the other details you gave us, and keep only a one-way fingerprint of your email address with the record of your consent and its withdrawal.",
+      "rejoin": "Questions about your details? [Contact us](/contact/).",
+      "invalid_title": "This link is not valid",
+      "invalid": "We could not find a registry entry for this link. To leave the registry, write to [privacy@autonuity.ai](mailto:privacy@autonuity.ai) from the address you registered with, and we will remove you.",
+      "unavailable_title": "Please try again later",
+      "unavailable": "The registry cannot be reached just now, so nothing has changed. Please try again later, or write to [privacy@autonuity.ai](mailto:privacy@autonuity.ai)."
+    }
+  },
+  "forms": {
+    "newsletter": {
+      "title": "Join the newsletter",
+      "intro": "Research notes, new resources and platform news. You can unsubscribe at any time.",
+      "submit": "Subscribe",
+      "destination": "newsletter",
+      "tags": [
+        "newsletter"
+      ],
+      "success": {
+        "title": "Almost there: please confirm",
+        "message": "We have sent a confirmation link to your inbox. You are subscribed only after you click it."
+      },
+      "fields": [
+        {
+          "name": "email",
+          "type": "email",
+          "label": "Email address",
+          "required": true,
+          "max": 254,
+          "autocomplete": "email",
+          "width": "half"
+        },
+        {
+          "name": "first_name",
+          "type": "text",
+          "label": "First name",
+          "max": 80,
+          "autocomplete": "given-name",
+          "width": "half"
+        },
+        {
+          "name": "interests",
+          "type": "checkboxes",
+          "label": "What would you like to hear about?",
+          "hint": "Choose any; we use this only to tailor what we send.",
+          "options": [
+            {
+              "value": "research",
+              "label": "Research"
+            },
+            {
+              "value": "resources",
+              "label": "Learning resources"
+            },
+            {
+              "value": "academy",
+              "label": "Academy"
+            }
+          ]
+        },
+        {
+          "name": "consent",
+          "type": "consent",
+          "text": "newsletter",
+          "required": true,
+          "casl": true,
+          "label": "Newsletter consent",
+          "message": "Please tick the box to confirm you would like to receive the newsletter."
+        }
+      ]
+    },
+    "write-for-us": {
+      "title": "Pitch an article",
+      "intro": "Short pitches are best. If it is a fit, an editor will work with you on a draft.",
+      "submit": "Send pitch",
+      "destination": "inbox",
+      "success": {
+        "title": "Pitch received",
+        "message": "Thank you. We read every pitch and reply when we can take it forward."
+      },
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "label": "Full name",
+          "required": true,
+          "max": 120,
+          "autocomplete": "name",
+          "width": "half"
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "label": "Email address",
+          "required": true,
+          "max": 254,
+          "autocomplete": "email",
+          "width": "half"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "label": "Working title",
+          "required": true,
+          "max": 160
+        },
+        {
+          "name": "format",
+          "type": "radios",
+          "label": "Format",
+          "required": true,
+          "columns": 3,
+          "options": [
+            {
+              "value": "explainer",
+              "label": "Explainer"
+            },
+            {
+              "value": "commentary",
+              "label": "Analysis or commentary"
+            },
+            {
+              "value": "research-summary",
+              "label": "Research summary"
+            },
+            {
+              "value": "case-study",
+              "label": "Case study"
+            },
+            {
+              "value": "tutorial",
+              "label": "Practical guide"
+            },
+            {
+              "value": "other",
+              "label": "Other"
+            }
+          ]
+        },
+        {
+          "name": "topic",
+          "type": "select",
+          "label": "Topic",
+          "options": [
+            {
+              "value": "agentic-ai",
+              "label": "Agentic AI"
+            },
+            {
+              "value": "oversight",
+              "label": "Human oversight"
+            },
+            {
+              "value": "safety-governance",
+              "label": "Safety and governance"
+            },
+            {
+              "value": "ethics",
+              "label": "AI ethics"
+            },
+            {
+              "value": "agent-development",
+              "label": "Building agents"
+            },
+            {
+              "value": "research-methods",
+              "label": "Research methods"
+            },
+            {
+              "value": "other",
+              "label": "Other"
+            }
+          ]
+        },
+        {
+          "name": "pitch",
+          "type": "textarea",
+          "label": "Your pitch",
+          "required": true,
+          "max": 2500,
+          "hint": "What is the argument or finding, who is it for, and what evidence supports it?"
+        },
+        {
+          "name": "samples",
+          "type": "url",
+          "label": "A link to previous writing",
+          "max": 300,
+          "placeholder": "https://"
+        },
+        {
+          "name": "ai_use",
+          "type": "textarea",
+          "label": "Did you use AI tools? How?",
+          "max": 800,
+          "rows": 3,
+          "hint": "AI assistance is fine when it is disclosed; see our editorial standards."
+        },
+        {
+          "name": "standards",
+          "type": "consent",
+          "text": "editorial",
+          "required": true,
+          "label": "Editorial standards",
+          "message": "Please confirm you have read the editorial standards."
+        }
+      ]
+    },
+    "partnerships": {
+      "title": "Start a conversation",
+      "intro": "Tell us about your organization and what you have in mind. A person on the team will reply.",
+      "submit": "Send enquiry",
+      "destination": "inbox",
+      "success": {
+        "title": "Enquiry received",
+        "message": "Thank you. We reply to every partnership enquiry personally."
+      },
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "label": "Full name",
+          "required": true,
+          "max": 120,
+          "autocomplete": "name",
+          "width": "half"
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "label": "Work email",
+          "required": true,
+          "max": 254,
+          "autocomplete": "email",
+          "width": "half"
+        },
+        {
+          "name": "organization",
+          "type": "text",
+          "label": "Organization",
+          "required": true,
+          "max": 160,
+          "autocomplete": "organization",
+          "width": "half"
+        },
+        {
+          "name": "job_title",
+          "type": "text",
+          "label": "Your role",
+          "max": 120,
+          "autocomplete": "organization-title",
+          "width": "half"
+        },
+        {
+          "name": "org_type",
+          "type": "select",
+          "label": "Type of organization",
+          "options": [
+            {
+              "value": "company",
+              "label": "Company"
+            },
+            {
+              "value": "university",
+              "label": "University or research institute"
+            },
+            {
+              "value": "nonprofit",
+              "label": "Non-profit or foundation"
+            },
+            {
+              "value": "public",
+              "label": "Government or public sector"
+            },
+            {
+              "value": "other",
+              "label": "Other"
+            }
+          ]
+        },
+        {
+          "name": "interest",
+          "type": "checkboxes",
+          "label": "What are you interested in?",
+          "required": true,
+          "options": [
+            {
+              "value": "sponsor",
+              "label": "Sponsor learning places",
+              "desc": "Fund digital places through AUTONUITY Access; education stays independent of any sponsor"
+            },
+            {
+              "value": "education",
+              "label": "Education and training"
+            },
+            {
+              "value": "other",
+              "label": "Something else"
+            }
+          ]
+        },
+        {
+          "name": "message",
+          "type": "textarea",
+          "label": "Message",
+          "required": true,
+          "max": 3000
+        },
+        {
+          "name": "newsletter",
+          "type": "consent",
+          "text": "optin",
+          "casl": true,
+          "label": "Newsletter (optional)"
+        }
+      ]
+    },
+    "contribute": {
+      "title": "Make a contribution",
+      "intro": "Suggest a resource, share a responsible-AI initiative, report an outdated link or offer your expertise. Everything is reviewed before anything is published.",
+      "submit": "Send contribution",
+      "destination": "inbox",
+      "success": {
+        "title": "Contribution received",
+        "message": "Thank you. We review every contribution; if we publish something based on it, we will tell you first."
+      },
+      "fields": [
+        {
+          "name": "type",
+          "type": "radios",
+          "label": "What would you like to contribute?",
+          "required": true,
+          "options": [
+            {
+              "value": "resource",
+              "label": "Suggest a resource",
+              "desc": "For the library or reading list"
+            },
+            {
+              "value": "initiative",
+              "label": "Share an initiative",
+              "desc": "A responsible-AI project or programme"
+            },
+            {
+              "value": "correction",
+              "label": "Report an error",
+              "desc": "Or an outdated link"
+            },
+            {
+              "value": "expertise",
+              "label": "Offer expertise",
+              "desc": "Review, advise or volunteer"
+            }
+          ]
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "label": "Title or subject",
+          "required": true,
+          "max": 160
+        },
+        {
+          "name": "link",
+          "type": "url",
+          "label": "Link",
+          "max": 300,
+          "placeholder": "https://"
+        },
+        {
+          "name": "details",
+          "type": "textarea",
+          "label": "Details",
+          "required": true,
+          "max": 3000,
+          "hint": "Why it is useful, who it is for, and anything we should check."
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "label": "Your name",
+          "required": true,
+          "max": 120,
+          "autocomplete": "name",
+          "width": "half"
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "label": "Email address",
+          "required": true,
+          "max": 254,
+          "autocomplete": "email",
+          "width": "half"
+        },
+        {
+          "name": "newsletter",
+          "type": "consent",
+          "text": "optin",
+          "casl": true,
+          "label": "Newsletter (optional)"
+        }
+      ]
+    },
+    "academy-interest": {
+      "title": "Hear when the Academy opens",
+      "intro": "Tell us what you would like to learn. It shapes what we build first.",
+      "submit": "Notify me",
+      "destination": "newsletter",
+      "tags": [
+        "academy-interest"
+      ],
+      "success": {
+        "title": "Thank you",
+        "message": "Please confirm your email address with the link we sent. We will let you know when the first courses open."
+      },
+      "fields": [
+        {
+          "name": "email",
+          "type": "email",
+          "label": "Email address",
+          "required": true,
+          "max": 254,
+          "autocomplete": "email",
+          "width": "half"
+        },
+        {
+          "name": "first_name",
+          "type": "text",
+          "label": "First name",
+          "max": 80,
+          "autocomplete": "given-name",
+          "width": "half"
+        },
+        {
+          "name": "role",
+          "type": "radios",
+          "label": "Which best describes you?",
+          "options": [
+            {
+              "value": "student",
+              "label": "Student"
+            },
+            {
+              "value": "builder",
+              "label": "I build AI systems"
+            },
+            {
+              "value": "governance",
+              "label": "Policy, risk or governance"
+            },
+            {
+              "value": "leader",
+              "label": "Leader or decision-maker"
+            },
+            {
+              "value": "educator",
+              "label": "Educator"
+            },
+            {
+              "value": "curious",
+              "label": "Curious learner"
+            }
+          ]
+        },
+        {
+          "name": "topics",
+          "type": "checkboxes",
+          "label": "What would you like to learn?",
+          "options": [
+            {
+              "value": "foundations",
+              "label": "AI and agent foundations"
+            },
+            {
+              "value": "oversight",
+              "label": "Designing human oversight"
+            },
+            {
+              "value": "governance",
+              "label": "Governance and standards"
+            },
+            {
+              "value": "evaluation",
+              "label": "Evaluating agents"
+            }
+          ]
+        },
+        {
+          "name": "consent",
+          "type": "consent",
+          "text": "academy",
+          "required": true,
+          "casl": true,
+          "label": "Academy updates consent",
+          "message": "Please tick the box so we can email you when the Academy opens."
+        }
+      ]
+    },
+    "notify": {
+      "title": "Hear when it opens",
+      "intro": "Tick what interests you. We’ll email you when it opens.",
+      "submit": "Notify me",
+      "destination": "newsletter",
+      "tags": [
+        "notify"
+      ],
+      "success": {
+        "title": "Thank you",
+        "message": "Please confirm your email address with the link we sent. We’ll email you when what you ticked opens."
+      },
+      "fields": [
+        {
+          "name": "email",
+          "type": "email",
+          "label": "Email address",
+          "required": true,
+          "max": 254,
+          "autocomplete": "email",
+          "width": "half"
+        },
+        {
+          "name": "first_name",
+          "type": "text",
+          "label": "First name",
+          "max": 80,
+          "autocomplete": "given-name",
+          "width": "half"
+        },
+        {
+          "name": "interest",
+          "type": "checkboxes",
+          "label": "What would you like to hear about?",
+          "required": true,
+          "min": 1,
+          "options": [
+            {
+              "value": "professional",
+              "label": "Professional (25–64)",
+              "desc": "Opens April 2027"
+            },
+            {
+              "value": "kids-junior-youth",
+              "label": "Kids, Junior and Youth",
+              "desc": "Opens April 2027"
+            },
+            {
+              "value": "foundations",
+              "label": "Foundations (18–24)",
+              "desc": "Opens September 2027"
+            },
+            {
+              "value": "university",
+              "label": "University Orientation and Student Passes",
+              "desc": "Opens September 2027"
+            },
+            {
+              "value": "holiday-passes",
+              "label": "Holiday Household Passes",
+              "desc": "Opens December 2027"
+            }
+          ]
+        },
+        {
+          "name": "consent",
+          "type": "consent",
+          "text": "notify",
+          "required": true,
+          "casl": true,
+          "label": "Notification consent",
+          "message": "Please tick the box so we can email you when it opens."
+        }
+      ]
+    },
+    "mentor": {
+      "title": "Hear when Mentor opens",
+      "intro": "Leave your email address and we’ll write when Mentor opens. Your question is never sent with it.",
+      "submit": "Notify me",
+      "destination": "newsletter",
+      "tags": [
+        "mentor-waitlist"
+      ],
+      "success": {
+        "title": "Thank you",
+        "message": "Please confirm your email address with the link we sent. We’ll email you when Mentor opens."
+      },
+      "fields": [
+        {
+          "name": "email",
+          "type": "email",
+          "label": "Email address",
+          "required": true,
+          "max": 254,
+          "autocomplete": "email",
+          "width": "half"
+        },
+        {
+          "name": "first_name",
+          "type": "text",
+          "label": "First name",
+          "max": 80,
+          "autocomplete": "given-name",
+          "width": "half"
+        },
+        {
+          "name": "consent",
+          "type": "consent",
+          "text": "mentor",
+          "required": true,
+          "casl": true,
+          "label": "Notification consent",
+          "message": "Please tick the box so we can email you when Mentor opens."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Send a message",
+      "intro": "A person reads every message. For privacy requests, choose “Privacy request” so it reaches the right place.",
+      "submit": "Send message",
+      "destination": "inbox",
+      "success": {
+        "title": "Message sent",
+        "message": "Thank you. We aim to reply within five business days."
+      },
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "label": "Full name",
+          "required": true,
+          "max": 120,
+          "autocomplete": "name",
+          "width": "half"
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "label": "Email address",
+          "required": true,
+          "max": 254,
+          "autocomplete": "email",
+          "width": "half"
+        },
+        {
+          "name": "topic",
+          "type": "select",
+          "label": "Topic",
+          "required": true,
+          "options": [
+            {
+              "value": "general",
+              "label": "General question"
+            },
+            {
+              "value": "media",
+              "label": "Media request"
+            },
+            {
+              "value": "research",
+              "label": "Research"
+            },
+            {
+              "value": "privacy",
+              "label": "Privacy request"
+            },
+            {
+              "value": "accessibility",
+              "label": "Accessibility or website feedback"
+            }
+          ]
+        },
+        {
+          "name": "message",
+          "type": "textarea",
+          "label": "Message",
+          "required": true,
+          "max": 3000
+        },
+        {
+          "name": "newsletter",
+          "type": "consent",
+          "text": "optin",
+          "casl": true,
+          "label": "Newsletter (optional)"
+        }
+      ]
+    }
+  }
+}

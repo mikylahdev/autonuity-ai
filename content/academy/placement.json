@@ -1,0 +1,168 @@
+{
+  "order": [
+    "verification",
+    "privacy",
+    "permissions",
+    "oversight"
+  ],
+  "names": {
+    "intro": "the guided introduction",
+    "verification": "the checking challenge",
+    "privacy": "the privacy challenge",
+    "permissions": "the permissions challenge",
+    "oversight": "the oversight challenge",
+    "challenge": "the advanced challenge"
+  },
+  "programmes": {
+    "kids": {
+      "intro": {
+        "unit": "kids-m1-l1"
+      },
+      "verification": {
+        "unit": "kids-m2-p",
+        "practise": "telling Nova's right answers from its mistakes"
+      },
+      "privacy": {
+        "unit": "kids-m4-p",
+        "practise": "deciding which things stay private"
+      },
+      "permissions": {
+        "unit": "kids-m4-l2",
+        "practise": "asking first, before a photo is taken or shared"
+      },
+      "oversight": {
+        "unit": "kids-m5-p",
+        "practise": "when to stop, check and ask a trusted grown-up"
+      },
+      "challenge": {
+        "unit": "kids-m6-p",
+        "practise": "choosing when a helper is helpful, and when it isn't safe"
+      }
+    },
+    "junior": {
+      "intro": {
+        "unit": "junior-m1-l1"
+      },
+      "verification": {
+        "unit": "junior-m2-p",
+        "practise": "checking an AI answer like a detective"
+      },
+      "privacy": {
+        "unit": "junior-m4-l1",
+        "practise": "deciding what an app really needs to know"
+      },
+      "permissions": {
+        "unit": "junior-m4-p",
+        "practise": "deciding which requests a homework app should get"
+      },
+      "oversight": {
+        "unit": "junior-m5-p",
+        "practise": "checking what an AI planner wants to do before it acts"
+      },
+      "challenge": {
+        "unit": "junior-m3-p",
+        "practise": "testing whether a toy model treats everyone fairly"
+      }
+    },
+    "youth": {
+      "intro": {
+        "unit": "youth-m1-l1"
+      },
+      "verification": {
+        "unit": "youth-m3-p",
+        "practise": "checking an AI summary against sources you trust"
+      },
+      "privacy": {
+        "unit": "youth-m4-l1",
+        "practise": "deciding what data an agent should see"
+      },
+      "permissions": {
+        "unit": "youth-m4-p",
+        "practise": "testing what a homework agent may do before your class uses it"
+      },
+      "oversight": {
+        "unit": "youth-m5-p",
+        "practise": "deciding when to allow, review or stop an agent"
+      },
+      "challenge": {
+        "unit": "youth-m6-p",
+        "practise": "advising on an agent your school plans to use"
+      }
+    },
+    "foundations": {
+      "intro": {
+        "unit": "foundations-m1-l1"
+      },
+      "verification": {
+        "unit": "foundations-m5-l1",
+        "practise": "telling a claimed result from a verified one"
+      },
+      "privacy": {
+        "unit": "foundations-m3-l2",
+        "practise": "weighing purpose and consent when requests conflict"
+      },
+      "permissions": {
+        "unit": "foundations-m3-p",
+        "practise": "deciding what a campus agent may do"
+      },
+      "oversight": {
+        "unit": "foundations-m4-p",
+        "practise": "deciding the requests an agent has escalated to you"
+      },
+      "challenge": {
+        "unit": "foundations-m5-p",
+        "practise": "investigating an incident from the evidence"
+      }
+    },
+    "professional": {
+      "intro": {
+        "unit": "professional-m1-l1"
+      },
+      "verification": {
+        "unit": "professional-m5-l2",
+        "practise": "telling claims from evidence"
+      },
+      "privacy": {
+        "unit": "professional-m3-l1",
+        "practise": "tracing where customer data goes"
+      },
+      "permissions": {
+        "unit": "professional-m3-l2",
+        "practise": "deciding who can approve a payment"
+      },
+      "oversight": {
+        "unit": "professional-m4-p",
+        "practise": "supervising an agent through a working shift"
+      },
+      "challenge": {
+        "unit": "professional-m5-p",
+        "practise": "working through a simulated incident"
+      }
+    },
+    "senior": {
+      "intro": {
+        "unit": "senior-m1-l1"
+      },
+      "verification": {
+        "unit": "senior-m2-p",
+        "practise": "checking messages before you trust them"
+      },
+      "privacy": {
+        "unit": "senior-m4-l1",
+        "practise": "deciding what to share, and what to keep"
+      },
+      "permissions": {
+        "unit": "senior-m4-p",
+        "practise": "choosing what an app may do"
+      },
+      "oversight": {
+        "unit": "senior-m5-p",
+        "practise": "accepting, questioning or refusing an assistant's suggestion"
+      },
+      "challenge": {
+        "unit": "senior-m3-p",
+        "practise": "spotting the warning signs of a scam"
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "url": "/community/contribute/",
+  "section": "community",
+  "title": "Contribute",
+  "description": "Contribute to AUTONUITY: suggest resources, share responsible-AI initiatives, report errors or offer your expertise.",
+  "crumbs": [
+    [
+      "Community",
+      "/community/"
+    ],
+    [
+      "Contribute",
+      null
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Community",
+    "title": "Contribute",
+    "lede": "Help build the most useful free library on responsible agentic AI. Every contribution is reviewed by a person before anything is published."
+  },
+  "sections": [
+    {
+      "type": "cards",
+      "sr_title": "What you can contribute",
+      "columns": 4,
+      "items": [
+        {
+          "icon": "book",
+          "title": "Suggest a resource",
+          "text": "A paper, guide, course or tool that belongs in the library."
+        },
+        {
+          "icon": "globe",
+          "title": "Share an initiative",
+          "text": "A responsible-AI project, programme or community others should know about."
+        },
+        {
+          "icon": "alert",
+          "title": "Report an error",
+          "text": "A mistake, an outdated link or a source that has changed. Thank you."
+        },
+        {
+          "icon": "users",
+          "title": "Offer expertise",
+          "text": "Review resources, advise on research or volunteer your time."
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "form": "contribute"
+    }
+  ]
+}

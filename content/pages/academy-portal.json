@@ -1,0 +1,48 @@
+{
+  "url": "/academy/institutions/portal/",
+  "section": "academy",
+  "search": {
+    "k": "Academy",
+    "w": 2
+  },
+  "title": "Institutions portal",
+  "search_title": "AUTONUITY Academy institutions portal",
+  "description": {
+    "if_commerce": "For verified schools, colleges, employers, libraries, community organizations and care homes: assign a AUTONUITY Academy programme to a group, follow progress, confirm completion and print certificates, for your institution's learner places.",
+    "else": "For verified schools, colleges, employers, libraries, community organizations and care homes: assign a AUTONUITY Academy programme to a group, follow progress, confirm completion and print certificates, free."
+  },
+  "crumbs": [
+    [
+      "Academy",
+      "/academy/"
+    ],
+    [
+      "For institutions",
+      "/academy/institutions/"
+    ],
+    [
+      "Portal",
+      null
+    ]
+  ],
+  "scripts": [
+    "module:/static/js/academy-portal.js"
+  ],
+  "hero": {
+    "compact": true,
+    "eyebrow": "AUTONUITY Academy · For institutions",
+    "title": "Institutions portal",
+    "lede": {
+      "if_commerce": "Groups, progress, confirmations and certificates, for your institution's learner places. Learners use codes, never accounts.",
+      "else": "Groups, progress, confirmations and certificates, free. Learners use codes, never accounts."
+    }
+  },
+  "sections": [
+    {
+      "type": "academy-app",
+      "app": "portal",
+      "id": "portal",
+      "label": "Institutions portal"
+    }
+  ]
+}

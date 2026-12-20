@@ -1,0 +1,77 @@
+{
+  "url": "/resources/start-here/",
+  "section": "resources",
+  "title": "Start here",
+  "description": "A guided learning path from the basics of AI to the oversight of autonomous agents.",
+  "crumbs": [
+    [
+      "Resources",
+      "/resources/"
+    ],
+    [
+      "Start here",
+      null
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Learning path",
+    "title": "Start here",
+    "lede": "A guided path from the basics of AI to the questions that matter most for agents. No technical background needed."
+  },
+  "sections": [
+    {
+      "type": "path",
+      "eyebrow": "Five steps",
+      "title": "From “what is AI?” to oversight in practice",
+      "steps": [
+        {
+          "id": "what-is-ai",
+          "label": "What is AI?"
+        },
+        {
+          "id": "what-is-agentic-ai",
+          "label": "What is agentic AI?"
+        },
+        {
+          "href": "/resources/glossary/",
+          "label": "Learn the key terms",
+          "note": "Glossary · keep it open as you read"
+        },
+        {
+          "id": "human-oversight-checklist",
+          "label": "Oversight in practice"
+        },
+        {
+          "href": "/resources/frameworks/",
+          "label": "Explore the frameworks",
+          "note": "Reading list · standards and papers"
+        }
+      ]
+    },
+    {
+      "type": "loop",
+      "id": "how-agents-work",
+      "band": true
+    },
+    {
+      "type": "resources",
+      "band": true,
+      "eyebrow": "Coming next",
+      "title": "Planned additions to the path",
+      "ids": [
+        "autonomy-levels",
+        "ai-ethics-foundations",
+        "governance-landscape"
+      ]
+    },
+    {
+      "type": "newsletter",
+      "title": "Learn with us",
+      "text": "New resources are announced in the newsletter first.",
+      "points": [
+        "Plain language, with sources",
+        "One email for everything we publish"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "url": "/discover/",
+  "section": "about",
+  "title": "Discover AUTONUITY",
+  "og": "default",
+  "og_chapter": "one-moment",
+  "description": "AUTONUITY is a digital education platform that helps people of all ages understand, question and use autonomous technologies thoughtfully. Try North Star, our interactive learning simulator.",
+  "search": {
+    "k": "Page",
+    "w": 3
+  },
+  "crumbs": [
+    [
+      "Discover",
+      null
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Discover AUTONUITY",
+    "title": "Human intelligence for an autonomous world.",
+    "lede": "Understand, question and navigate autonomous technology with confidence."
+  },
+  "sections": [
+    {
+      "type": "discover-start",
+      "id": "start",
+      "word": {
+        "type": "definition",
+        "id": "philosophy",
+        "title": "autonuity (noun)",
+        "pron": "aw-tuh-NOO-ih-tee",
+        "text": "The ability to understand, question and use autonomous technologies thoughtfully.",
+        "link": {
+          "href": "/about/#our-name",
+          "label": "Discover our philosophy"
+        }
+      },
+      "campaign": {
+        "items": []
+      },
+      "lede": "AUTONUITY is a digital education platform for autonomous technology. Learn at your own pace, practise with fictional scenarios and keep human judgment at the centre.",
+      "returning": {
+        "text": "Have a key or code?",
+        "label": "With a key or code",
+        "links": [
+          {
+            "label": "Resume with my key",
+            "href": "/academy/learn/?with=key"
+          },
+          {
+            "label": "Use a school code",
+            "href": "/academy/learn/?with=code"
+          },
+          {
+            "label": "Staff portal",
+            "href": "/academy/institutions/portal/"
+          }
+        ]
+      },
+      "explore": [
+        {
+          "label": "North Star",
+          "href": "/academy/north-star/",
+          "icon": "play",
+          "text": "Practise realistic, fictional scenarios in our simulator"
+        },
+        {
+          "label": "Research",
+          "href": "/research/",
+          "icon": "flask",
+          "text": "How AI agents can be overseen and held accountable"
+        },
+        {
+          "label": "Resources",
+          "href": "/resources/",
+          "icon": "book",
+          "text": "Free explainers, guides and a glossary, with sources"
+        },
+        {
+          "label": "Community",
+          "href": "/community/",
+          "icon": "users",
+          "text": "Institutional partnerships, educators and volunteers"
+        },
+        {
+          "label": "Enterprise",
+          "href": "/academy/institutions/",
+          "icon": "layers",
+          "text": "Licensed digital access for schools, employers and organizations"
+        },
+        {
+          "label": "Meet the founder",
+          "href": "/about/founder/",
+          "icon": "user",
+          "founder": true,
+          "text": "The founder's bio in full (founder.bios.home in content/site.json), shown in a wide panel below the other tiles since Dec 17, 2026."
+        }
+      ]
+    },
+    {
+      "type": "marquee",
+      "id": "topics",
+      "label": "In the draft curriculum",
+      "items": [
+        {
+          "ref": "north-star:03"
+        },
+        {
+          "ref": "youth:2"
+        },
+        {
+          "ref": "north-star:05"
+        },
+        {
+          "ref": "youth:3"
+        },
+        {
+          "ref": "foundations:4"
+        },
+        {
+          "ref": "north-star:06"
+        },
+        {
+          "ref": "foundations:3"
+        },
+        {
+          "ref": "foundations:1"
+        },
+        {
+          "ref": "youth:6"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "id": "gap",
+      "actions": [
+        {
+          "label": "Find my programme",
+          "href": "/academy/find/"
+        },
+        {
+          "label": "Our impact",
+          "href": "/about/impact/",
+          "kind": "ghost"
+        }
+      ]
+    },
+    {
+      "type": "moment",
+      "id": "one-moment",
+      "chapter": "one-moment",
+      "eyebrow": "From the draft curriculum"
+    },
+    {
+      "type": "steps",
+      "id": "consider",
+      "band": true,
+      "eyebrow": "Before you begin",
+      "title": "What would you do?",
+      "text": "An AI agent does more than answer questions: it is given a goal and takes steps toward it on someone's behalf. So someone has to decide what it may do, and notice when it goes wrong.\n\nStay with each situation for a moment before you look for an answer. All four come from [North Star's demonstration](/academy/north-star/simulator/#ns-demo), where you can answer them and read the reasoning in about two minutes.",
+      "source": "northstar.demonstration.items"
+    },
+    {
+      "type": "split",
+      "id": "north-star",
+      "eyebrow": "Practise with North Star",
+      "title": "North Star, the AUTONUITY Simulator",
+      "text": "North Star is AUTONUITY’s interactive learning environment, where people of all ages practise understanding, questioning and supervising autonomous technologies through realistic, simulated scenarios.\n\nEight modules, from ethical responsibilities to safeguards in practice. A baseline assessment, scenarios that branch on your decisions, and a separate assessment at the end to measure what changed.",
+      "actions": [
+        {
+          "label": "Try a Free Simulation",
+          "href": "/academy/north-star/try/"
+        },
+        {
+          "label": "About North Star",
+          "href": "/academy/north-star/",
+          "kind": "ghost"
+        }
+      ],
+      "aside": {
+        "type": "card",
+        "icon": "play",
+        "title": "Accessible. Interactive. Private.",
+        "chip": "Educational prototype",
+        "chip_kind": "draft",
+        "text": "Runs in your browser, with no account and nothing sent to us.",
+        "points": [
+          "Explanatory feedback on every decision",
+          "Built for keyboards, screen readers and zoom",
+          "For individuals, classrooms, libraries and teams"
+        ]
+      }
+    },
+    {
+      "type": "cards",
+      "id": "begin",
+      "band": true,
+      "eyebrow": "Where to begin",
+      "title": "Begin where you are",
+      "intro": {
+        "if_commerce": "Each programme begins with enrolment, on a private learner key with no name and no email address. Learners under 18 never give us an email address.",
+        "else": "Every lesson and activity opens straight away, with no account. Learners under 18 never give us an email address."
+      },
+      "columns": 3,
+      "items": [
+        {
+          "icon": "book",
+          "title": "Learn the basics",
+          "href": "/resources/start-here/",
+          "cta": "Start here",
+          "text": "Five short steps, in order, from “what is AI?” to oversight in practice. No technical background needed."
+        },
+        {
+          "icon": "cap",
+          "title": "Follow a programme",
+          "href": "/academy/start/",
+          "cta": "Choose a programme",
+          "text": "Six programmes, one for every stage of life, from North Star Kids (ages 4 to 7) to North Star Senior (ages 65 and over), each with six modules and hands-on practice."
+        },
+        {
+          "icon": "users",
+          "title": "Learn together",
+          "href": "/academy/institutions/",
+          "cta": "For institutions",
+          "text": "Teaching a class, running a library programme or training a team? See what we offer schools and organizations, and how to begin."
+        }
+      ]
+    },
+    {
+      "type": "academy-map",
+      "id": "curriculum",
+      "release": true,
+      "eyebrow": "Scope and sequence",
+      "title": "Six programmes, from age 4 to 65 and over",
+      "intro": "The draft curriculum of AUTONUITY Academy. Each programme returns to the same questions, such as fairness, privacy and human choice, at a depth that suits its learners.",
+      "link": {
+        "href": "/academy/",
+        "label": "Explore AUTONUITY Academy"
+      }
+    },
+    {
+      "type": "loop",
+      "id": "how-agents-work",
+      "eyebrow": "A first lesson"
+    },
+    {
+      "type": "split",
+      "id": "evidence",
+      "eyebrow": "How we teach",
+      "title": "Evidence you can weigh for yourself",
+      "text": "Every resource, article and research output on this site says what kind of evidence it is. A peer-reviewed paper, a preprint, one of our own experiments and an opinion piece deserve different levels of confidence, so we label them, and we never blur the difference.\n\nWe also tell you how each piece was made, including where AI helped, and who reviewed it.",
+      "actions": [
+        {
+          "label": "Read our editorial standards",
+          "href": "/about/editorial-standards/",
+          "kind": "ghost"
+        }
+      ],
+      "aside": {
+        "type": "ticks",
+        "title": "Some of the labels you will see",
+        "items": [
+          "**Peer-reviewed:** independently reviewed before publication",
+          "**Preprint:** shared publicly, not yet peer-reviewed",
+          "**Internal experiment:** our own study, with its limits stated",
+          "**Commentary:** a named author's analysis or view",
+          "**Educational:** established knowledge, explained with sources"
+        ]
+      }
+    },
+    {
+      "type": "statement",
+      "source": "question",
+      "eyebrow": "The question behind our research",
+      "attribution": "Our research question",
+      "actions": [
+        {
+          "label": "Explore our research",
+          "href": "/research/",
+          "kind": "ghost"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "offers",
+      "eyebrow": "What we offer",
+      "title": "One digital platform",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "book",
+          "title": "Academy courses",
+          "text": "Structured lessons on how autonomous AI works and is used, in six programmes from age 4 to 65 and over. Senior is available now; the other five open later in 2027.",
+          "href": "/academy/start/",
+          "cta": "Start learning",
+          "chip": "Draft curriculum",
+          "chip_kind": "draft"
+        },
+        {
+          "icon": "spark",
+          "title": "Mentor",
+          "text": "A learning guide that will answer your questions with sources and checks. It isn’t open yet: hear when it opens.",
+          "href": "/mentor/",
+          "cta": "About Mentor",
+          "chip": "Not open yet",
+          "chip_kind": "plan"
+        },
+        {
+          "icon": "handshake",
+          "title": "AUTONUITY Access",
+          "text": "Organizations can fund digital learning places for people who couldn’t otherwise join. Sponsors never shape what is taught.",
+          "href": "/academy/sponsor/",
+          "cta": "About Access"
+        }
+      ]
+    },
+    {
+      "type": "newsletter",
+      "title": "Keep learning with us",
+      "text": "One newsletter for everything we do: new research notes, free resources and platform news.",
+      "points": [
+        "Plain language, with sources",
+        "News of new programmes first",
+        "Unsubscribe in one click, any time"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "url": "/academy/north-star/try/",
+  "section": "academy",
+  "title": "Free simulation: What if a scam call sounds like family?",
+  "search_title": "Free simulation: a scam call that sounds like family",
+  "description": "A free simulation from North Star, AUTONUITY’s interactive simulator: a fictional call from a familiar-sounding voice asking for money. Decide what to do, see why right away and try again. No account needed.",
+  "crumbs": [
+    [
+      "Academy",
+      "/academy/"
+    ],
+    [
+      "North Star",
+      "/academy/north-star/"
+    ],
+    [
+      "Free simulation",
+      null
+    ]
+  ],
+  "search": {
+    "k": "Academy",
+    "w": 3
+  },
+  "scripts": [
+    "/static/js/northstar-try.js"
+  ],
+  "hero": {
+    "eyebrow": "North Star · Free simulation",
+    "title": "What if a scam call sounds like family?",
+    "lede": "A short, fictional practice call. Decide what to do, see why right away, and try any decision again. About five minutes, with no account and nothing saved.",
+    "chips": [
+      {
+        "text": "Educational prototype",
+        "kind": "draft"
+      },
+      {
+        "text": "Written for Senior learners, open to everyone"
+      }
+    ],
+    "actions": [
+      {
+        "label": "Go to the simulation",
+        "href": "#simulation"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "ns-try",
+      "id": "simulation",
+      "scenario": "family-call"
+    },
+    {
+      "type": "split",
+      "id": "about",
+      "band": true,
+      "eyebrow": "About this simulation",
+      "title": "Practice, with nothing real at stake",
+      "text": "This simulation comes from North Star, AUTONUITY’s interactive learning simulator. It supports our Senior programme, and anyone can try it, at any age.\n\nEvery name, voice and detail is fictional. The simulation never asks for your own name, banking details, identification or security codes, and your choices are not saved or sent anywhere.\n\nIt is an educational prototype: the scenario is a draft and will be reviewed before any public release. This version has no audio. Every word is on the page, so a screen reader or your device’s read-aloud can speak it.",
+      "aside": {
+        "type": "ticks",
+        "title": "Built for every learner",
+        "items": [
+          "Larger text and higher contrast, at the top of the simulation",
+          "Works with a keyboard and a screen reader",
+          "A complete text version, with every choice explained",
+          "No time limit, no account, nothing to download"
+        ]
+      },
+      "actions": [
+        {
+          "label": "Take the five-question check",
+          "href": "/check/"
+        },
+        {
+          "label": "Explore the Simulator",
+          "href": "/academy/north-star/simulator/",
+          "kind": "ghost"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "id": "together",
+      "title": "Keep practising",
+      "text": "The Senior programme continues this practice, with short lessons, more simulations and a certificate once its requirements are met.",
+      "actions": [
+        {
+          "label": "Explore the Senior programme",
+          "href": "/academy/programmes/senior/"
+        },
+        {
+          "label": "Find my programme",
+          "href": "/academy/find/",
+          "kind": "ghost"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "url": "/research/publications/",
+  "section": "research",
+  "title": "Publications & reports",
+  "description": "Peer-reviewed papers, preprints, technical reports, working papers, internal experiments and commentary from AUTONUITY, each clearly labelled.",
+  "crumbs": [
+    [
+      "Research",
+      "/research/"
+    ],
+    [
+      "Publications",
+      null
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Research",
+    "title": "Publications & reports",
+    "lede": "Peer-reviewed papers, preprints, technical reports, working papers, internal experiments and commentary, each labelled so you know exactly what you are reading."
+  },
+  "sections": [
+    {
+      "type": "publications",
+      "empty_title": "No publications yet",
+      "empty": "We have not published research yet. When we do, each item will appear here with its label, authors, date and a plain-language summary, and we will never present a preprint or an internal experiment as peer-reviewed. [Join the newsletter](/community/newsletter/) to hear when the first one is out."
+    },
+    {
+      "type": "evidence",
+      "eyebrow": "Labels",
+      "title": "What each label means",
+      "only": [
+        "peer-reviewed",
+        "preprint",
+        "technical-report",
+        "working-paper",
+        "internal-experiment",
+        "commentary"
+      ]
+    }
+  ]
+}

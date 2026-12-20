@@ -1,0 +1,49 @@
+{
+  "url": "/resources/downloads/",
+  "section": "resources",
+  "title": "Guides & downloads",
+  "description": "Checklists and guides from AUTONUITY that you can print, save as PDF and share.",
+  "crumbs": [
+    [
+      "Resources",
+      "/resources/"
+    ],
+    [
+      "Guides & downloads",
+      null
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Resources",
+    "title": "Guides & downloads",
+    "lede": "Checklists and guides you can print, save as PDF and share. Every page on this site is designed to print cleanly: use your browser's Print command and choose “Save as PDF”."
+  },
+  "sections": [
+    {
+      "type": "resources",
+      "eyebrow": "Available and planned",
+      "title": "Guides and checklists",
+      "filter": {
+        "format": [
+          "checklist",
+          "guide"
+        ],
+        "availability": [
+          "available",
+          "planned"
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "title": "Using these in your organization?",
+      "text": "Tell us how. It helps us improve them, and we may ask to feature your experience (only with your permission).",
+      "actions": [
+        {
+          "label": "Share feedback",
+          "href": "/community/contribute/"
+        }
+      ]
+    }
+  ]
+}

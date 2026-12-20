@@ -1,0 +1,96 @@
+{
+  "url": "/technology/",
+  "section": "technology",
+  "title": "Technology",
+  "description": "AUTONUITY's Technology division: North Star and future learning tools for the AUTONUITY platform.",
+  "crumbs": [
+    [
+      "Technology",
+      null
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Technology",
+    "title": "Technology that enables access",
+    "lede": "The Technology division builds North Star, the AUTONUITY Simulator, and future learning tools for the AUTONUITY platform.",
+    "chips": [
+      {
+        "text": "North Star in development",
+        "kind": "plan"
+      }
+    ],
+    "actions": [
+      {
+        "label": "Try North Star",
+        "href": "/academy/north-star/simulator/"
+      },
+      {
+        "label": "About North Star",
+        "href": "/academy/north-star/",
+        "kind": "ghost"
+      }
+    ],
+    "treatment": "ridge"
+  },
+  "sections": [
+    {
+      "type": "split",
+      "eyebrow": "What we are building towards",
+      "title": "From principles to practice",
+      "text": "Most organizations agree that AI agents need human oversight. Far fewer people have ever practised it. North Star lets them practise in controlled simulated agentic environments, and we are developing it further for our courses: practical simulations, permission configuration, audit-record inspection, baseline assessments and measurable learning outcomes.",
+      "aside": {
+        "type": "ticks",
+        "title": "In development",
+        "items": [
+          "**North Star:** the AUTONUITY Simulator, for everyone who will supervise AI",
+          "**Free reference material:** checklists and templates anyone can use"
+        ]
+      }
+    },
+    {
+      "type": "cards",
+      "band": true,
+      "eyebrow": "Design principles",
+      "title": "Rules for anything we build",
+      "columns": 4,
+      "numbered": true,
+      "items": [
+        {
+          "title": "Human approval for consequential actions",
+          "text": "Anything external, costly or irreversible waits for a person's explicit yes."
+        },
+        {
+          "title": "Least privilege by default",
+          "text": "An agent gets only the access its task needs, for only as long as it needs it."
+        },
+        {
+          "title": "Everything leaves a trace",
+          "text": "Actions are logged so they can be reviewed, explained and, where possible, undone."
+        },
+        {
+          "title": "Honest about limits",
+          "text": "We do not offer certifications or guarantees: no method can make an agent risk-free."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "eyebrow": "Proof in practice",
+      "title": "We run on the methods we recommend",
+      "text": "AUTONUITY operates with a human-supervised AI workforce. Our agents draft, research and organize, but none of them can send, publish, spend or deploy anything without a person's approval. What we learn from running this way feeds directly into our methods.",
+      "actions": [
+        {
+          "label": "How we use AI",
+          "href": "/about/ai-transparency/",
+          "kind": "ghost"
+        }
+      ],
+      "aside": {
+        "type": "notice",
+        "kind": "info",
+        "title": "North Star follows the same rules:",
+        "text": "the simulator uses fictional settings, synthetic data and simulated tools only, and it sends nothing anywhere."
+      }
+    }
+  ]
+}

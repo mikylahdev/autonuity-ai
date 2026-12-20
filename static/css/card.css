@@ -1,0 +1,23 @@
+/* The phone card (2027 playbook, p. 32; docs/28, 28.4): drawn at 5 × 7 inches (360 × 504 CSS pixels, one per point)
+   by generator/check.py for development builds, and saved as a PDF by swift tools/snapshot.swift card. White matte
+   stock and dark ink only, with nothing printed to the edge, so the card trims cleanly without a bleed. */
+html.pc, html.pc body { margin: 0; background: #fff !important; color: #091E30; }
+html.pc body::before, html.pc body::after { display: none !important; }
+.pc-card { box-sizing: border-box; width: 360px; height: 504px; padding: 22px 24px 20px; display: flex; flex-direction: column; gap: 9px; overflow: hidden;
+  font: 400 15px/1.36 "DM Sans", system-ui, sans-serif; color: #091E30; }
+.pc-card p, .pc-card h1, .pc-card ol { margin: 0; }
+/* No wide letter-spacing and no capitals by style: a PDF reader would read such words letter by letter */
+.pc-brand { display: flex; align-items: center; gap: 8px; font: 700 15px/1 "Archivo", sans-serif; color: #091E30; }
+.pc-brand img { width: 34px; height: 34px; }
+.pc-brand sup { font-size: 7px; letter-spacing: 0; vertical-align: top; }
+.pc-title { margin-top: 6px !important; font: 800 31px/1.05 "DM Sans", sans-serif; letter-spacing: -.01em; color: #091E30; }
+.pc-signs strong { display: block; margin-bottom: 1px; font-weight: 800; color: #0A4F8A; }
+.pc-steps { padding: 0; list-style: none; display: grid; gap: 6px; }
+.pc-steps li { display: grid; grid-template-columns: 17px minmax(0, 1fr); }
+.pc-n { font-weight: 800; }
+.pc-paid { padding: 8px 10px; border: 1.5px solid #091E30; border-radius: 6px; font-weight: 600; }
+.pc-nums { margin-top: auto; padding-top: 9px; border-top: 1.5px solid #091E30; display: grid; gap: 5px; }
+/* A long name keeps its line and the number moves below it, so "Anti-Fraud" never breaks at its hyphen */
+.pc-num { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 10px; }
+.pc-num-l { font-weight: 600; white-space: nowrap; }
+.pc-num-n { font-weight: 800; font-size: 19px; white-space: nowrap; }

@@ -1,0 +1,32 @@
+/* Development only (docs/22, W4): a newsletter issue drawn as an email at /_newsletter/<id>.html, for the founder to
+   read before anything is sent. Left out of production builds (generator/outputs.py). Sending stays off until the
+   founder authorizes it and a newsletter provider is chosen. Plain, self-contained styles, as an email's would be. */
+@font-face { font-family: "Archivo"; src: url("/static/fonts/archivo-variable.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+@font-face { font-family: "Newsreader"; src: url("/static/fonts/newsreader-variable.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Newsreader"; src: url("/static/fonts/newsreader-italic-variable.woff2") format("woff2"); font-weight: 200 800; font-style: italic; font-display: swap; }
+* { box-sizing: border-box; }
+html { background: #e9eef2; }
+body { margin: 0; padding: 32px 16px 64px; font: 400 17px/1.55 "Newsreader", Georgia, serif; color: #0b1a2a; }
+a { color: #0d5f86; text-underline-offset: 3px; }
+.ni-draft { max-width: 640px; margin: 0 auto 14px; padding: 8px 12px; border: 1px dashed #b8892e; background: #fff8e8; font: 600 12px/1.4 "Archivo", Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #6b4a0a; }
+.ni { max-width: 640px; margin: 0 auto; padding: 36px 40px 30px; background: #ffffff; border-top: 4px solid #091e30; }
+.ni-head { display: flex; align-items: center; justify-content: space-between; padding-bottom: 18px; border-bottom: 1px solid #d7e1e8; }
+.ni-brand { display: inline-flex; align-items: center; gap: 12px; font: 600 15px/1 "Archivo", Arial, sans-serif; font-stretch: 125%; letter-spacing: .14em; }
+.ni-brand img { display: block; width: 40px; height: 40px; }
+.ni-chapter, .ni-kicker, .ni-k { font: 600 11px/1.3 "Archivo", Arial, sans-serif; font-stretch: 125%; letter-spacing: .16em; text-transform: uppercase; color: #2a6f93; }
+.ni-kicker { margin: 26px 0 0; }
+.ni-title { margin: 10px 0 0; font: 400 40px/1.1 "Archivo", Arial, sans-serif; font-stretch: 112%; letter-spacing: -.01em; }
+.ni-mark { display: flex; align-items: center; height: 10px; margin: 18px 0 22px; }
+.ni-mark::before { content: ""; flex: 0 0 62%; height: 1px; background: #9fb6c5; }
+.ni-mark::after { content: ""; flex: 1 1 0; height: 1px; background: #9fb6c5; }
+.ni-mark i { flex: none; width: 22px; height: 10px; border-left: 1.5px solid #2a6f93; border-right: 1.5px solid #2a6f93; }
+.ni-open p { margin: 0 0 14px; }
+.ni-fortnight { margin: 8px 0 18px; font-style: italic; }
+.ni-items { margin: 0; padding: 0; list-style: none; border-top: 1px solid #d7e1e8; }
+.ni-items li { padding: 14px 0; border-bottom: 1px solid #d7e1e8; }
+.ni-k { margin: 0; }
+.ni-t { margin: 4px 0 0; font: 500 19px/1.3 "Archivo", Arial, sans-serif; }
+.ni-n { margin: 4px 0 0; font-size: 15.5px; color: #3c4d5c; }
+.ni-foot { margin-top: 26px; font-size: 13.5px; color: #3c4d5c; }
+.ni-slogan { margin: 0 0 10px; font-style: italic; font-size: 17px; color: #0b1a2a; }
+.ni-foot .chip { display: inline-block; padding: 2px 6px; border: 1px dashed #b8892e; font: 600 10.5px/1.3 "Archivo", Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #6b4a0a; }

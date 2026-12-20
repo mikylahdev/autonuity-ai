@@ -1,0 +1,95 @@
+{
+  "url": "/pricing/",
+  "section": "pricing",
+  "search": {
+    "k": "Page",
+    "w": 2
+  },
+  "title": "Pricing",
+  "search_title": "Pricing at AUTONUITY",
+  "description": "AUTONUITY’s proposed plans, in Canadian dollars. They are waiting for approval, and nothing can be bought yet.",
+  "hero": {
+    "compact": true,
+    "eyebrow": "Pricing",
+    "title": "Plans and prices",
+    "lede": "Proposed plans in Canadian dollars, waiting for approval. Nothing here can be bought yet, and no payment details are taken.",
+    "chips": [
+      {
+        "text": "Proposed",
+        "kind": "plan"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "plans",
+      "id": "plans",
+      "eyebrow": "Proposed plans",
+      "title": "Four ways to learn",
+      "today_label": "Free today",
+      "notes": [
+        "What each paid plan includes, and its monthly Mentor allowance, will be confirmed before it goes on sale.",
+        "Household is offered only once learner profiles, family management and age safeguards are built and reviewed.",
+        "Prices are in Canadian dollars. Paid plans renew monthly and can be cancelled at any time from your account."
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "free-mentor",
+      "eyebrow": "How Free works",
+      "title": "15 Mentor responses each month, with no card",
+      "intro": "Mentor isn’t open yet. When it opens, this is how the free allowance works.",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "user",
+          "title": "An adult account, no card",
+          "text": "Free needs an AUTONUITY account for adults 18 and older. We never ask for payment details to use it."
+        },
+        {
+          "icon": "clock",
+          "title": "A reminder near the end",
+          "text": "After your 12th response you see how many are left. Each successful answer counts once; failed, repeated or interrupted ones never do."
+        },
+        {
+          "icon": "calendar",
+          "title": "Your own monthly date",
+          "text": "Your allowance renews on the same date each month, shown in your account. Unused responses don{A}t carry over."
+        },
+        {
+          "icon": "book-open",
+          "title": "Free learning stays open",
+          "text": "When your 15 are used, the free check, the simulation, the library and your saved progress stay available."
+        },
+        {
+          "icon": "shield",
+          "title": "Never charged automatically",
+          "text": "Reaching the limit never starts a payment. A paid plan begins only if you choose it, after you see its terms."
+        },
+        {
+          "icon": "scale",
+          "title": "Paid allowances, stated first",
+          "text": "Each paid plan’s monthly allowance will be stated before anyone can subscribe. No plan promises unlimited AI."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "id": "today",
+      "band": true,
+      "title": "How the Academy charges today",
+      "text": "Until these plans are approved, AUTONUITY Academy keeps its one-time enrolment fee for each programme, with subsidized and sponsored places. Payments run in test mode: no real payment is taken.",
+      "actions": [
+        {
+          "label": "Enrolment and fees",
+          "href": "/academy/enrolment/"
+        },
+        {
+          "label": "AUTONUITY Access",
+          "href": "/academy/sponsor/",
+          "kind": "ghost"
+        }
+      ]
+    }
+  ]
+}

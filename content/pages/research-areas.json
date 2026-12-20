@@ -1,0 +1,39 @@
+{
+  "url": "/research/areas/",
+  "section": "research",
+  "title": "Research areas",
+  "description": "Six research areas on overseeing autonomous AI agents: human oversight, accountability, evaluation, safety boundaries, governance and people.",
+  "crumbs": [
+    [
+      "Research",
+      "/research/"
+    ],
+    [
+      "Research areas",
+      null
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Research",
+    "title": "Research areas",
+    "lede": "Six areas, each with the open questions we want to help answer. They will evolve as we learn, and we welcome challenges to how we have framed them."
+  },
+  "sections": [
+    {
+      "type": "areas",
+      "questions": true,
+      "columns": 2
+    },
+    {
+      "type": "cta",
+      "title": "Have a better question?",
+      "text": "If you are working on any of these areas, or think we have missed one, we would like to hear from you.",
+      "actions": [
+        {
+          "label": "See planned projects",
+          "href": "/research/projects/"
+        }
+      ]
+    }
+  ]
+}

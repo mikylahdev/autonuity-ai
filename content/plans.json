@@ -1,0 +1,259 @@
+{
+  "format": "autonuity-plans/2",
+  "label": "Proposed",
+  "currency": "CAD",
+  "plans": [
+    {
+      "id": "free",
+      "name": "Free",
+      "price_minor": 0,
+      "for": "Anyone, with no payment details",
+      "today": [
+        "15 Mentor responses each month, once Mentor opens",
+        "The free scam check",
+        "A free simulation",
+        "The resource library and glossary"
+      ],
+      "approvals": {
+        "display": false,
+        "sale": false
+      },
+      "mentor_allowance": 15,
+      "card_required": false,
+      "eligibility": "Adults 18 and older with an AUTONUITY account",
+      "keeps_after_allowance": [
+        "The free scam check",
+        "A free simulation",
+        "The resource library and glossary",
+        "Saved progress"
+      ],
+      "video_allowance": 1,
+      "video_allowance_per": "account"
+    },
+    {
+      "id": "individual",
+      "name": "Individual",
+      "price_minor": 999,
+      "period": "month",
+      "for": "One adult learner",
+      "approvals": {
+        "display": false,
+        "sale": false
+      },
+      "mentor_allowance": null,
+      "allowance_status": "Not set: awaits validation of model costs, usage and abuse safeguards, then the founder's approval. Never unlimited.",
+      "eligibility": "One adult learner, 18 or older",
+      "benefits_planned": [
+        "A higher monthly Mentor allowance",
+        "Personalized learning",
+        "Full supported learning pathways",
+        "Progress tracking",
+        "Self-service billing and cancellation"
+      ],
+      "video_allowance": null
+    },
+    {
+      "id": "household",
+      "name": "Household",
+      "price_minor": 2499,
+      "period": "month",
+      "for": "One household",
+      "approvals": {
+        "display": false,
+        "sale": false
+      },
+      "mentor_allowance": null,
+      "profiles": null,
+      "allowance_status": "Not set: profile and usage limits are validated before sale.",
+      "gate": "Learner profiles, family account management and age safeguards are not built or reviewed. Child access has its own release gates.",
+      "eligibility": "One household, managed by an adult",
+      "benefits_planned": [
+        "Several learner profiles",
+        "Each learner's own progress",
+        "Family account management"
+      ],
+      "video_allowance": null
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "price_minor": null,
+      "price_text": "Priced for each organization",
+      "for": "Schools, employers and organizations: licensed digital seats",
+      "href": "/academy/institutions/",
+      "link": "About Enterprise",
+      "approvals": {
+        "display": false,
+        "sale": false
+      },
+      "mentor_allowance": null,
+      "route": "institutional-licence",
+      "video_allowance": null
+    },
+    {
+      "id": "access",
+      "name": "AUTONUITY Access",
+      "price_minor": 0,
+      "for": "Learners whose membership a sponsor funds",
+      "route": "sponsored",
+      "charges_learner": false,
+      "mentor_allowance": null,
+      "note": "A sponsored learner is never charged for a funded membership. Uses the same entitlement system as the plans.",
+      "show": false,
+      "approvals": {
+        "display": false,
+        "sale": false
+      },
+      "video_allowance": null
+    }
+  ],
+  "version": "2026-12-18.5",
+  "effective_from": "2027-01-01",
+  "status": "proposed",
+  "mentor": {
+    "unit": "successful Mentor response",
+    "eligibility": "A signed-in AUTONUITY account whose holder has confirmed they are 18 or older. A preview, the search of our own pages and the waitlist are not Mentor and never use the allowance.",
+    "period": {
+      "kind": "account-monthly",
+      "starts": "On the date the account first becomes eligible for Mentor (the holder confirms they are 18 or older). The allowance renews at midnight, Toronto time, on that day of each month; in a month without that day (29, 30 or 31) it renews on the month's last day, then returns to the anchor day the next month. Each learner sees the exact date and time in their own time zone. Aligned with the HQ's plan_policy 2027.7-1 (proposed).",
+      "rollover": false,
+      "zone": "America/Toronto"
+    },
+    "warning_after": 12,
+    "counts": [
+      "A complete, substantive answer delivered to the learner",
+      "A regeneration the learner asks for (counted once, like a new answer)"
+    ],
+    "never_counts": [
+      "Lessons, checks, simulations and other static learning",
+      "A request that fails or times out",
+      "A second delivery of the same request",
+      "A refusal for safety reasons alone",
+      "An interrupted or partial answer: it is shown marked incomplete and not counted"
+    ],
+    "reservation_minutes": 2,
+    "limits": {
+      "requests_per_account_per_day": 60,
+      "question_max_chars": 1000,
+      "output_max_tokens": 2000
+    },
+    "budget": {
+      "daily_requests": 60,
+      "monthly_requests": 600,
+      "daily_tokens": 150000,
+      "monthly_tokens": 1500000,
+      "daily_cost_usd_cents": 100,
+      "monthly_cost_usd_cents": 1000,
+      "alert_at_percent": 80
+    },
+    "provider": {
+      "name": "anthropic",
+      "enabled": true,
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "refusal_fallback": "default",
+      "timeout_ms": 25000,
+      "history_max_turns": 8,
+      "history_max_chars": 12000,
+      "prices": {
+        "usd_per_mtok": {
+          "claude-opus-5-5": {
+            "input": 4,
+            "output": 20,
+            "cache_read": 0.2
+          },
+          "claude-opus-5": {
+            "input": 5,
+            "output": 25,
+            "cache_read": 0.5
+          },
+          "claude-opus-4-8": {
+            "input": 5,
+            "output": 25,
+            "cache_read": 0.5
+          },
+          "claude-sonnet-5-5": {
+            "input": 2,
+            "output": 10,
+            "cache_read": 0.1
+          },
+          "claude-sonnet-5": {
+            "input": 2,
+            "output": 10,
+            "cache_read": 0.2
+          },
+          "claude-haiku-5-5": {
+            "input": 0.1,
+            "output": 0.5,
+            "cache_read": 0.01
+          }
+        },
+        "unknown_model": {
+          "input": 10,
+          "output": 50,
+          "cache_read": 1
+        },
+        "checked": "2026-12-18, from the Claude API reference's model table"
+      }
+    }
+  },
+  "checkout": {
+    "interval": "month",
+    "automatic_charge_at_limit": false,
+    "card_for_free": false
+  },
+  "hq_alignment": {
+    "hq_policy_version": "2027.8-1",
+    "plan_ids": {
+      "free": "platform-free",
+      "individual": "platform-individual",
+      "household": "platform-household",
+      "enterprise": "platform-enterprise",
+      "access": "access-seat"
+    }
+  },
+  "video": {
+    "unit": "personalized tutorial, delivered and validated (a playable video or a labelled timed visual tutorial), counted once",
+    "separate_from_text": true,
+    "settles": "A video allocation is reserved when a render job is created, counted once when the finished video passes its checks and is delivered, and released if the job fails or is cancelled. A failed job's cost is still recorded, apart from the learner's allowance.",
+    "sample": {
+      "approved": false,
+      "label": "Sample tutorial: not personalized"
+    },
+    "free_decision": {
+      "decided_by": "founder",
+      "date": "2026-12-18",
+      "allowance": 1,
+      "per": "account"
+    },
+    "limits": {
+      "max_video_seconds": null,
+      "render_timeout_seconds": null,
+      "max_attempts": null,
+      "jobs_per_account_per_day": null,
+      "concurrent_jobs_per_account": null,
+      "concurrent_jobs_total": null
+    },
+    "budget": {
+      "daily_jobs": null,
+      "monthly_jobs": null,
+      "daily_cost_minor": null,
+      "monthly_cost_minor": null,
+      "provider_caps": null
+    },
+    "retention_days": 30,
+    "retention_status": "proposed",
+    "never_counted": [
+      "a failed, canceled or timed-out job",
+      "a validation failure that falls back to the written guide",
+      "a duplicate delivery of the same request",
+      "a replay, a transcript download or a switch between modes",
+      "the approved sample"
+    ],
+    "engineering": {
+      "lease_seconds": 90,
+      "max_video_bytes": 52428800
+    },
+    "pause": "Stops new jobs and ends running ones as canceled, with the allocation released. Written Mentor, the written steps, the walk-through and free learning stay open."
+  }
+}

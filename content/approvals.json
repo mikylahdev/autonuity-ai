@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "note": "Founder approvals. Each entry binds one content file's exact bytes (SHA-256) to a dated approval. Editing a file afterwards invalidates its approval, and a production build will not run until it is approved again. Record approvals only with tools/approve.py, run by the founder.",
+  "approvals": {}
+}

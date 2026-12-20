@@ -1,0 +1,61 @@
+{
+  "url": "/academy/learn/",
+  "section": "academy",
+  "search": {
+    "k": "Academy",
+    "w": 2
+  },
+  "title": "Your learning",
+  "search_title": "Your learning at AUTONUITY Academy",
+  "description": {
+    "if_commerce": "Your AUTONUITY Academy programmes: lessons, practice, assessments and certificates.",
+    "else": "Your AUTONUITY Academy programmes: lessons, practice, assessments and free certificates."
+  },
+  "crumbs": [
+    [
+      "Academy",
+      "/academy/"
+    ],
+    [
+      "Your learning",
+      null
+    ]
+  ],
+  "scripts": [
+    "module:/static/js/academy-learn.js"
+  ],
+  "hero": {
+    "compact": true,
+    "eyebrow": "AUTONUITY Academy",
+    "title": "Learn",
+    "lede": {
+      "if_commerce": "Lessons, practice, assessments and your certificate, included in your enrolment.",
+      "else": "Lessons, practice, assessments and your free certificate."
+    }
+  },
+  "sections": [
+    {
+      "type": "academy-app",
+      "app": "learn",
+      "id": "learn",
+      "label": "Your learning"
+    },
+    {
+      "type": "cta",
+      "id": "north-star",
+      "title": "Practise in North Star",
+      "text": "Alongside your lessons, try realistic, fictional scenarios in our interactive simulator. No extra account is needed.",
+      "actions": [
+        {
+          "label": "Try a free simulation",
+          "href": "/academy/north-star/try/"
+        },
+        {
+          "label": "Explore the Simulator",
+          "href": "/academy/north-star/simulator/",
+          "kind": "ghost"
+        }
+      ]
+    }
+  ]
+}

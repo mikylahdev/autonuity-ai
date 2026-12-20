@@ -1,0 +1,44 @@
+{
+  "url": "/academy/enrol/complete/",
+  "section": "academy",
+  "requires_commerce": true,
+  "noindex": true,
+  "title": "Your enrolment",
+  "description": "The result of a AUTONUITY Academy enrolment payment.",
+  "crumbs": [
+    [
+      "Academy",
+      "/academy/"
+    ],
+    [
+      "Enrolment and fees",
+      "/academy/enrolment/"
+    ],
+    [
+      "Your enrolment",
+      null
+    ]
+  ],
+  "scripts": [
+    "module:/static/js/academy-pay.js"
+  ],
+  "hero": {
+    "compact": true,
+    "eyebrow": "AUTONUITY Academy",
+    "title": "Your enrolment",
+    "lede": "We confirm each payment with the payment service before the enrolment starts. It takes a few seconds.",
+    "treatment": "compass"
+  },
+  "sections": [
+    {
+      "type": "pricing-mode",
+      "id": "test-mode"
+    },
+    {
+      "type": "academy-app",
+      "app": "complete",
+      "id": "result",
+      "label": "Your enrolment"
+    }
+  ]
+}

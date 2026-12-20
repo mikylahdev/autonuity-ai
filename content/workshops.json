@@ -1,0 +1,68 @@
+{
+  "about": "One workshop for each programme, shown on that programme's page as a card in \"Teach it with a group\" (anchor #workshop). There is no separate Workshops page: the founder folded the workshops into the programmes on Dec 14, 2026 (docs/23). Lessons are named by reference: \"senior:3.2\" is North Star Senior, module 3, lesson 2, and \"kids:5\" is module 5 itself, for a title. Everything else a card shows is read from the curriculum, and the build checks every reference. \"children\" marks a workshop for children or young people, which runs only after the curriculum's review, including child safeguarding.",
+  "moment": "one-moment",
+  "form": "/community/partnerships/?interest=workshops#form-partnerships",
+  "items": [
+    {
+      "title_from": "kids:5",
+      "for": "with a grown-up",
+      "children": true,
+      "lessons": [
+        "kids:2.1",
+        "kids:2.2",
+        "kids:4.1",
+        "kids:5.1",
+        "kids:5.2",
+        "kids:6.2"
+      ]
+    },
+    {
+      "title_from": "junior:5.2",
+      "for": "as a class or a group",
+      "children": true,
+      "lessons": [
+        "junior:2.1",
+        "junior:2.2",
+        "junior:5.2",
+        "junior:6.1"
+      ]
+    },
+    {
+      "title_from": "youth:3.2",
+      "for": "as a class or a group",
+      "children": true,
+      "lessons": [
+        "youth:3.1",
+        "youth:3.2"
+      ]
+    },
+    {
+      "title_from": "foundations:1.2",
+      "for": "in class or at work",
+      "lessons": [
+        "foundations:1.1",
+        "foundations:1.2",
+        "foundations:4.1"
+      ]
+    },
+    {
+      "title_from": "professional:4.2",
+      "for": "for teams, technical or not",
+      "lessons": [
+        "professional:1.2",
+        "professional:4.1",
+        "professional:4.2"
+      ]
+    },
+    {
+      "title_from": "senior:3.2",
+      "for": "in plain language",
+      "lessons": [
+        "senior:2.2",
+        "senior:3.1",
+        "senior:3.2",
+        "senior:6.2"
+      ]
+    }
+  ]
+}

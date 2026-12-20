@@ -1,0 +1,74 @@
+{
+  "routes": [
+    {
+      "prefix": "/summit",
+      "page": "summit",
+      "status": 410,
+      "why": "The Global Summit was retired on Dec 15, 2026 (2027 brief: no conference or Summit business remains). No page replaces it honestly, so its pages, the interest form, the participation and timeline pages and the old /summit/register link all answer 410 Gone."
+    },
+    {
+      "prefix": "/unlock",
+      "page": "unlock",
+      "status": 410,
+      "why": "Workshop seats were retired with the workshops on Fri Dec 18, 2026 (Prompt 03): AUTONUITY is exclusively a digital education platform. No page replaces activation honestly, so /unlock answers 410 Gone and asks anyone holding a code to contact us. Any signed obligation is the founder’s decision."
+    }
+  ],
+  "pages": {
+    "summit": {
+      "title": "This page has been retired",
+      "description": "AUTONUITY is no longer planning a Global Summit. We are a digital learning platform.",
+      "eyebrow": "Retired page",
+      "lede": "AUTONUITY is no longer planning a Global Summit. We are a digital learning platform for people of every age.",
+      "text": [
+        "The summit pages and the early interest form are closed, and they are not coming back.",
+        "If you joined the early interest list, you won't receive summit emails. To see or delete what we hold about you, [contact us](/contact/)."
+      ],
+      "links": [
+        {
+          "label": "Explore the programmes",
+          "href": "/academy/"
+        },
+        {
+          "label": "Find my programme",
+          "href": "/academy/find/"
+        },
+        {
+          "label": "Try the free scam check",
+          "href": "/check/"
+        },
+        {
+          "label": "Contact us",
+          "href": "/contact/"
+        }
+      ]
+    },
+    "unlock": {
+      "title": "This page has been retired",
+      "description": "Workshop seat activation has closed. AUTONUITY is a digital learning platform.",
+      "eyebrow": "Retired page",
+      "lede": "Workshop seat activation has closed. AUTONUITY is a digital learning platform: learn at your own pace in our programmes.",
+      "text": [
+        "AUTONUITY no longer offers workshops, so workshop seat codes can’t be activated here.",
+        "If you were given a code, [contact us](/contact/) and tell us where it came from."
+      ],
+      "links": [
+        {
+          "label": "Explore the programmes",
+          "href": "/academy/"
+        },
+        {
+          "label": "Find my programme",
+          "href": "/academy/find/"
+        },
+        {
+          "label": "Sign in with your key",
+          "href": "/academy/learn/"
+        },
+        {
+          "label": "Contact us",
+          "href": "/contact/"
+        }
+      ]
+    }
+  }
+}

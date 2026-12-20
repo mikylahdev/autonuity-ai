@@ -1,0 +1,175 @@
+{
+  "format": "autonuity-check/1",
+  "title": "The free AI Scam Readiness Check",
+  "intro": "Could your family spot an AI scam? Try our five-question check. Take as long as you like. Practise what to do when someone asks for money, privacy or a quick decision.",
+  "how": "Try five everyday situations at your own pace. No account, email or timer. Choose the safest next step and see why it helps.",
+  "start": "Start the free check",
+  "private": "Your answers stay in this page. Nothing is saved or sent, and closing the page clears them.",
+  "choose_prompt": "Choose the safest next step.",
+  "safest_label": "The safest step",
+  "your_choice_right": "You chose the safest step.",
+  "your_choice_other": "The safest step is {letter}: {text}",
+  "need_choice": "Choose an answer to see why it helps.",
+  "ui": {
+    "list_title": "Five everyday situations",
+    "progress": "Question {i} of {n}",
+    "check": "Check my answer",
+    "next": "Next question",
+    "finish": "See my result",
+    "back": "Back",
+    "reveal": "See the safest step and why",
+    "result_title": "Your result",
+    "count_title": "Your score",
+    "review_title": "Your answers",
+    "your_answer": "Your answer",
+    "back_to_result": "Back to my result",
+    "help_link": "Need help now?"
+  },
+  "questions": [
+    {
+      "text": "A voice like your grandson’s asks for $1,800 now.",
+      "options": [
+        "Ask for a pet’s name.",
+        "End the call and use his saved number.",
+        "Send half while you check."
+      ],
+      "safest": "B",
+      "why": "A detail or familiar sound can be copied. Check independently."
+    },
+    {
+      "text": "A bank text demands your PIN through a link in 15 minutes. What stands out?",
+      "options": [
+        "The deadline, link and request for a PIN.",
+        "Any text must be fake.",
+        "Only the dollar amount matters."
+      ],
+      "safest": "A",
+      "why": "Use the number on your card. A sender name cannot prove identity."
+    },
+    {
+      "text": "Which public post could help someone impersonate a relative?",
+      "options": [
+        "A weather forecast.",
+        "A birthday video with full names, voices and school details.",
+        "A general recipe."
+      ],
+      "safest": "B",
+      "why": "Limit public details that could make a story sound convincing."
+    },
+    {
+      "text": "A caller demands secret gift-card payments for a tax investigation.",
+      "options": [
+        "Stay on the line.",
+        "End the call and check through an official channel.",
+        "Read the gift-card code aloud."
+      ],
+      "safest": "B",
+      "why": "Urgency and secrecy are warning signs. Seek help from someone you trust."
+    },
+    {
+      "text": "Which request is more appropriate for an AI assistant?",
+      "options": [
+        "Review an identifiable bank statement.",
+        "Suggest a birthday greeting without personal details.",
+        "Keep a copy of a password."
+      ],
+      "safest": "B",
+      "why": "Use a generic task and check the output. Keep sensitive details private."
+    }
+  ],
+  "results": {
+    "score": "Your score: {n} out of 5.",
+    "bands": [
+      {
+        "min": 4,
+        "max": 5,
+        "text": "You spotted several warning signs. Practise your callback plan with someone you trust. Decide whose number you will use if the first person is unavailable."
+      },
+      {
+        "min": 0,
+        "max": 3,
+        "text": "These messages can fool anyone. Start with one step. End the contact, then use your own address book or bank card to call back. Review the examples or try again."
+      }
+    ],
+    "practice_only": "A score is practice feedback only. It never measures real-world risk or determines a starting level.",
+    "card": "Download the free phone card",
+    "review": "Review my answers",
+    "retry": "Try again",
+    "no_script": "Count one point for each situation where you chose the safest step."
+  },
+  "help": {
+    "title": "Need help now?",
+    "danger": {
+      "label": "Immediate danger",
+      "number": "911"
+    },
+    "contacts": [
+      {
+        "label": "Canadian Anti-Fraud Centre",
+        "number": "1-888-495-8501",
+        "tel": "+18884958501",
+        "source": "https://antifraudcentre-centreantifraude.ca/report-signalez-eng.htm"
+      },
+      {
+        "label": "Toronto Police, non-emergency",
+        "number": "416-808-2222",
+        "tel": "+14168082222",
+        "note": "or *TPS (*8-7-7) from a mobile phone",
+        "source": "https://www.tps.ca/contact/"
+      }
+    ],
+    "elsewhere": "Outside Toronto, contact your local police.",
+    "checked": "Numbers checked on 15 December 2026 with the Canadian Anti-Fraud Centre and the Toronto Police Service."
+  },
+  "card": {
+    "file": "/static/downloads/autonuity-phone-card.pdf",
+    "label": "Download the free phone card",
+    "format": "PDF, one page, 5 × 7 inches",
+    "title": "Pause and verify",
+    "signs_label": "Warning signs",
+    "signs": "Pressure, secrecy, requests for money or private codes.",
+    "steps": [
+      "Pause. Do not pay, reply, open a link or give out a code.",
+      "Hang up or close the message.",
+      "Call back using your own contacts or bank card. Ignore the number in the message."
+    ],
+    "paid": "Already paid? Call your bank now. Keep the evidence and contact local police.",
+    "numbers": [
+      {
+        "label": "Immediate danger",
+        "number": "911"
+      },
+      {
+        "label": "Canadian Anti-Fraud Centre",
+        "number": "1-888-495-8501"
+      }
+    ]
+  },
+  "print": {
+    "label": "Print the check",
+    "intro": "Circle one answer for each situation, then turn to the last page to see the safest steps and why they help.",
+    "answers_title": "The safest steps, and why"
+  },
+  "family_offer": {
+    "offer": "family-addition",
+    "title": "Practise together",
+    "text": "Attended a workshop? After you activate your included seat, add a family member to an open programme.",
+    "terms": "Review the number of places, access term, taxes and refund policy before choosing a pass.",
+    "link": "See the family rate",
+    "href": "/academy/family/#passes"
+  },
+  "publication_allow": [
+    {
+      "text": "$1,800",
+      "why": "The founder's first situation (playbook p. 56): an amount a scammer asks for, not a price."
+    },
+    {
+      "text": "1-888-495-8501",
+      "why": "The Canadian Anti-Fraud Centre's public toll-free line, checked at its source on Dec 15, 2026."
+    },
+    {
+      "text": "416-808-2222",
+      "why": "The Toronto Police Service's public non-emergency line, checked at its source on Dec 15, 2026."
+    }
+  ]
+}

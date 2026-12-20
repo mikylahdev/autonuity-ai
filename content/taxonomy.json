@@ -1,0 +1,248 @@
+{
+  "topics": [
+    {
+      "id": "ai-basics",
+      "label": "AI fundamentals"
+    },
+    {
+      "id": "agentic-ai",
+      "label": "Agentic AI"
+    },
+    {
+      "id": "autonomous-systems",
+      "label": "Autonomous systems"
+    },
+    {
+      "id": "ethics",
+      "label": "AI ethics"
+    },
+    {
+      "id": "safety-governance",
+      "label": "Safety & governance"
+    },
+    {
+      "id": "oversight",
+      "label": "Human oversight"
+    },
+    {
+      "id": "agent-development",
+      "label": "Building agents"
+    },
+    {
+      "id": "research-methods",
+      "label": "Research methods"
+    },
+    {
+      "id": "frameworks",
+      "label": "Responsible AI frameworks"
+    }
+  ],
+  "levels": [
+    {
+      "id": "beginner",
+      "label": "Beginner"
+    },
+    {
+      "id": "intermediate",
+      "label": "Intermediate"
+    },
+    {
+      "id": "advanced",
+      "label": "Advanced"
+    }
+  ],
+  "formats": [
+    {
+      "id": "guide",
+      "label": "Guide"
+    },
+    {
+      "id": "explainer",
+      "label": "Explainer"
+    },
+    {
+      "id": "checklist",
+      "label": "Checklist"
+    },
+    {
+      "id": "glossary",
+      "label": "Glossary"
+    },
+    {
+      "id": "video",
+      "label": "Video"
+    },
+    {
+      "id": "framework",
+      "label": "Framework or standard"
+    },
+    {
+      "id": "law",
+      "label": "Law or regulation"
+    },
+    {
+      "id": "paper",
+      "label": "Academic paper"
+    },
+    {
+      "id": "report",
+      "label": "Report"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "peer-reviewed",
+      "label": "Peer-reviewed",
+      "chip": "ok",
+      "text": "Published after independent review by experts, in a journal or a refereed conference. Peer review checks the reasoning and method; it does not promise the findings hold everywhere."
+    },
+    {
+      "id": "preprint",
+      "label": "Preprint",
+      "chip": "plain",
+      "text": "Shared publicly before peer review, for example on arXiv. Often important, but not yet independently checked."
+    },
+    {
+      "id": "technical-report",
+      "label": "Technical report",
+      "chip": "plain",
+      "text": "A detailed account of a method, system or evaluation, published by its authors without journal-style review."
+    },
+    {
+      "id": "working-paper",
+      "label": "Working paper",
+      "chip": "plain",
+      "text": "Work in progress, shared for feedback. Expect revisions."
+    },
+    {
+      "id": "internal-experiment",
+      "label": "Internal experiment",
+      "chip": "draft",
+      "text": "A study we ran ourselves, reported with its method and limitations. Not independently reviewed or replicated."
+    },
+    {
+      "id": "commentary",
+      "label": "Commentary",
+      "chip": "plain",
+      "text": "Analysis or opinion by a named author. It argues a view; it is not a study."
+    },
+    {
+      "id": "educational",
+      "label": "Educational",
+      "chip": "plain",
+      "text": "Explains established knowledge for learners, with sources. Not original research."
+    },
+    {
+      "id": "official",
+      "label": "Official document",
+      "chip": "plain",
+      "text": "Published by a government, regulator, standards body or intergovernmental organization."
+    },
+    {
+      "id": "industry",
+      "label": "Industry publication",
+      "chip": "plain",
+      "text": "Published by a company, such as an engineering guide or white paper. Valuable practical knowledge that may reflect the publisher's own interests."
+    }
+  ],
+  "insight_types": [
+    {
+      "id": "announcement",
+      "label": "Announcement"
+    },
+    {
+      "id": "explainer",
+      "label": "Explainer"
+    },
+    {
+      "id": "commentary",
+      "label": "Commentary"
+    },
+    {
+      "id": "research-note",
+      "label": "Research note"
+    },
+    {
+      "id": "event",
+      "label": "Event news"
+    }
+  ],
+  "timeline_status": [
+    {
+      "id": "planned",
+      "label": "Planned"
+    },
+    {
+      "id": "target",
+      "label": "Target"
+    },
+    {
+      "id": "vision",
+      "label": "Long-term goal"
+    },
+    {
+      "id": "intended",
+      "label": "Intended objective"
+    },
+    {
+      "id": "proposed",
+      "label": "Proposed"
+    },
+    {
+      "id": "confirmed",
+      "label": "Confirmed"
+    }
+  ],
+  "project_status": [
+    {
+      "id": "proposed",
+      "label": "Proposed · not started"
+    },
+    {
+      "id": "planned",
+      "label": "Planned"
+    },
+    {
+      "id": "drafting",
+      "label": "In progress · early draft"
+    },
+    {
+      "id": "active",
+      "label": "Active"
+    },
+    {
+      "id": "complete",
+      "label": "Complete"
+    }
+  ],
+  "source_types": [
+    {
+      "id": "standard",
+      "label": "Standard"
+    },
+    {
+      "id": "law",
+      "label": "Law or regulation"
+    },
+    {
+      "id": "guidance",
+      "label": "Government guidance"
+    },
+    {
+      "id": "principles",
+      "label": "Intergovernmental principles"
+    },
+    {
+      "id": "paper",
+      "label": "Academic paper"
+    },
+    {
+      "id": "report",
+      "label": "Report"
+    },
+    {
+      "id": "industry",
+      "label": "Industry publication"
+    }
+  ]
+}

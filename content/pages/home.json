@@ -1,0 +1,86 @@
+{
+  "url": "/",
+  "title": "Home",
+  "og": "default",
+  "og_chapter": "one-moment",
+  "description": "AUTONUITY is a digital education platform that helps people of all ages understand, question and use autonomous technologies thoughtfully. Try North Star, our interactive learning simulator.",
+  "search": {
+    "k": "Page",
+    "w": 1
+  },
+  "hero": {
+    "kind": "home",
+    "scenery": "midnight-calm",
+    "headline": {
+      "active": "wordmark",
+      "variants": {
+        "gateway": {
+          "lines": [
+            "Human intelligence for an autonomous world."
+          ],
+          "serif": false,
+          "intro": "Understand, question and navigate autonomous technology with confidence."
+        },
+        "2027": {
+          "eyebrow": "Understand. Question. Use thoughtfully.",
+          "lines": [
+            "Make sense",
+            "of AI",
+            "at every age."
+          ]
+        },
+        "slogan": {
+          "eyebrow": "AI education for all ages",
+          "lines": [
+            "Understand.",
+            "Question.",
+            "Use thoughtfully."
+          ]
+        },
+        "wordmark": {
+          "wordmark": true
+        }
+      }
+    },
+    "ask": {
+      "label": "What would you like to understand today?",
+      "action": "/mentor/",
+      "button": "Ask Mentor",
+      "note": "Your question stays on this device until you choose to ask Mentor.",
+      "empty": "Type a question first, or choose one of the four ways to begin.",
+      "tasks_label": "Ways to begin"
+    },
+    "tasks": [
+      {
+        "label": "Learn with Mentor",
+        "href": "/mentor/",
+        "icon": "spark",
+        "note": "Not open yet",
+        "live_note": "15 free answers a month"
+      },
+      {
+        "label": "Assess my readiness",
+        "href": "/academy/find/",
+        "icon": "check",
+        "note": "A short, ungraded check"
+      },
+      {
+        "label": "Understand digital risks",
+        "href": "/check/",
+        "icon": "shield",
+        "note": "The free scam check"
+      },
+      {
+        "label": "Practise a scenario",
+        "href": "/academy/north-star/try/",
+        "icon": "play",
+        "note": "A free simulation"
+      }
+    ],
+    "single": true
+  },
+  "scripts": [
+    "module:/static/js/gateway.js",
+    "/static/js/sky-video.js"
+  ]
+}

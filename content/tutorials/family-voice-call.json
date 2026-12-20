@@ -1,0 +1,492 @@
+{
+ "format": "autonuity-tutorial/1",
+ "id": "family-voice-call",
+ "version": "2026-12-18.1",
+ "status": "draft",
+ "approvals": {
+  "content": false,
+  "sample_video": false
+ },
+ "title": "Check a call that sounds like family",
+ "question": "Someone who sounds like a family member is asking for money urgently. How do I check it is really them?",
+ "keywords": [
+  "voice",
+  "call",
+  "calling",
+  "grandson",
+  "granddaughter",
+  "grandchild",
+  "grandparent",
+  "family",
+  "son",
+  "daughter",
+  "mom",
+  "mum",
+  "dad",
+  "money",
+  "urgent",
+  "emergency",
+  "bail",
+  "jail",
+  "accident",
+  "clone",
+  "cloned",
+  "cloning",
+  "sounds like",
+  "scam",
+  "gift card",
+  "new number",
+  "voicemail"
+ ],
+ "audience": "Adults 18 and older",
+ "level": "Beginner",
+ "minutes": 4,
+ "objective": "Check a call or message from someone who sounds like family, using a number you already trust, before any money moves; then report it and prepare your family.",
+ "prerequisites": [
+  "A phone number for your family member that you already have saved or written down."
+ ],
+ "scope": {
+  "covers": "Calls, voicemails and messages from someone who sounds like, or says they are, a family member or an official calling about one, asking for money urgently.",
+  "does_not_cover": "It does not contact anyone, check a phone number, or decide whether a particular call was a scam. Mentor teaches the steps; you take them."
+ },
+ "safety": {
+  "classification": "protective-education",
+  "risk": "low",
+  "note": "Teaches checking and reporting only. Nothing is done on the learner's behalf. Points to 911 for immediate danger."
+ },
+ "visuals": {
+  "kind": "conceptual",
+  "label": "Conceptual walkthrough. Not a real phone or app screen.",
+  "note": "Every picture is a simple diagram drawn by AUTONUITY. No third-party interface, logo or screenshot is used."
+ },
+ "sources": {
+  "cafc-emergency": {
+   "publisher": "Canadian Anti-Fraud Centre",
+   "title": "Emergency (frauds)",
+   "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/emergency-urgence-eng.htm",
+   "modified": "2026-01-14",
+   "checked": "2026-12-18",
+   "jurisdiction": "Canada"
+  },
+  "cafc-victim": {
+   "publisher": "Canadian Anti-Fraud Centre",
+   "title": "What to do if you're a victim of fraud",
+   "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/victim-victime-eng.htm",
+   "modified": "2026-01-16",
+   "checked": "2026-12-18",
+   "jurisdiction": "Canada"
+  },
+  "getcybersafe-toolbox": {
+   "publisher": "Get Cyber Safe, Government of Canada",
+   "title": "A fraudster's toolbox",
+   "url": "https://www.getcybersafe.gc.ca/en/resources/fraudsters-toolbox",
+   "modified": "2023-03-01",
+   "checked": "2026-12-18",
+   "jurisdiction": "Canada"
+  },
+  "ftc-voice-cloning": {
+   "publisher": "US Federal Trade Commission, Consumer Advice",
+   "title": "Scammers use AI to enhance their family emergency schemes",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes",
+   "modified": "2023-03-20",
+   "checked": "2026-12-18",
+   "jurisdiction": "United States"
+  },
+  "autonuity-check": {
+   "publisher": "AUTONUITY",
+   "title": "Free AI scam readiness check (founder's wording, 2027 playbook)",
+   "url": "/check/",
+   "modified": "2026-12-15",
+   "checked": "2026-12-18",
+   "jurisdiction": "AUTONUITY guidance",
+   "own": true
+  },
+  "autonuity-north-star": {
+   "publisher": "AUTONUITY",
+   "title": "North Star family-call simulation (draft)",
+   "url": "/academy/north-star/try/",
+   "modified": "2026-12-16",
+   "checked": "2026-12-18",
+   "jurisdiction": "AUTONUITY guidance (draft)",
+   "own": true
+  }
+ },
+ "intake": [
+  {
+   "id": "who",
+   "question": "Who did the call or message sound like?",
+   "why": "So the steps can name the right person. Please don't type any names: choose the closest match.",
+   "options": [
+    {
+     "id": "grandchild",
+     "label": "A grandchild",
+     "phrase": "your grandchild"
+    },
+    {
+     "id": "child",
+     "label": "My son or daughter",
+     "phrase": "your son or daughter"
+    },
+    {
+     "id": "parent",
+     "label": "My mother or father",
+     "phrase": "your parent"
+    },
+    {
+     "id": "partner",
+     "label": "My partner",
+     "phrase": "your partner"
+    },
+    {
+     "id": "relative",
+     "label": "Another relative",
+     "phrase": "your relative"
+    },
+    {
+     "id": "friend",
+     "label": "A close friend",
+     "phrase": "your friend"
+    },
+    {
+     "id": "official",
+     "label": "Police, a lawyer or an official, calling about family",
+     "phrase": "your family member"
+    }
+   ]
+  },
+  {
+   "id": "channel",
+   "question": "How did they reach you?",
+   "why": "Each way has its own warning signs.",
+   "options": [
+    {
+     "id": "call",
+     "label": "A phone call",
+     "phrase": "a phone call"
+    },
+    {
+     "id": "voicemail",
+     "label": "A voicemail",
+     "phrase": "a voicemail"
+    },
+    {
+     "id": "message",
+     "label": "A text or chat message",
+     "phrase": "a message"
+    }
+   ]
+  },
+  {
+   "id": "stage",
+   "question": "Where are you now?",
+   "why": "If money has already been sent, the first steps are different.",
+   "options": [
+    {
+     "id": "now",
+     "label": "It's happening now, or they want an answer soon",
+     "phrase": "it is happening now"
+    },
+    {
+     "id": "ended",
+     "label": "It's over and I haven't sent anything",
+     "phrase": "nothing was sent"
+    },
+    {
+     "id": "paid",
+     "label": "I already sent money, gift card numbers or codes",
+     "phrase": "money was already sent"
+    }
+   ]
+  },
+  {
+   "id": "pace",
+   "question": "How fast should the tutorial go?",
+   "why": "You can also pause, replay and change the speed at any time.",
+   "options": [
+    {
+     "id": "standard",
+     "label": "Standard pace",
+     "phrase": "standard pace"
+    },
+    {
+     "id": "slower",
+     "label": "Slower, with more time to read",
+     "phrase": "slower pace"
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "pause",
+   "title": "Pause before you do anything",
+   "action": "You don't have to decide anything during this call. Don't send money, gift card numbers or codes while you're unsure.",
+   "why": "Urgency is a common tactic. Fraudsters push you to act before you check.",
+   "expected": "You have stopped, and nothing has been sent.",
+   "caution": "If anyone is in immediate danger, call 911.",
+   "simpler": "Stop. Don't send anything yet.",
+   "sources": [
+    "getcybersafe-toolbox",
+    "cafc-emergency",
+    "cafc-victim"
+   ],
+   "visual": {
+    "kind": "pause",
+    "words": [
+     "Pause",
+     "No need to act right now"
+    ]
+   },
+   "variants": [
+    {
+     "when": {
+      "channel": "voicemail"
+     },
+     "action": "You don't have to answer this voicemail now. Don't send money, gift card numbers or codes while you're unsure."
+    },
+    {
+     "when": {
+      "channel": "message"
+     },
+     "action": "You don't have to reply to this message now. Don't send money, gift card numbers or codes while you're unsure."
+    },
+    {
+     "when": {
+      "stage": "ended"
+     },
+     "action": "It's over and nothing was sent: that's a safe place to be. Take a moment before you contact anyone.",
+     "expected": "You feel ready to check, and nothing has been sent.",
+     "visual": {
+      "kind": "pause",
+      "words": [
+       "Nothing was sent",
+       "Take a moment"
+      ]
+     }
+    },
+    {
+     "when": {
+      "stage": "paid"
+     },
+     "title": "Don't send anything more",
+     "action": "Don't send any more money, even if they contact you again or offer to get your money back for a fee.",
+     "why": "Fraudsters often target the same person again, promising to recover the money. Never send recovery money.",
+     "expected": "You have stopped any further payment.",
+     "simpler": "Send nothing more.",
+     "sources": [
+      "cafc-victim"
+     ],
+     "visual": {
+      "kind": "pause",
+      "words": [
+       "Send nothing more",
+       "Not even a recovery fee"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "call-back",
+   "title": "End it and use a number you already have",
+   "action": "Hang up. Then call {who} on a number you already have saved or written down, not one the caller gave you.",
+   "why": "A voice can be copied with AI from a short clip, and caller ID can be faked. A detail or familiar sound can be copied. Check independently.",
+   "expected": "You reach {who} directly, or you can't reach them yet.",
+   "caution": "Don't test the caller with questions: personal details can be found online. Check through your own number instead.",
+   "simpler": "Hang up. Call them on the number you already know.",
+   "sources": [
+    "cafc-emergency",
+    "ftc-voice-cloning",
+    "getcybersafe-toolbox",
+    "autonuity-check"
+   ],
+   "visual": {
+    "kind": "callback",
+    "words": [
+     "Incoming",
+     "Sounds familiar",
+     "Your saved number"
+    ]
+   },
+   "variants": [
+    {
+     "when": {
+      "channel": "voicemail"
+     },
+     "title": "Use a number you already have",
+     "action": "Don't call the number in the voicemail. Call {who} on a number you already have saved or written down."
+    },
+    {
+     "when": {
+      "channel": "message"
+     },
+     "title": "Use the number you already had",
+     "action": "Don't reply in that conversation. Contact {who} on the number you already had for them. A message saying they have a new or broken phone is a known variation."
+    },
+    {
+     "when": {
+      "who": "official"
+     },
+     "title": "Call the police yourself",
+     "action": "End the call or conversation. Then call your local police yourself, using a number from a reputable source, not one the caller gave you.",
+     "expected": "You are speaking with your local police on a number you looked up.",
+     "visual": {
+      "kind": "callback",
+      "words": [
+       "Incoming",
+       "Says it's the police",
+       "Number you looked up"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "reach-someone-else",
+   "title": "Can't reach them? Check with someone close",
+   "action": "If you can't reach {who}, contact another family member or one of their friends, again on a number you already have.",
+   "why": "Contacting them another way is how you confirm the story. A real need can wait the few minutes it takes.",
+   "expected": "Someone confirms where {who} is, or you keep checking without paying.",
+   "caution": "Don't use any number or contact the caller suggested.",
+   "simpler": "Call someone else in the family.",
+   "sources": [
+    "ftc-voice-cloning",
+    "getcybersafe-toolbox"
+   ],
+   "visual": {
+    "kind": "network",
+    "words": [
+     "You",
+     "Another relative",
+     "Their friend"
+    ]
+   },
+   "skip_when": {
+    "stage": "paid"
+   }
+  },
+  {
+   "id": "payment-signs",
+   "title": "Know the payment warning signs",
+   "action": "Requests for gift cards, cryptocurrency, a wire transfer, or cash sent by mail or picked up in person are warning signs. In Canada, bail can't be paid in cash or cryptocurrency.",
+   "why": "These ways of paying make money hard to get back.",
+   "expected": "You can name any warning sign in what you were asked for.",
+   "caution": "Caller ID names and numbers can be faked, so they don't prove anything.",
+   "simpler": "Gift cards, crypto, wires and cash pickups are red flags.",
+   "sources": [
+    "cafc-emergency",
+    "ftc-voice-cloning"
+   ],
+   "visual": {
+    "kind": "flags",
+    "words": [
+     "Gift cards",
+     "Cryptocurrency",
+     "Wire transfer",
+     "Cash pickup or mail"
+    ]
+   },
+   "skip_when": {
+    "stage": "paid"
+   }
+  },
+  {
+   "id": "contact-bank",
+   "title": "Call the bank or service that sent the money",
+   "action": "Call the bank or service that sent the money, using the number on your card or its official website. Tell them it was fraud.",
+   "why": "Report the incident to the financial institution that transferred the money, as soon as you can.",
+   "expected": "You have told them, and you have a reference number.",
+   "caution": "Use only a number you looked up yourself, never one from the caller or a message.",
+   "simpler": "Call your bank now, on the number on your card.",
+   "sources": [
+    "cafc-victim",
+    "getcybersafe-toolbox"
+   ],
+   "visual": {
+    "kind": "report",
+    "words": [
+     "Your bank or service",
+     "Number on your card",
+     "Reference number"
+    ]
+   },
+   "only_when": {
+    "stage": "paid"
+   }
+  },
+  {
+   "id": "report",
+   "title": "Report it, even if you lost nothing",
+   "action": "Report it to the Canadian Anti-Fraud Centre online, or by phone at 1-888-495-8501 (Monday to Friday, 10 am to 4:45 pm Eastern). Outside Canada, use your country's fraud reporting service.",
+   "why": "If you weren't a victim, report it anyway. Telling others may prevent someone else from becoming a victim.",
+   "expected": "You have reported it, or you know where to.",
+   "caution": "Keep any messages, call times and numbers. Don't delete them before you report.",
+   "simpler": "Tell the Canadian Anti-Fraud Centre: 1-888-495-8501.",
+   "sources": [
+    "cafc-victim",
+    "getcybersafe-toolbox"
+   ],
+   "visual": {
+    "kind": "report",
+    "words": [
+     "Anti-Fraud Centre",
+     "1-888-495-8501",
+     "Your notes"
+    ]
+   },
+   "variants": [
+    {
+     "when": {
+      "stage": "paid"
+     },
+     "title": "Report to the police and the Anti-Fraud Centre",
+     "action": "Report it to your local police and ask for a file number. Then report it to the Canadian Anti-Fraud Centre online, or by phone at 1-888-495-8501 (Monday to Friday, 10 am to 4:45 pm Eastern).",
+     "why": "A file number helps your bank and the police follow up. Gather documents, receipts and copies of messages first.",
+     "expected": "You have a police file number and have reported to the Anti-Fraud Centre.",
+     "visual": {
+      "kind": "report",
+      "words": [
+       "Local police",
+       "File number",
+       "Anti-Fraud Centre"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "family-word",
+   "title": "Agree on a family code word",
+   "action": "With {who} and your family, agree on a word or phrase only you know. Choose it in person, and never post it online.",
+   "why": "A code word gives your family a quick check that a copied voice can't pass. This is AUTONUITY's advice, not from the government sources.",
+   "expected": "Your family has a code word, or a plan to choose one together.",
+   "caution": "A code word is an extra check. Still call back on a number you already have.",
+   "simpler": "Pick a secret family word, in person.",
+   "sources": [
+    "autonuity-north-star",
+    "cafc-emergency"
+   ],
+   "visual": {
+    "kind": "codeword",
+    "words": [
+     "You",
+     "Code word",
+     "Your family"
+    ]
+   },
+   "variants": [
+    {
+     "when": {
+      "who": "official"
+     },
+     "action": "With your family, agree on a word or phrase only you know. Choose it in person, and never post it online."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "What to do next",
+  "text": "Take each step yourself, at your own pace. Mentor teaches the steps; it doesn't contact anyone or act for you.",
+  "help": "Immediate danger: 911. Canadian Anti-Fraud Centre: 1-888-495-8501."
+ }
+}

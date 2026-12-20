@@ -1,0 +1,91 @@
+{
+  "_about": "A fictional stand-in for the early interest registry's closed form (docs/28), used only by the tests (tools/test_registry.py and tools/worker-tests/) to make fictional entries, so that leaving the registry, its export and the request tool stay tested now that no site form records into it. It is never built into the site: the build refuses any form whose destination is the registry.",
+  "form_id": "legacy-interest",
+  "consent_text": "**Yes, email me updates from the AUTONUITY early interest list.** I can unsubscribe at any time.",
+  "form": {
+    "title": "Join the early interest list (fixture)",
+    "submit": "Join",
+    "destination": "registry",
+    "success": {
+      "title": "Recorded.",
+      "message": "Recorded (fixture)."
+    },
+    "fields": [
+      {
+        "name": "first_name",
+        "type": "text",
+        "label": "First name",
+        "required": true,
+        "max": 80,
+        "autocomplete": "given-name",
+        "width": "half"
+      },
+      {
+        "name": "last_name",
+        "type": "text",
+        "label": "Last name",
+        "required": true,
+        "max": 80,
+        "autocomplete": "family-name",
+        "width": "half"
+      },
+      {
+        "name": "email",
+        "type": "email",
+        "label": "Email address",
+        "required": true,
+        "max": 254,
+        "autocomplete": "email"
+      },
+      {
+        "name": "country",
+        "type": "text",
+        "label": "Country",
+        "max": 80,
+        "autocomplete": "country-name",
+        "width": "half"
+      },
+      {
+        "name": "affiliation",
+        "type": "text",
+        "label": "Professional affiliation",
+        "max": 160,
+        "autocomplete": "organization",
+        "width": "half"
+      },
+      {
+        "name": "interest",
+        "type": "radios",
+        "label": "Primary area of interest",
+        "required": true,
+        "options": [
+          {
+            "value": "attendee",
+            "label": "Prospective attendee"
+          },
+          {
+            "value": "researcher",
+            "label": "Researcher or academic"
+          },
+          {
+            "value": "industry",
+            "label": "Industry professional"
+          },
+          {
+            "value": "educator",
+            "label": "Educator"
+          }
+        ]
+      },
+      {
+        "name": "consent",
+        "type": "consent",
+        "text": "legacy",
+        "required": true,
+        "casl": true,
+        "label": "Email consent",
+        "message": "Please tick the box to join the list."
+      }
+    ]
+  }
+}

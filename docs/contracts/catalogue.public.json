@@ -1,0 +1,1376 @@
+{
+ "format": "autonuity-catalogue-public/1",
+ "version": "2026-12-16.1",
+ "effective_from": "2026-12-16",
+ "generated_from": {
+  "catalogue": "336a2cf10f0770e2e56cf5f50cd4ee584d933090309e5b7eea7dcc87f65e900b",
+  "pricing": "2d5842d12a31b712867a747724018837b6c3e8c258e1c35a610d232e79543d6a",
+  "pricing_version": "2026-12-16.1"
+ },
+ "rules": [
+  "Amounts are integers in the currency's minor unit (cents), with an ISO 4217 currency. USD is never shown as CAD, or the reverse.",
+  "Academy fees (CAD since Dec 16, 2026) come from content/pricing.json, which stays the Academy's single source: the build copies them here and fails if they disagree.",
+  "A forecast never changes a price. The latest detailed one-page package specification wins over monthly sales averages.",
+  "An order, quote or contract keeps the catalogue version it was made on. A later version never changes it.",
+  "Three separate approvals: display (a public page may show the offer), fulfilment (it can be delivered as described) and sale (it can be bought or invoiced for real). Each approval covers one offer, version and environment.",
+  "An enquiry, a payment and an activated licence are different events. A request is free and provisional."
+ ],
+ "aliases": {
+  "academy-standard": "standard",
+  "academy-subsidized": "subsidized",
+  "academy-sponsored": "sponsored",
+  "academy-school-rates": "school-rates"
+ },
+ "retired": {
+  "kinds": [
+   "workshop",
+   "sponsorship"
+  ],
+  "offers": [
+   "family-addition",
+   "school-campus",
+   "school-flagship"
+  ]
+ },
+ "offers": [
+  {
+   "id": "standard",
+   "version": "2026-12-15.1",
+   "kind": "academy",
+   "status": "test",
+   "name": "AUTONUITY Academy: standard enrolment",
+   "price_basis": "once, per learner and programme",
+   "term": {
+    "kind": "once",
+    "text": "One learner, one programme. The certificate is included when the programme's requirements are met."
+   },
+   "access": {
+    "academy": "place",
+    "note": "Access begins only after a verified payment."
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   },
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 3500
+   },
+   "pricing_version": "2026-12-16.1"
+  },
+  {
+   "id": "subsidized",
+   "version": "2026-12-15.1",
+   "kind": "academy",
+   "status": "test",
+   "name": "AUTONUITY Academy: subsidized enrolment",
+   "price_basis": "once, per learner and programme, after an approved application",
+   "term": {
+    "kind": "once",
+    "text": "An approved subsidy still needs its payment before access."
+   },
+   "access": {
+    "academy": "place"
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   },
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 500
+   },
+   "pricing_version": "2026-12-16.1"
+  },
+  {
+   "id": "sponsored",
+   "version": "2026-12-15.1",
+   "kind": "academy",
+   "status": "test",
+   "name": "AUTONUITY Academy: sponsored place",
+   "price_basis": "no cost to the learner; needs valid assigned funding",
+   "term": {
+    "kind": "once",
+    "text": "A sponsored place needs a valid code or an owner's grant from a funded pool."
+   },
+   "access": {
+    "academy": "place"
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   },
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 0,
+    "funded": true
+   },
+   "pricing_version": "2026-12-16.1"
+  },
+  {
+   "id": "school-rates",
+   "version": "2026-12-15.1",
+   "kind": "academy-licence",
+   "status": "test",
+   "name": "AUTONUITY Academy: school planning rates",
+   "price_basis": "per seat, schools (kindergarten to grade 12) only, after an eligibility check",
+   "term": {
+    "kind": "quote",
+    "text": "Planning rates per seat at 25, 100, 500, 1,000 and 5,000 seats. Other quantities are quoted; nothing is interpolated. Pending tiers stay pending."
+   },
+   "access": {
+    "academy": "seats"
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   },
+   "currency": "CAD",
+   "price": {
+    "tiers": [
+     {
+      "seats": 25,
+      "per_seat_minor": 1500,
+      "status": "planning"
+     },
+     {
+      "seats": 100,
+      "per_seat_minor": 1000,
+      "status": "planning"
+     },
+     {
+      "seats": 500,
+      "per_seat_minor": 750,
+      "status": "planning"
+     },
+     {
+      "seats": 1000,
+      "per_seat_minor": 500,
+      "status": "planning"
+     },
+     {
+      "seats": 5000,
+      "per_seat_minor": 400,
+      "status": "pending"
+     }
+    ],
+    "other_quantities": "quote",
+    "interpolation": false
+   },
+   "pricing_version": "2026-12-16.1"
+  },
+  {
+   "id": "residence-90",
+   "version": "2026-12-16.1",
+   "kind": "workshop",
+   "status": "preview",
+   "name": "Outsmarting AI Scams: Digital Safety for Seniors",
+   "audience": "residences",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 75000
+   },
+   "price_basis": "introductory fee per residence",
+   "term": {
+    "kind": "session",
+    "text": "One 90-minute session on site: 60 minutes of interactive practice and 30 minutes for questions."
+   },
+   "availability": {
+    "from": null,
+    "to": null,
+    "note": "Toronto. Dates are confirmed in writing."
+   },
+   "eligibility": "Retirement residences and senior living communities",
+   "limits": {
+    "session_minutes": 90,
+    "practice_minutes": 60,
+    "question_minutes": 30,
+    "participants": 30,
+    "kits": 30,
+    "places": 30,
+    "places_programme": "senior"
+   },
+   "includes": [
+    "Up to 30 large-print workbooks set in 16-point type",
+    "Laminated phone cards",
+    "A guide for families",
+    "A device is optional: the whole session runs from the printed workbook",
+    "An included Senior course seat for each attendee, up to 30",
+    "Each attendee activates an included seat with the booking's private code within 60 days, at no charge"
+   ],
+   "site_needs": [
+    "An accessible room",
+    "A staff host",
+    "A display and sound, where appropriate"
+   ],
+   "payment": {
+    "route": "invoice",
+    "reserves_date": "A signed agreement and a cleared reservation payment, both required",
+    "schedule": [
+     {
+      "when": "on signing",
+      "amount_minor": 37500
+     },
+     {
+      "when": "on completion, the same day",
+      "amount_minor": 37500
+     }
+    ],
+    "schedule_note": "An example for an approved situation in which no tax applies. Any applicable tax is confirmed in writing."
+   },
+   "confirmation": "Attendance is confirmed three business days before the session.",
+   "refunds": {
+    "status": "agreement",
+    "text": "Changes, cancellation and refunds follow the signed agreement."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is confirmed in writing before an agreement is signed."
+   },
+   "access": {
+    "academy": "places",
+    "places": 30,
+    "places_programme": "senior"
+   }
+  },
+  {
+   "id": "residence-90-standard",
+   "version": "2026-12-15.1",
+   "kind": "workshop",
+   "status": "proposed",
+   "name": "Outsmarting AI Scams: later sessions",
+   "audience": "residences",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 80000
+   },
+   "price_basis": "per residence, after the introductory period",
+   "term": {
+    "kind": "session",
+    "text": "Needs its own approved terms before it is offered."
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   }
+  },
+  {
+   "id": "residence-45-talk",
+   "version": "2026-12-15.1",
+   "kind": "workshop",
+   "status": "proposed",
+   "name": "Outsmarting AI Scams: a shorter talk",
+   "audience": "residences",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 45000
+   },
+   "price_basis": "per residence, by approval",
+   "term": {
+    "kind": "session",
+    "text": "A 45-minute talk with digital handouts. Needs its own approved terms before it is offered."
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   }
+  },
+  {
+   "id": "five-sites",
+   "version": "2026-12-15.1",
+   "kind": "workshop",
+   "status": "preview",
+   "name": "Five residences, one consistent response",
+   "audience": "residence-groups",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 325000
+   },
+   "price_basis": "package for five sites",
+   "term": {
+    "kind": "package",
+    "text": "Five 90-minute visits, one per site, and 150 digital learning places shared across the sites."
+   },
+   "limits": {
+    "sites": 5,
+    "session_minutes": 90,
+    "places": 150
+   },
+   "includes": [
+    "Five on-site workshops: 60 minutes of practice and 30 minutes of questions",
+    "Large-print workbooks, laminated phone cards and family guides at every site",
+    "150 digital learning places in total",
+    "An aggregate summary after delivery"
+   ],
+   "payment": {
+    "route": "invoice"
+   },
+   "refunds": {
+    "status": "agreement",
+    "text": "Follow the signed agreement."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is confirmed in writing."
+   },
+   "access": {
+    "academy": "places",
+    "places": 150
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   }
+  },
+  {
+   "id": "guardian-sponsor",
+   "version": "2026-12-16.1",
+   "kind": "sponsorship",
+   "status": "preview",
+   "name": "Community Guardian",
+   "audience": "sponsors",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 250000
+   },
+   "price_basis": "sponsorship of community education",
+   "term": {
+    "kind": "package",
+    "text": "Two community workshops, up to 30 people per room, and 75 funded digital learning places."
+   },
+   "limits": {
+    "sessions": 2,
+    "participants_per_session": 30,
+    "places": 75
+   },
+   "includes": [
+    "Two live workshops",
+    "75 funded places",
+    "Host-approved credit on the workbook and card",
+    "An optional two-minute welcome that does not sell",
+    "Attendance totals after the sessions",
+    "Each attendee activates an included seat with the booking's private code within 60 days, at no charge"
+   ],
+   "boundaries": [
+    "Sponsors pay for education only",
+    "No attendee data, inferred wealth information or sales audience",
+    "Hosts approve all branding and introductions",
+    "Any exclusivity is defined and conflict-checked by category, location and dates in the signed agreement"
+   ],
+   "payment": {
+    "route": "invoice",
+    "terms": "Paid in full, upfront, by invoice.",
+    "in_full": true
+   },
+   "refunds": {
+    "status": "agreement",
+    "text": "Follow the signed agreement."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is confirmed in writing."
+   },
+   "access": {
+    "academy": "places",
+    "places": 75
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   }
+  },
+  {
+   "id": "corridor-sponsor",
+   "version": "2026-12-16.1",
+   "kind": "sponsorship",
+   "status": "preview",
+   "name": "Lead Corridor Partner",
+   "audience": "sponsors",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 400000
+   },
+   "price_basis": "sponsorship of community education",
+   "term": {
+    "kind": "package",
+    "text": "Four community workshops, up to 30 people per room, and 150 funded digital learning places."
+   },
+   "limits": {
+    "sessions": 4,
+    "participants_per_session": 30,
+    "places": 150
+   },
+   "includes": [
+    "Four live workshops",
+    "150 funded places",
+    "Host-approved credit and an optional community note",
+    "An optional two-minute welcome that does not sell",
+    "An aggregate report after the sessions",
+    "Each attendee activates an included seat with the booking's private code within 60 days, at no charge"
+   ],
+   "boundaries": [
+    "Sponsors pay for education only",
+    "No attendee data, inferred wealth information or sales audience",
+    "Hosts approve all branding and introductions",
+    "Any exclusivity is defined and conflict-checked by category, location and dates in the signed agreement"
+   ],
+   "payment": {
+    "route": "invoice",
+    "terms": "Paid in full, upfront, by invoice.",
+    "in_full": true
+   },
+   "refunds": {
+    "status": "agreement",
+    "text": "Follow the signed agreement."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is confirmed in writing."
+   },
+   "access": {
+    "academy": "places",
+    "places": 150
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   }
+  },
+  {
+   "id": "sponsor-custom",
+   "version": "2026-12-16.1",
+   "kind": "sponsorship",
+   "status": "custom",
+   "name": "Other sponsorship scopes",
+   "audience": "sponsors",
+   "currency": "CAD",
+   "price": {
+    "quote": true
+   },
+   "price_basis": "custom quote only",
+   "term": {
+    "kind": "quote",
+    "text": "The original 100-place example and other sponsorship amounts are quoted as custom scopes, each with its own signed terms."
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   },
+   "payment": {
+    "route": "invoice",
+    "terms": "Paid in full, upfront, by invoice.",
+    "in_full": true
+   }
+  },
+  {
+   "id": "workplace-essentials",
+   "version": "2026-12-16.1",
+   "kind": "workshop",
+   "status": "preview",
+   "name": "Team Essentials",
+   "audience": "workplaces",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 220000
+   },
+   "price_basis": "per team",
+   "term": {
+    "kind": "session",
+    "text": "One three-hour session for up to 20 staff, on site or virtual."
+   },
+   "limits": {
+    "session_minutes": 180,
+    "attendees": 20,
+    "places": 20,
+    "places_programme": "professional"
+   },
+   "includes": [
+    "A three-hour working session on fictional examples",
+    "20 Professional programme places",
+    "A one-page acceptable use template to adapt",
+    "Completion records",
+    "Each attendee activates an included seat with the booking's private code within 60 days, at no charge"
+   ],
+   "payment": {
+    "route": "invoice",
+    "terms": "Half at booking and half by the delivery date, by invoice."
+   },
+   "refunds": {
+    "status": "agreement",
+    "text": "Follow the signed agreement."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is confirmed in writing."
+   },
+   "access": {
+    "academy": "places",
+    "places": 20
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   }
+  },
+  {
+   "id": "workplace-governance",
+   "version": "2026-12-16.1",
+   "kind": "workshop",
+   "status": "preview",
+   "name": "Enterprise Governance",
+   "audience": "workplaces",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 350000
+   },
+   "price_basis": "per organization",
+   "term": {
+    "kind": "session",
+    "text": "One three-hour session for up to 50 staff, plus a one-hour leadership briefing."
+   },
+   "limits": {
+    "session_minutes": 180,
+    "attendees": 50,
+    "places": 50,
+    "places_programme": "professional",
+    "leadership_minutes": 60
+   },
+   "includes": [
+    "A three-hour working session on fictional examples",
+    "A one-hour leadership briefing",
+    "50 Professional programme places with agreed progress reporting",
+    "A tailored policy draft and a risk checklist",
+    "An agreed learning summary",
+    "Each attendee activates an included seat with the booking's private code within 60 days, at no charge"
+   ],
+   "payment": {
+    "route": "invoice",
+    "terms": "Half at booking and half by the delivery date, by invoice."
+   },
+   "refunds": {
+    "status": "agreement",
+    "text": "Follow the signed agreement."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is confirmed in writing."
+   },
+   "access": {
+    "academy": "places",
+    "places": 50
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   }
+  },
+  {
+   "id": "workplace-custom",
+   "version": "2026-12-16.1",
+   "kind": "workshop",
+   "status": "custom",
+   "name": "Two-hour pilots and seasonal quotations",
+   "audience": "workplaces",
+   "currency": "CAD",
+   "price": {
+    "quote": true
+   },
+   "price_basis": "custom quote only",
+   "term": {
+    "kind": "quote",
+    "text": "Each needs its own written scope."
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   },
+   "payment": {
+    "route": "invoice",
+    "terms": "Half at booking and half by the delivery date, by invoice."
+   }
+  },
+  {
+   "id": "school-spring",
+   "version": "2026-12-16.1",
+   "kind": "workshop",
+   "status": "preview",
+   "name": "Spring school programme",
+   "audience": "schools",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 275000
+   },
+   "price_basis": "per school",
+   "term": {
+    "kind": "licence-window",
+    "text": "Two age-grouped student sessions, a 60-minute parent session and 100 student places through an agreed end date in summer 2027."
+   },
+   "availability": {
+    "from": "2027-04-01",
+    "to": "2027-08-31",
+    "note": "The places end on the date agreed in writing."
+   },
+   "limits": {
+    "student_sessions": 2,
+    "parent_minutes": 60,
+    "places": 100
+   },
+   "includes": [
+    "Two age-grouped student sessions",
+    "A 60-minute session for parents",
+    "100 student places",
+    "Individual completion records",
+    "Each attendee activates an included seat with the booking's private code within 60 days, at no charge"
+   ],
+   "payment": {
+    "route": "invoice",
+    "terms": "Half at booking and half by the delivery date, by invoice."
+   },
+   "refunds": {
+    "status": "agreement",
+    "text": "Follow the signed agreement."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is confirmed in writing."
+   },
+   "access": {
+    "academy": "places",
+    "places": 100,
+    "guardian_managed": true
+   }
+  },
+  {
+   "id": "camp-week",
+   "version": "2026-12-16.1",
+   "kind": "workshop",
+   "status": "preview",
+   "name": "Five-day camp module",
+   "audience": "camps",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 200000
+   },
+   "price_basis": "per camp",
+   "term": {
+    "kind": "package",
+    "text": "Five counsellor-led one-hour activities over five days, for ages 8 to 17."
+   },
+   "limits": {
+    "hours": 5,
+    "days": 5,
+    "places": 75
+   },
+   "includes": [
+    "Five one-hour counsellor guides",
+    "Printable activities and offline games",
+    "75 learner places",
+    "Completion certificates",
+    "Each attendee activates an included seat with the booking's private code within 60 days, at no charge"
+   ],
+   "payment": {
+    "route": "invoice",
+    "terms": "Half at booking and half by the delivery date, by invoice."
+   },
+   "refunds": {
+    "status": "agreement",
+    "text": "Follow the signed agreement."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is confirmed in writing."
+   },
+   "access": {
+    "academy": "places",
+    "places": 75,
+    "guardian_managed": true
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   }
+  },
+  {
+   "id": "guest-visit",
+   "version": "2026-12-16.1",
+   "kind": "workshop",
+   "status": "preview",
+   "name": "An on-site guest visit",
+   "audience": "camps",
+   "currency": "CAD",
+   "price": {
+    "range_minor": [
+     65000,
+     85000
+    ]
+   },
+   "price_basis": "per on-site visit",
+   "term": {
+    "kind": "quote",
+    "text": "Quoted for the camp's age groups and schedule, from 650 to 850 Canadian dollars per visit."
+   },
+   "payment": {
+    "route": "invoice",
+    "terms": "Half at booking and half by the delivery date, by invoice."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is confirmed in writing."
+   },
+   "access": {
+    "academy": "none"
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   }
+  },
+  {
+   "id": "parent-child-popup",
+   "version": "2026-12-16.1",
+   "kind": "workshop",
+   "status": "preview",
+   "name": "Parent–child Saturdays",
+   "audience": "families",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 8500,
+    "unit": "pair"
+   },
+   "price_basis": "per parent and child pair",
+   "term": {
+    "kind": "session",
+    "text": "A three-hour Saturday session in Toronto for a parent and child, from May 2027."
+   },
+   "availability": {
+    "from": "2027-05-01",
+    "to": null,
+    "note": "Dates are confirmed in writing."
+   },
+   "limits": {
+    "pairs": 20,
+    "session_minutes": 180
+   },
+   "payment": {
+    "route": "invoice",
+    "in_full": true,
+    "terms": "Paid in full when the place is booked."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is confirmed in writing."
+   },
+   "access": {
+    "academy": "none"
+   },
+   "includes": [
+    "A three-hour practical session for a parent and child",
+    "An included Academy seat for each attendee"
+   ]
+  },
+  {
+   "id": "school-campus",
+   "version": "2026-12-16.1",
+   "kind": "academy-licence",
+   "status": "preview",
+   "name": "Campus Partner",
+   "audience": "schools",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 450000
+   },
+   "price_basis": "per school year",
+   "term": {
+    "kind": "school-year",
+    "text": "The 2027–28 school year, with an end date agreed in writing."
+   },
+   "limits": {
+    "seats": 250,
+    "faculty_sessions": 1,
+    "faculty_minutes": 120,
+    "student_sessions": 2,
+    "parent_evenings": 1
+   },
+   "includes": [
+    "Up to 250 seats across Kids, Junior and Youth",
+    "One two-hour faculty session",
+    "Two student sessions by division",
+    "One family evening and a digital safety checklist",
+    "A completion summary",
+    "Each attendee activates an included seat with the booking's private code within 60 days, at no charge"
+   ],
+   "payment": {
+    "route": "invoice",
+    "terms": "Half at signing and half at the fall kickoff, or in full upfront, by invoice."
+   },
+   "refunds": {
+    "status": "agreement",
+    "text": "Follow the signed agreement."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is confirmed in writing."
+   },
+   "access": {
+    "academy": "seats",
+    "seats": 250,
+    "guardian_managed": true
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   }
+  },
+  {
+   "id": "school-flagship",
+   "version": "2026-12-16.1",
+   "kind": "academy-licence",
+   "status": "preview",
+   "name": "Flagship Academy Partner",
+   "audience": "schools",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 750000
+   },
+   "price_basis": "per school year",
+   "term": {
+    "kind": "school-year",
+    "text": "The 2027–28 school year, with an end date agreed in writing. Up to 600 seats; never unlimited."
+   },
+   "limits": {
+    "seats": 600,
+    "faculty_sessions": 2,
+    "student_sessions": 4,
+    "parent_evenings": 2
+   },
+   "includes": [
+    "Up to 600 seats across Kids, Junior and Youth, with agreed grade-level reporting",
+    "Two faculty sessions and a draft classroom AI policy",
+    "Four student sessions across divisions",
+    "Two family evenings and co-branded family materials",
+    "Aggregate reporting and a review meeting",
+    "Each attendee activates an included seat with the booking's private code within 60 days, at no charge"
+   ],
+   "payment": {
+    "route": "invoice",
+    "terms": "Half at signing and half at the fall kickoff, or in full upfront, by invoice."
+   },
+   "refunds": {
+    "status": "agreement",
+    "text": "Follow the signed agreement."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is confirmed in writing."
+   },
+   "access": {
+    "academy": "seats",
+    "seats": 600,
+    "guardian_managed": true
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   }
+  },
+  {
+   "id": "orientation-50",
+   "version": "2026-12-16.1",
+   "kind": "workshop",
+   "status": "preview",
+   "name": "AI at university and college: orientation",
+   "audience": "campuses",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 125000
+   },
+   "price_basis": "per orientation package",
+   "term": {
+    "kind": "session",
+    "text": "One 60-minute live session for students aged 18 to 24, then 50 Foundations places for the host to assign."
+   },
+   "limits": {
+    "session_minutes": 60,
+    "places": 50,
+    "places_programme": "foundations"
+   },
+   "includes": [
+    "A 60-minute practical session",
+    "50 Foundations programme places",
+    "Each learner completes practice and assessment individually",
+    "Each attendee activates an included seat with the booking's private code within 60 days, at no charge"
+   ],
+   "payment": {
+    "route": "invoice",
+    "terms": "Half at booking and half by the delivery date, by invoice."
+   },
+   "refunds": {
+    "status": "agreement",
+    "text": "Follow the signed agreement."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is confirmed in writing."
+   },
+   "access": {
+    "academy": "places",
+    "places": 50
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   }
+  },
+  {
+   "id": "family-two",
+   "version": "2026-12-16.1",
+   "kind": "household",
+   "status": "disabled",
+   "name": "Senior/Family Platform Pass",
+   "audience": "families",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 3500
+   },
+   "price_basis": "once",
+   "term": {
+    "kind": "once",
+    "text": "Optional online practice with more examples at home, after the free five-question check. One payment, no automatic renewal."
+   },
+   "eligibility": "Families or individuals who want more practice at home after the free check. The number of places is shown before anyone chooses a pass, once decided",
+   "limits": {
+    "learners": 2,
+    "programmes": [
+     "senior",
+     "professional"
+    ]
+   },
+   "includes": [
+    "More exercises to practise at home, after the free check",
+    "Separate progress for each learner"
+   ],
+   "payment": {
+    "route": "checkout",
+    "recurring": false
+   },
+   "duration": {
+    "status": "pending",
+    "text": "The access term is shown before purchase once decided."
+   },
+   "support": {
+    "status": "pending"
+   },
+   "refunds": {
+    "status": "pending",
+    "text": "The refund policy is shown before purchase once decided."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is shown before purchase."
+   },
+   "access": {
+    "academy": "invitations",
+    "count": 2
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   }
+  },
+  {
+   "id": "campus-one",
+   "version": "2026-12-16.1",
+   "kind": "household",
+   "status": "disabled",
+   "name": "Foundations student pass",
+   "audience": "learners-18-24",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 2500
+   },
+   "price_basis": "once, per eligible learner",
+   "term": {
+    "kind": "once",
+    "text": "One Foundations place for a learner aged 18 to 24. Separate from the standard USD enrolment."
+   },
+   "eligibility": "Learners aged 18 to 24",
+   "limits": {
+    "learners": 1,
+    "programmes": [
+     "foundations"
+    ]
+   },
+   "payment": {
+    "route": "checkout",
+    "recurring": false
+   },
+   "refunds": {
+    "status": "pending"
+   },
+   "tax": {
+    "review": "pending"
+   },
+   "access": {
+    "academy": "invitations",
+    "count": 1
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   }
+  },
+  {
+   "id": "camp-pair",
+   "version": "2026-12-15.1",
+   "kind": "household",
+   "status": "proposed",
+   "name": "Camp household pilot",
+   "audience": "families",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 2500
+   },
+   "price_basis": "once, one adult and one child",
+   "term": {
+    "kind": "once",
+    "text": "A proposed adult place and one age-appropriate child place, with guardian controls. Never advertised as a 30% discount."
+   },
+   "limits": {
+    "learners": 2,
+    "guardian_managed": true
+   },
+   "payment": {
+    "route": "checkout",
+    "recurring": false
+   },
+   "refunds": {
+    "status": "pending"
+   },
+   "tax": {
+    "review": "pending"
+   },
+   "access": {
+    "academy": "invitations",
+    "count": 2,
+    "guardian_managed": true
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   }
+  },
+  {
+   "id": "family-addition",
+   "version": "2026-12-16.1",
+   "kind": "household",
+   "status": "disabled",
+   "name": "Workshop family addition",
+   "audience": "families",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 2500
+   },
+   "price_basis": "once, for one more person",
+   "term": {
+    "kind": "once",
+    "text": "One more family member enrols in a programme that is open, after you have activated your included workshop seat. One payment, no automatic renewal."
+   },
+   "limits": {
+    "learners": 1,
+    "programmes": [
+     "kids",
+     "junior",
+     "youth",
+     "foundations",
+     "professional",
+     "senior"
+    ],
+    "requires": "workshop-seat"
+   },
+   "includes": [
+    "One single-use invitation for one person",
+    "That person's own progress, assessment and certificate"
+   ],
+   "payment": {
+    "route": "checkout",
+    "recurring": false
+   },
+   "duration": {
+    "status": "pending",
+    "text": "The access term is shown before purchase once decided."
+   },
+   "support": {
+    "status": "pending"
+   },
+   "refunds": {
+    "status": "pending",
+    "text": "The refund policy is shown before purchase once decided."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is shown before purchase."
+   },
+   "access": {
+    "academy": "invitations",
+    "count": 1,
+    "guardian_managed": true
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   },
+   "eligibility": "Adults who have activated an included workshop seat"
+  },
+  {
+   "id": "holiday-four",
+   "version": "2026-12-15.1",
+   "kind": "household",
+   "status": "disabled",
+   "name": "Household Pass",
+   "audience": "families",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 4900
+   },
+   "price_basis": "once, for up to four people",
+   "term": {
+    "kind": "once",
+    "text": "Up to four different people, each on their own age-appropriate path across the six programmes. One payment, no automatic renewal."
+   },
+   "limits": {
+    "learners": 4,
+    "programmes": [
+     "kids",
+     "junior",
+     "youth",
+     "foundations",
+     "professional",
+     "senior"
+    ]
+   },
+   "includes": [
+    "Four single-use invitations, one per person",
+    "Separate progress for each learner",
+    "A printable gift card with To and From fields"
+   ],
+   "lifetime": {
+    "proposed": true,
+    "enabled": false,
+    "text": "No lifetime claim until its meaning and cost are approved."
+   },
+   "payment": {
+    "route": "checkout",
+    "recurring": false
+   },
+   "duration": {
+    "status": "pending",
+    "text": "The access term is shown before purchase once decided."
+   },
+   "support": {
+    "status": "pending"
+   },
+   "refunds": {
+    "status": "pending",
+    "text": "The refund policy is shown before purchase once decided."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is shown before purchase."
+   },
+   "access": {
+    "academy": "invitations",
+    "count": 4,
+    "guardian_managed": true
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   }
+  },
+  {
+   "id": "prepaid-2028",
+   "version": "2026-12-16.1",
+   "kind": "workshop",
+   "status": "preview",
+   "name": "Plan your 2028 team training",
+   "audience": "workplaces",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 450000
+   },
+   "price_basis": "one prepaid package, paid in full",
+   "term": {
+    "kind": "service-window",
+    "text": "Two three-hour workshops for up to 30 people each, in the Greater Toronto Area or virtually, and 100 Professional places in total.",
+    "request_by": "2027-12-18",
+    "window_start": "2028-01-15",
+    "window_end": "2028-06-30",
+    "notice_days": 14
+   },
+   "limits": {
+    "sessions": 2,
+    "session_minutes": 180,
+    "attendees_per_session": 30,
+    "places": 100,
+    "places_programme": "professional"
+   },
+   "includes": [
+    "Two three-hour workshops",
+    "100 Professional places, separate from live attendance",
+    "A tailored policy draft",
+    "An aggregate learning summary",
+    "Each attendee activates an included seat with the booking's private code within 60 days, at no charge"
+   ],
+   "rules": [
+    "Booking, expiry, unused value and remedies follow the reviewed terms.",
+    "The request date is a sales cut-off: it never removes rights already purchased.",
+    "We make no promise about anyone's accounting period."
+   ],
+   "payment": {
+    "route": "invoice",
+    "in_full": true,
+    "terms": "Paid in full, upfront, by invoice."
+   },
+   "refunds": {
+    "status": "agreement",
+    "text": "Follow the reviewed terms."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Plus any applicable tax, confirmed in writing."
+   },
+   "access": {
+    "academy": "places",
+    "places": 100
+   },
+   "availability": {
+    "from": null,
+    "to": null
+   }
+  },
+  {
+   "id": "cyber-session",
+   "version": "2026-12-16.1",
+   "kind": "workshop",
+   "status": "preview",
+   "name": "Cybersecurity and autonomous risk",
+   "audience": "workplaces",
+   "currency": "CAD",
+   "price": {
+    "range_minor": [
+     280000,
+     350000
+    ]
+   },
+   "price_basis": "per workplace session",
+   "term": {
+    "kind": "quote",
+    "text": "A workplace session on compliance and human oversight, quoted for the team and its scope."
+   },
+   "limits": {
+    "places_programme": "professional"
+   },
+   "includes": [
+    "A live workplace session on compliance and human oversight",
+    "An included Professional seat for each attendee",
+    "Each attendee activates an included seat with the booking's private code within 60 days, at no charge"
+   ],
+   "payment": {
+    "route": "invoice",
+    "terms": "Half at booking and half by the delivery date, by invoice."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is confirmed in writing."
+   },
+   "access": {
+    "academy": "places",
+    "places_programme": "professional",
+    "per": "attendee"
+   },
+   "availability": {
+    "from": "2027-10-01",
+    "to": null
+   }
+  },
+  {
+   "id": "membership-updates",
+   "version": "2026-12-15.1",
+   "kind": "membership",
+   "status": "disabled",
+   "name": "Annual updates",
+   "audience": "learners",
+   "currency": "CAD",
+   "price": {
+    "range_minor": [
+     4900,
+     7900
+    ],
+    "unit": "year"
+   },
+   "price_basis": "a future yearly option, from 2028",
+   "term": {
+    "kind": "annual",
+    "text": "Quarterly briefings and refreshed practice from 2028. A concept only."
+   },
+   "availability": {
+    "from": "2028-01-01",
+    "to": null
+   },
+   "rules": [
+    "Separate positive consent, never a prechecked box",
+    "Clear renewal terms, receipts, notice of any change and cancellation support",
+    "No conversion of earlier one-time purchases",
+    "No automatic renewal of a school contract",
+    "No subscription charge in 2027"
+   ],
+   "payment": {
+    "route": "none",
+    "recurring": true,
+    "recurring_enabled": false
+   }
+  },
+  {
+   "id": "senior-refresher",
+   "version": "2026-12-16.1",
+   "kind": "workshop",
+   "status": "preview",
+   "name": "Senior Scam Refreshers",
+   "audience": "residences",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 80000
+   },
+   "price_basis": "per residence",
+   "term": {
+    "kind": "session",
+    "text": "A live refresher workshop at a senior residence."
+   },
+   "limits": {
+    "places_programme": "senior"
+   },
+   "includes": [
+    "A live refresher session",
+    "An included Senior seat for each attendee",
+    "Each attendee activates an included seat with the booking's private code within 60 days, at no charge"
+   ],
+   "payment": {
+    "route": "invoice",
+    "terms": "Half at booking and half by the delivery date, by invoice."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is confirmed in writing."
+   },
+   "access": {
+    "academy": "places",
+    "places_programme": "senior",
+    "per": "attendee"
+   },
+   "availability": {
+    "from": "2027-12-01",
+    "to": null
+   }
+  }
+ ]
+}

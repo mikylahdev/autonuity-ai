@@ -1,0 +1,33 @@
+# Build output (always regenerated)
+dist/
+dist-production/
+*.tmp
+*.old
+
+# Local records made by serve.py and the tests (personal data in real use: never commit)
+data/
+private/
+exports/
+previews/
+
+# Dependencies
+node_modules/
+
+# Secrets and local Wrangler state
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.wrangler/
+
+# Databases
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+
+# Python and macOS
+__pycache__/
+*.pyc
+.DS_Store

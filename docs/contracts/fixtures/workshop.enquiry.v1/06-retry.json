@@ -1,0 +1,140 @@
+{
+ "contract": "workshop.enquiry.v1",
+ "scenario": "retry",
+ "description": "The receiver is briefly unavailable (503), then accepts the same delivery. One record exists at the end.",
+ "deliveries": [
+  {
+   "request": {
+    "headers": {
+     "Content-Type": "application/json; charset=utf-8",
+     "Accept": "application/json",
+     "Idempotency-Key": "EXAMPLEkey_2027-0001-abcdEFGH",
+     "X-Autonuity-Contract": "workshop.enquiry.v1",
+     "X-Autonuity-Timestamp": "1800457445",
+     "X-Autonuity-Signature": "v1=<hex HMAC-SHA256 of \"<timestamp>.<body>\" with the shared secret: never in a file>"
+    },
+    "body": {
+     "schema": "workshop.enquiry.v1",
+     "enquiry_id": "enq_exampleaaaaaaaaaaaaaaaaaaa",
+     "idempotency_key": "EXAMPLEkey_2027-0001-abcdEFGH",
+     "created_at": "2027-01-20T15:04:05.000Z",
+     "route": "/workshops/seniors/",
+     "offer": {
+      "id": "residence-90",
+      "version": "2026-12-15.1"
+     },
+     "organization": {
+      "name": "Example Residence"
+     },
+     "contact": {
+      "name": "Alex Example",
+      "work_email": "alex@example.org",
+      "phone": "+1 416 555 0100"
+     },
+     "preferred_dates": {
+      "timezone": "America/Toronto",
+      "options": [
+       {
+        "date": "2027-02-16",
+        "part_of_day": "afternoon"
+       },
+       {
+        "date": "2027-02-23",
+        "part_of_day": "afternoon"
+       }
+      ]
+     },
+     "headcount": 24,
+     "room_request": [
+      "step-free",
+      "hearing-loop"
+     ],
+     "marketing_consent": {
+      "choice": false,
+      "purpose": "workshop-news",
+      "copy_version": "workshop-news-v1:e1eac0c0a05e",
+      "source": "/workshops/seniors/",
+      "timestamp": "2027-01-20T15:04:05.000Z"
+     }
+    }
+   },
+   "response": {
+    "status": 503,
+    "body": null
+   }
+  },
+  {
+   "request": {
+    "headers": {
+     "Content-Type": "application/json; charset=utf-8",
+     "Accept": "application/json",
+     "Idempotency-Key": "EXAMPLEkey_2027-0001-abcdEFGH",
+     "X-Autonuity-Contract": "workshop.enquiry.v1",
+     "X-Autonuity-Timestamp": "1800457445",
+     "X-Autonuity-Signature": "v1=<hex HMAC-SHA256 of \"<timestamp>.<body>\" with the shared secret: never in a file>"
+    },
+    "body": {
+     "schema": "workshop.enquiry.v1",
+     "enquiry_id": "enq_exampleaaaaaaaaaaaaaaaaaaa",
+     "idempotency_key": "EXAMPLEkey_2027-0001-abcdEFGH",
+     "created_at": "2027-01-20T15:04:05.000Z",
+     "route": "/workshops/seniors/",
+     "offer": {
+      "id": "residence-90",
+      "version": "2026-12-15.1"
+     },
+     "organization": {
+      "name": "Example Residence"
+     },
+     "contact": {
+      "name": "Alex Example",
+      "work_email": "alex@example.org",
+      "phone": "+1 416 555 0100"
+     },
+     "preferred_dates": {
+      "timezone": "America/Toronto",
+      "options": [
+       {
+        "date": "2027-02-16",
+        "part_of_day": "afternoon"
+       },
+       {
+        "date": "2027-02-23",
+        "part_of_day": "afternoon"
+       }
+      ]
+     },
+     "headcount": 24,
+     "room_request": [
+      "step-free",
+      "hearing-loop"
+     ],
+     "marketing_consent": {
+      "choice": false,
+      "purpose": "workshop-news",
+      "copy_version": "workshop-news-v1:e1eac0c0a05e",
+      "source": "/workshops/seniors/",
+      "timestamp": "2027-01-20T15:04:05.000Z"
+     }
+    }
+   },
+   "response": {
+    "status": 201,
+    "body": {
+     "reference": "HQ-EXAMPLE-0001",
+     "state": "accepted"
+    }
+   }
+  }
+ ],
+ "expect": {
+  "website": {
+   "sync_state": "synced",
+   "hq_reference": "HQ-EXAMPLE-0001",
+   "attempts": 2
+  },
+  "receiver": {
+   "records_created": 1
+  }
+ }
+}

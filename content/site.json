@@ -1,0 +1,1183 @@
+{
+  "name": "AUTONUITY",
+  "legal_name": "AUTONUITY",
+  "base_url": "https://autonuity.ai",
+  "phase": "private",
+  "home_title": "AUTONUITY™ | Understand. Question. Use thoughtfully.",
+  "mission": "Understand. Question. Use thoughtfully.",
+  "mission_statement": "As autonomous technology becomes increasingly intelligent, humanity must become increasingly capable of understanding it. AUTONUITY exists to close that gap.",
+  "identity_line": "Canadian-founded · Globally inclusive",
+  "statement": "As intelligence evolves, ethics must remain our North Star.",
+  "statement_parts": [
+    "As intelligence evolves,",
+    "ethics must remain our North Star."
+  ],
+  "question": "How can organizations trust autonomous AI agents to act responsibly when people cannot supervise every decision?",
+  "what_we_are": "AUTONUITY is a vendor-neutral digital education platform for autonomous intelligence, AI literacy, human oversight and digital safety, grounded in research. Through self-paced programmes and practice, we help people of all ages keep human judgment, critical thinking, ethics, privacy and fraud prevention at the centre.",
+  "ai_note_default": "Drafted with AI assistance under human direction. Facts were checked against the sources listed, and a person reviews every piece before it is published.",
+  "organisation": {
+    "name": "AUTONUITY",
+    "locality": "Toronto, Ontario, Canada",
+    "city": "Toronto",
+    "region": "ON",
+    "country": "CA",
+    "mailing_address": ""
+  },
+  "founder": {
+    "name": "Mikylah",
+    "role": "Founder & CEO",
+    "initials": "M",
+    "headline": {
+      "if_commerce": "Founder & CEO, AUTONUITY™ · Building human intelligence for an autonomous world",
+      "else": "Founder & CEO, AUTONUITY™ · Building human intelligence for an autonomous world"
+    },
+    "portrait_note": "Official portrait to come",
+    "bio": [
+      "Mikylah began using generative AI daily in November 2022. In 2023, she started examining algorithmic bias, system limitations, and ethical risks. In November 2024, she began dedicated independent research into AI safety, governance, and human oversight. Two years of independent research culminated in the public launch of **AUTONUITY™** in January 2027.",
+      " Through self-paced courses at autonuity.ai, Mikylah helps people understand AI and autonomous systems so they can question them and use them thoughtfully.",
+      "A resident checks a call that sounds like family. A student verifies a source. A team decides when to stop an automated action. Each lesson puts human judgment at the centre.",
+      "[Read how AUTONUITY came to fruition](/about/#story)."
+    ],
+    "facts": [
+      {
+        "k": "Role",
+        "v": "Founder & CEO, AUTONUITY"
+      },
+      {
+        "k": "Focus",
+        "v": "AI literacy, human oversight, research and digital safety · Fraud prevention"
+      },
+      {
+        "k": "Channels",
+        "v": "The [AUTONUITY newsletter](/community/newsletter/)"
+      }
+    ],
+    "timeline": [
+      {
+        "title": "November 2022",
+        "text": "I began using AI daily in November 2022."
+      },
+      {
+        "title": "Throughout 2023",
+        "text": "I began to encounter biases in the responses I received from AI."
+      },
+      {
+        "title": "November 2024",
+        "text": "After having enough of the systemic biases I was encountering, I began researching and developing ways to solve the ethical problems and biases I found during my use of AI."
+      },
+      {
+        "title": "December 2026",
+        "text": "I created my first fully agentic headquarters."
+      },
+      {
+        "title": "January 2027",
+        "text": "We officially launch and build AUTONUITY in public, beginning with a reviewed educational pilot."
+      }
+    ],
+    "timeline_note": "The founder's account, lightly edited for grammar. Dedicated independent research began in November 2024, and AUTONUITY launches publicly in January 2027.",
+    "bios": {
+      "short": {
+        "text": "Mikylah, founder of AUTONUITY™, is an independent AI safety and governance researcher. She teaches practical fraud prevention and human oversight."
+      },
+      "launch": {
+        "text": "Mikylah, founder of AUTONUITY™, is an independent AI safety and governance researcher. She teaches practical fraud prevention and human oversight.",
+        "enabled": true,
+        "confirmed_on": "2026-12-16",
+        "source": "The short bio with the study sentence the founder chose.",
+        "condition": "Confirmed by the founder."
+      },
+      "home": {
+        "text": "Mikylah began using generative AI daily in November 2022. In 2023, she started examining algorithmic bias, system limitations, and ethical risks. In November 2024, she began dedicated independent research into AI safety, governance, and human oversight. Two years of independent research culminated in the public launch of **AUTONUITY™** in January 2027.\n\n Through self-paced courses at autonuity.ai, Mikylah helps people understand AI and autonomous systems so they can question them and use them thoughtfully.\n\nA resident checks a call that sounds like family. A student verifies a source. A team decides when to stop an automated action. Each lesson puts human judgment at the centre."
+      }
+    }
+  },
+  "contacts": {
+    "general": {
+      "label": "General enquiries",
+      "email": "hello@autonuity.ai",
+      "icon": "mail",
+      "confirmed": false,
+      "text": "Questions, ideas, media requests and everything else. A person reads every message."
+    },
+    "privacy": {
+      "label": "Privacy requests",
+      "email": "privacy@autonuity.ai",
+      "icon": "lock",
+      "confirmed": false,
+      "text": "See, correct or delete the personal information we hold about you, or withdraw consent."
+    }
+  },
+  "social": [],
+  "principles": [
+    {
+      "name": "Ethics",
+      "short": "Safeguards before unchecked autonomy.",
+      "text": "Put responsible decisions and measurable safeguards ahead of unchecked autonomy."
+    },
+    {
+      "name": "Integrity",
+      "short": "Open about evidence and its limits.",
+      "text": "Be transparent about evidence, limitations, claims and funding relationships."
+    },
+    {
+      "name": "Innovation",
+      "short": "Useful, rigorously evaluated work.",
+      "text": "Advance useful, rigorously evaluated technology and original research."
+    },
+    {
+      "name": "Humanity",
+      "short": "People and dignity at the centre.",
+      "text": "Keep people, dignity, accountability and accessibility at the centre."
+    }
+  ],
+  "divisions": [
+    {
+      "name": "Research",
+      "href": "/research/",
+      "status": "Starting first",
+      "kind": "live",
+      "text": "Scientific investigation into AI ethics, discrimination, safety, governance and human agency."
+    },
+    {
+      "name": "Academy",
+      "href": "/academy/",
+      "status": "Our first priority",
+      "kind": "live",
+      "text": {
+        "if_commerce": "Accessible courses and professional learning resources on autonomous AI and emerging technologies.",
+        "else": "Accessible courses and professional learning resources on autonomous AI and emerging technologies."
+      }
+    },
+    {
+      "name": "Technology",
+      "href": "/technology/",
+      "status": "North Star in development",
+      "kind": "plan",
+      "text": "North Star, Mentor and the other learning tools of the AUTONUITY platform."
+    },
+    {
+      "name": "Media",
+      "href": "/insights/",
+      "status": "Starting first",
+      "kind": "live",
+      "text": "Public awareness, scientific communication and educational storytelling."
+    },
+    {
+      "name": "Community",
+      "href": "/community/",
+      "status": "Open from January 2027",
+      "kind": "plan",
+      "text": "Institutional partnerships, educators, volunteers and global collaboration."
+    }
+  ],
+  "nav": [
+    {
+      "key": "about",
+      "label": "About",
+      "href": "/about/",
+      "items": [
+        {
+          "label": "About us",
+          "href": "/about/",
+          "desc": "Mission, principles, divisions and our story"
+        },
+        {
+          "label": "Founder",
+          "href": "/about/founder/",
+          "desc": "Mikylah, Founder & CEO"
+        },
+        {
+          "label": "Impact",
+          "href": "/about/impact/",
+          "desc": "What we report, and only when it is verified"
+        },
+        {
+          "label": "How we use AI",
+          "href": "/about/ai-transparency/",
+          "desc": "Our human-supervised AI workforce"
+        },
+        {
+          "label": "Editorial standards",
+          "href": "/about/editorial-standards/",
+          "desc": "Sources, labels and corrections"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/",
+          "desc": "Reach a person on the team"
+        }
+      ],
+      "sections": [
+        "about",
+        "community"
+      ],
+      "groups": [
+        {
+          "title": "Community",
+          "items": [
+            {
+              "label": "Get involved",
+              "href": "/community/",
+              "desc": "Every way to take part"
+            },
+            {
+              "label": "Newsletter",
+              "href": "/community/newsletter/",
+              "desc": "Research notes, new resources and platform news"
+            },
+            {
+              "label": "Write for us",
+              "href": "/community/write-for-us/",
+              "desc": "Pitch an article or explainer"
+            },
+            {
+              "label": "Partnerships",
+              "href": "/community/partnerships/",
+              "desc": "For organizations and institutions"
+            },
+            {
+              "label": "Contribute",
+              "href": "/community/contribute/",
+              "desc": "Share a resource or a responsible-AI initiative"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "label": "Research",
+      "href": "/research/",
+      "items": [
+        {
+          "label": "Overview",
+          "href": "/research/",
+          "desc": "Our question, our approach and how to read our evidence"
+        },
+        {
+          "label": "Research areas",
+          "href": "/research/areas/",
+          "desc": "Six areas of agent oversight and accountability"
+        },
+        {
+          "label": "Projects",
+          "href": "/research/projects/",
+          "desc": "What we plan to study first, and where each stands"
+        },
+        {
+          "label": "Publications & reports",
+          "href": "/research/publications/",
+          "desc": "Papers, reports and working papers, clearly labelled"
+        },
+        {
+          "label": "Methodology",
+          "href": "/research/methodology/",
+          "desc": "How we design, run and report our work"
+        },
+        {
+          "label": "Technology",
+          "href": "/technology/",
+          "desc": "North Star, Mentor and the platform’s other learning tools",
+          "rule": true
+        }
+      ],
+      "sections": [
+        "research",
+        "technology",
+        "resources",
+        "insights"
+      ],
+      "groups": [
+        {
+          "title": "Resources",
+          "items": [
+            {
+              "label": "Resource library",
+              "href": "/resources/",
+              "desc": "Search by topic, level and format"
+            },
+            {
+              "label": "Start here",
+              "href": "/resources/start-here/",
+              "desc": "A guided path from AI basics to oversight"
+            },
+            {
+              "label": "Glossary",
+              "href": "/resources/glossary/",
+              "desc": "Plain-language definitions of key terms"
+            },
+            {
+              "label": "Frameworks & reading list",
+              "href": "/resources/frameworks/",
+              "desc": "Standards, laws and papers worth knowing"
+            },
+            {
+              "label": "Videos",
+              "href": "/resources/videos/",
+              "desc": "Short video explainers, planned"
+            },
+            {
+              "label": "Guides & downloads",
+              "href": "/resources/downloads/",
+              "desc": "Checklists and printable guides"
+            },
+            {
+              "label": "Insights",
+              "href": "/insights/",
+              "desc": "Explainers, commentary, research notes and announcements",
+              "rule": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "academy",
+      "label": "Programmes",
+      "href": "/academy/",
+      "items": [
+        {
+          "label": "All programmes",
+          "href": "/academy/",
+          "desc": {
+            "if_commerce": "Accessible courses on autonomous AI",
+            "else": "Accessible courses on autonomous AI"
+          }
+        },
+        {
+          "label": "Find my programme",
+          "href": "/academy/find/",
+          "desc": "A short check that suggests a programme and where to begin"
+        },
+        {
+          "label": "Start learning",
+          "href": "/academy/start/",
+          "desc": {
+            "if_commerce": "Six programmes, from age 4 to 65 and over",
+            "else": "Six programmes, from age 4 to 65 and over"
+          }
+        },
+        {
+          "requires_commerce": true,
+          "label": "Enrolment and fees",
+          "href": "/academy/enrolment/",
+          "desc": "{{price.standard}} once per programme, with subsidized and sponsored places"
+        },
+        {
+          "label": "North Star · Interactive Simulator",
+          "href": "/academy/north-star/",
+          "desc": "The AUTONUITY Simulator: practise with realistic, fictional scenarios"
+        },
+        {
+          "label": "Try a free simulation",
+          "href": "/academy/north-star/try/",
+          "desc": "What if a scam call sounds like family? No account needed"
+        },
+        {
+          "label": "Mentor",
+          "href": "/mentor/",
+          "desc": "Not open yet: hear when it opens"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Have a key or code?",
+          "items": [
+            {
+              "label": "Resume with my key",
+              "href": "/academy/learn/?with=key",
+              "desc": "Lessons, practice, assessments and certificates"
+            },
+            {
+              "label": "Use a school code",
+              "href": "/academy/learn/?with=code",
+              "desc": "A code from your school, library or workplace"
+            },
+            {
+              "label": "Staff portal",
+              "href": "/academy/institutions/portal/",
+              "desc": "Assign a programme to a group and follow progress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "enterprise",
+      "label": "Enterprise",
+      "href": "/academy/institutions/",
+      "items": [
+        {
+          "label": "For institutions",
+          "href": "/academy/institutions/",
+          "desc": "Licensed digital access for schools, employers and organizations"
+        },
+        {
+          "label": "AUTONUITY Access",
+          "href": "/academy/sponsor/",
+          "desc": "Fund digital learning places for others"
+        },
+        {
+          "label": "Staff portal",
+          "href": "/academy/institutions/portal/",
+          "desc": "For administrators at a verified institution"
+        }
+      ]
+    },
+    {
+      "key": "pricing",
+      "label": "Pricing",
+      "href": "/pricing/"
+    },
+    {
+      "key": "safety",
+      "label": "Safety",
+      "href": "/safety/"
+    }
+  ],
+  "menu": {
+    "newcomer": {
+      "label": "What is AUTONUITY?",
+      "href": "/discover/"
+    },
+    "groups": [
+      {
+        "title": "Learn",
+        "items": [
+          {
+            "label": "All programmes",
+            "href": "/academy/",
+            "desc": {
+              "if_commerce": "Accessible courses on autonomous AI",
+              "else": "Accessible courses on autonomous AI"
+            }
+          },
+          {
+            "label": "Find my programme",
+            "href": "/academy/find/",
+            "desc": "A short check that suggests a programme and where to begin"
+          },
+          {
+            "label": "Start learning",
+            "href": "/academy/start/",
+            "desc": {
+              "if_commerce": "Six programmes, from age 4 to 65 and over",
+              "else": "Six programmes, from age 4 to 65 and over"
+            }
+          },
+          {
+            "requires_commerce": true,
+            "label": "Enrolment and fees",
+            "href": "/academy/enrolment/",
+            "desc": "{{price.standard}} once per programme, with subsidized and sponsored places"
+          },
+          {
+            "label": "Mentor",
+            "href": "/mentor/",
+            "desc": "Not open yet: hear when it opens"
+          },
+          {
+            "label": "North Star simulator",
+            "href": "/academy/north-star/",
+            "desc": "The AUTONUITY Simulator: practise with realistic, fictional scenarios"
+          },
+          {
+            "label": "Try a free simulation",
+            "href": "/academy/north-star/try/",
+            "desc": "What if a scam call sounds like family? No account needed"
+          },
+          {
+            "label": "Free scam check",
+            "href": "/check/",
+            "desc": "Five everyday situations to practise, with no account, email or timer"
+          }
+        ]
+      },
+      {
+        "title": "Your learning",
+        "items": [
+          {
+            "label": "Resume with my key",
+            "href": "/academy/learn/?with=key",
+            "desc": "Lessons, practice, assessments and certificates"
+          },
+          {
+            "label": "Use a school code",
+            "href": "/academy/learn/?with=code",
+            "desc": "A code from your school, library or workplace"
+          },
+          {
+            "label": "Check a certificate",
+            "href": "/academy/verify/",
+            "desc": "Confirm an Academy certificate with its credential ID"
+          }
+        ]
+      },
+      {
+        "title": "Resources",
+        "items": [
+          {
+            "label": "Start here",
+            "href": "/resources/start-here/",
+            "desc": "A guided path from AI basics to oversight"
+          },
+          {
+            "label": "Resource library",
+            "href": "/resources/",
+            "desc": "Search by topic, level and format"
+          },
+          {
+            "label": "Glossary",
+            "href": "/resources/glossary/",
+            "desc": "Plain-language definitions of key terms"
+          },
+          {
+            "label": "Frameworks & reading list",
+            "href": "/resources/frameworks/",
+            "desc": "Standards, laws and papers worth knowing"
+          },
+          {
+            "label": "Guides & downloads",
+            "href": "/resources/downloads/",
+            "desc": "Checklists and printable guides"
+          },
+          {
+            "label": "Videos",
+            "href": "/resources/videos/",
+            "desc": "Short video explainers, planned"
+          },
+          {
+            "label": "Insights",
+            "href": "/insights/",
+            "desc": "Explainers, commentary, research notes and announcements"
+          }
+        ]
+      },
+      {
+        "title": "Research",
+        "items": [
+          {
+            "label": "Overview",
+            "href": "/research/",
+            "desc": "Our question, our approach and how to read our evidence"
+          },
+          {
+            "label": "Research areas",
+            "href": "/research/areas/",
+            "desc": "Six areas of agent oversight and accountability"
+          },
+          {
+            "label": "Projects",
+            "href": "/research/projects/",
+            "desc": "What we plan to study first, and where each stands"
+          },
+          {
+            "label": "Publications & reports",
+            "href": "/research/publications/",
+            "desc": "Papers, reports and working papers, clearly labelled"
+          },
+          {
+            "label": "Methodology",
+            "href": "/research/methodology/",
+            "desc": "How we design, run and report our work"
+          },
+          {
+            "label": "Technology",
+            "href": "/technology/",
+            "desc": "North Star, Mentor and the platform’s other learning tools"
+          }
+        ]
+      },
+      {
+        "title": "For organizations",
+        "items": [
+          {
+            "label": "For institutions",
+            "href": "/academy/institutions/",
+            "desc": "Licensed digital access for schools, employers and organizations"
+          },
+          {
+            "label": "AUTONUITY Access",
+            "href": "/academy/sponsor/",
+            "desc": "Fund digital learning places for others"
+          },
+          {
+            "label": "Partnerships",
+            "href": "/community/partnerships/",
+            "desc": "For organizations and institutions"
+          },
+          {
+            "label": "Staff portal",
+            "href": "/academy/institutions/portal/",
+            "desc": "For administrators at a verified institution"
+          }
+        ]
+      },
+      {
+        "title": "Community",
+        "items": [
+          {
+            "label": "Get involved",
+            "href": "/community/",
+            "desc": "Every way to take part"
+          },
+          {
+            "label": "Newsletter",
+            "href": "/community/newsletter/",
+            "desc": "Research notes, new resources and platform news"
+          },
+          {
+            "label": "Write for us",
+            "href": "/community/write-for-us/",
+            "desc": "Pitch an article or explainer"
+          },
+          {
+            "label": "Contribute",
+            "href": "/community/contribute/",
+            "desc": "Share a resource or a responsible-AI initiative"
+          }
+        ]
+      },
+      {
+        "title": "About AUTONUITY",
+        "items": [
+          {
+            "label": "Discover AUTONUITY",
+            "href": "/discover/",
+            "desc": "Our philosophy, why it matters and how we teach"
+          },
+          {
+            "label": "About us",
+            "href": "/about/",
+            "desc": "Mission, principles, divisions and our story"
+          },
+          {
+            "label": "Founder",
+            "href": "/about/founder/",
+            "desc": "Mikylah, Founder & CEO"
+          },
+          {
+            "label": "Pricing",
+            "href": "/pricing/",
+            "desc": "The proposed plans, in Canadian dollars; nothing can be bought yet"
+          },
+          {
+            "label": "Safety",
+            "href": "/safety/",
+            "desc": "How we keep learning safe"
+          },
+          {
+            "label": "Impact",
+            "href": "/about/impact/",
+            "desc": "What we report, and only when it is verified"
+          },
+          {
+            "label": "How we use AI",
+            "href": "/about/ai-transparency/",
+            "desc": "Our human-supervised AI workforce"
+          },
+          {
+            "label": "Editorial standards",
+            "href": "/about/editorial-standards/",
+            "desc": "Sources, labels and corrections"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact/",
+            "desc": "Reach a person on the team"
+          }
+        ]
+      }
+    ],
+    "legal": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Academy privacy",
+        "href": "/academy/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Accessibility",
+        "href": "/accessibility/"
+      },
+      {
+        "label": "Site map",
+        "href": "/site-map/"
+      }
+    ]
+  },
+  "footer": {
+    "about": "AUTONUITY is a digital education platform that helps people of all ages understand, question and use autonomous technologies thoughtfully.",
+    "note": "Educational content only: nothing on this site is legal or professional advice.",
+    "columns": [
+      {
+        "title": "Learn",
+        "links": [
+          {
+            "label": "Programmes",
+            "href": "/academy/"
+          },
+          {
+            "label": "Mentor",
+            "href": "/mentor/"
+          },
+          {
+            "label": "North Star",
+            "href": "/academy/north-star/"
+          },
+          {
+            "label": "Free simulation",
+            "href": "/academy/north-star/try/"
+          },
+          {
+            "label": "Enterprise",
+            "href": "/academy/institutions/"
+          },
+          {
+            "requires_commerce": true,
+            "label": "Enrolment and fees",
+            "href": "/academy/enrolment/"
+          },
+          {
+            "label": "Resource library",
+            "href": "/resources/"
+          },
+          {
+            "label": "Start here",
+            "href": "/resources/start-here/"
+          },
+          {
+            "label": "Free scam check",
+            "href": "/check/"
+          },
+          {
+            "label": "Glossary",
+            "href": "/resources/glossary/"
+          },
+          {
+            "label": "Frameworks & reading list",
+            "href": "/resources/frameworks/"
+          },
+          {
+            "label": "Insights",
+            "href": "/insights/"
+          }
+        ]
+      },
+      {
+        "title": "Research",
+        "links": [
+          {
+            "label": "Overview",
+            "href": "/research/"
+          },
+          {
+            "label": "Research areas",
+            "href": "/research/areas/"
+          },
+          {
+            "label": "Publications & reports",
+            "href": "/research/publications/"
+          },
+          {
+            "label": "Methodology",
+            "href": "/research/methodology/"
+          }
+        ]
+      },
+      {
+        "title": "Take part",
+        "links": [
+          {
+            "label": "Newsletter",
+            "href": "/community/newsletter/"
+          },
+          {
+            "label": "Write for us",
+            "href": "/community/write-for-us/"
+          },
+          {
+            "label": "Partnerships",
+            "href": "/community/partnerships/"
+          },
+          {
+            "label": "Contribute",
+            "href": "/community/contribute/"
+          }
+        ]
+      },
+      {
+        "title": "Organization",
+        "links": [
+          {
+            "label": "Discover AUTONUITY",
+            "href": "/discover/"
+          },
+          {
+            "label": "About us",
+            "href": "/about/"
+          },
+          {
+            "label": "Founder",
+            "href": "/about/founder/"
+          },
+          {
+            "label": "Impact",
+            "href": "/about/impact/"
+          },
+          {
+            "label": "How we use AI",
+            "href": "/about/ai-transparency/"
+          },
+          {
+            "label": "Editorial standards",
+            "href": "/about/editorial-standards/"
+          },
+          {
+            "label": "Pricing",
+            "href": "/pricing/"
+          },
+          {
+            "label": "Safety",
+            "href": "/safety/"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact/"
+          }
+        ]
+      }
+    ],
+    "legal": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Accessibility",
+        "href": "/accessibility/"
+      },
+      {
+        "label": "Site map",
+        "href": "/site-map/"
+      }
+    ]
+  },
+  "services": {
+    "web_analytics": false,
+    "turnstile": false
+  },
+  "og_cards": {
+    "default": {
+      "eyebrow": "AUTONUITY™",
+      "title": "Understand autonomous AI and emerging technologies."
+    },
+    "research": {
+      "eyebrow": "AUTONUITY · Research",
+      "title": "Can we trust AI agents we can't supervise?",
+      "path": "/research/"
+    },
+    "resources": {
+      "eyebrow": "AUTONUITY · Resource library",
+      "title": "Learn agentic AI, from first principles to oversight.",
+      "path": "/resources/"
+    },
+    "moment": {
+      "style": "chapter",
+      "chapter": "one-moment",
+      "eyebrow": "AUTONUITY · From the draft curriculum",
+      "title": "Six ages. One moment.",
+      "path": ""
+    },
+    "one-moment": {
+      "style": "chapter",
+      "chapter": "one-moment",
+      "eyebrow": "AUTONUITY · Chapter One",
+      "title": "One Moment",
+      "sub": "Six ages. One moment.",
+      "path": "/one-moment/"
+    },
+    "making-autonuity-01": {
+      "style": "series",
+      "insight": "how-a-lesson-is-made"
+    },
+    "making-autonuity-02": {
+      "style": "series",
+      "insight": "the-same-moment-at-4-and-at-65"
+    },
+    "making-autonuity-03": {
+      "style": "series",
+      "insight": "how-we-cast-one-moment"
+    }
+  },
+  "divisions_line": "Research informs education · Technology enables access · Community enables scale",
+  "gap": {
+    "eyebrow": "Why it matters",
+    "title": "The Human Preparedness Gap in the Age of Autonomous Artificial Intelligence",
+    "claim": [
+      "Artificial intelligence is advancing",
+      "faster than human preparedness."
+    ],
+    "body": [
+      "People and institutions may lack the knowledge necessary to responsibly govern increasingly autonomous intelligence.",
+      "Technological safeguards are essential. However, safeguards are considerably less useful when the people responsible for implementing them do not understand how they work, when to intervene or how to recognize ethical failures.",
+      "**Our solution is accessible, practical education on autonomous AI and emerging technologies.**",
+      "Education is not merely a response to technological advancement. It is a fundamental component of responsible technological advancement."
+    ],
+    "chart": {
+      "caption": "Conceptual illustration of our founding hypothesis, not measured historical data.",
+      "description": "In the illustration, AI capabilities rise steeply over time while human preparedness rises slowly, and the space between them, the gap, keeps widening.",
+      "ai": "AI capabilities",
+      "human": "Human preparedness",
+      "gap": "The gap",
+      "time": "Time"
+    },
+    "impact_title": "Our intended impact",
+    "impact": [
+      {
+        "icon": "shield",
+        "text": "Safer AI adoption"
+      },
+      {
+        "icon": "scale",
+        "text": "Reduced discrimination"
+      },
+      {
+        "icon": "user",
+        "text": "Human agency"
+      },
+      {
+        "icon": "users",
+        "text": "Educated communities"
+      },
+      {
+        "icon": "lock",
+        "text": "Stronger safeguards"
+      },
+      {
+        "icon": "globe",
+        "text": "Global human empowerment"
+      }
+    ],
+    "impact_note": "Intended outcomes, not verified achievements. [See what we report, and how](/about/impact/)."
+  },
+  "chapters": {
+    "one-moment": {
+      "number": 1,
+      "number_word": "One",
+      "name": "One Moment",
+      "url": "/one-moment/",
+      "status": "planned",
+      "og": "one-moment",
+      "home_og": "moment",
+      "line": "Six ages. One moment.",
+      "intro": "Each programme teaches the same moment, in words for its age.",
+      "closing": "The words change. The moment is the same.",
+      "note": "Each line is quoted from its lesson in the draft curriculum, which is waiting for review by our curriculum team and by independent experts in technology, ethics, accessibility and child safeguarding.",
+      "thread": [
+        {
+          "ref": "kids:5.1",
+          "key": "Stop · check · ask",
+          "quote": "It’s always OK to stop. Take your hands off the screen."
+        },
+        {
+          "ref": "junior:5.2",
+          "key": "You decide",
+          "quote": "AI can suggest, but you decide. It’s your work, your learning and your choices."
+        },
+        {
+          "ref": "youth:3.1",
+          "key": "Pause · check · decide",
+          "quote": "The safest habit is simple: pause, check the source, then decide."
+        },
+        {
+          "ref": "foundations:4.1",
+          "key": "Stop and ask",
+          "quote": "Human oversight only works if the agent knows when to stop and ask, and someone with authority is there to answer."
+        },
+        {
+          "ref": "professional:4.2",
+          "key": "Inspect · pause · verify · decide",
+          "quote": "When something looks wrong, follow a simple loop: inspect, pause, verify, decide."
+        },
+        {
+          "ref": "senior:3.2",
+          "key": "Stop and verify",
+          "quote": "It’s always all right to say “I’ll call you back.”"
+        }
+      ],
+      "pieces": [
+        {
+          "number": 1,
+          "kind": "Video",
+          "title": "Why AUTONUITY",
+          "published": false
+        },
+        {
+          "number": 2,
+          "insight": "how-a-lesson-is-made"
+        },
+        {
+          "number": 3,
+          "kind": "Teaser",
+          "title": "The interval mark",
+          "published": false
+        },
+        {
+          "number": 4,
+          "kind": "Film",
+          "title": "Six ages. One moment.",
+          "published": false
+        },
+        {
+          "number": 5,
+          "kind": "On Discover AUTONUITY",
+          "title": "Six ages. One moment.",
+          "href": "/discover/#one-moment",
+          "published": false
+        },
+        {
+          "number": 6,
+          "insight": "the-same-moment-at-4-and-at-65"
+        },
+        {
+          "number": 7,
+          "kind": "Episode · ages 4 to 7",
+          "title": "It’s always OK to stop",
+          "published": false
+        },
+        {
+          "number": 8,
+          "kind": "Episode · ages 8 to 12",
+          "title": "AI can suggest, but you decide",
+          "published": false
+        },
+        {
+          "number": 9,
+          "kind": "Episode · ages 13 to 17",
+          "title": "Pause, check the source, then decide",
+          "published": false
+        },
+        {
+          "number": 10,
+          "kind": "Episode · ages 18 to 24",
+          "title": "When to stop and ask",
+          "published": false
+        },
+        {
+          "number": 11,
+          "kind": "Episode · ages 25 to 64",
+          "title": "Inspect, pause, verify, decide",
+          "published": false
+        },
+        {
+          "number": 12,
+          "kind": "Episode · ages 65 and over",
+          "title": "I’ll call you back",
+          "published": false
+        },
+        {
+          "number": 13,
+          "kind": "Card",
+          "title": "The card that lives in messages",
+          "published": false
+        },
+        {
+          "number": 14,
+          "kind": "Posters",
+          "title": "Three posters",
+          "published": false
+        },
+        {
+          "number": 15,
+          "insight": "how-we-cast-one-moment"
+        },
+        {
+          "number": 16,
+          "kind": "Video",
+          "title": "Sit in · 01: writing a North Star scenario, start to finish",
+          "published": false
+        },
+        {
+          "number": 17,
+          "kind": "For educators",
+          "title": "Running One Moment with a class or a team",
+          "published": false
+        },
+        {
+          "number": 18,
+          "kind": "Stories",
+          "title": "Your moment",
+          "published": false
+        },
+        {
+          "number": 19,
+          "kind": "Newsletter",
+          "title": "Chapter One · Issue 1",
+          "published": false
+        },
+        {
+          "number": 20,
+          "kind": "Close",
+          "title": "Chapter One, closed",
+          "published": false
+        }
+      ]
+    }
+  },
+  "series": {
+    "making-autonuity": {
+      "name": "Making AUTONUITY",
+      "summary": "How our lessons and this chapter are made, one piece at a time.",
+      "chapter": "one-moment"
+    }
+  },
+  "social_pending": {
+    "items": [
+      {
+        "label": "Instagram",
+        "handle": "@autonuity",
+        "verified": false
+      },
+      {
+        "label": "X",
+        "handle": "@autonuity",
+        "verified": false
+      },
+      {
+        "label": "TikTok",
+        "handle": "@yourautonuity",
+        "verified": false
+      }
+    ]
+  },
+  "domains": {
+    "preferred": {
+      "host": "autonuity.ai",
+      "role": "canonical",
+      "verified": false
+    },
+    "optional": [],
+    "deferred": []
+  },
+  "header_actions": {
+    "sign_in": {
+      "label": "Sign in",
+      "href": "/academy/learn/"
+    },
+    "get_started": {
+      "label": "Get started",
+      "href": "/academy/start/"
+    }
+  }
+}

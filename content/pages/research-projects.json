@@ -1,0 +1,42 @@
+{
+  "url": "/research/projects/",
+  "section": "research",
+  "title": "Research projects",
+  "description": "The research projects AUTONUITY plans to undertake first, with the real status of each.",
+  "crumbs": [
+    [
+      "Research",
+      "/research/"
+    ],
+    [
+      "Projects",
+      null
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Research",
+    "title": "Projects",
+    "lede": "What we plan to study first. Each project shows its real status: none has results yet."
+  },
+  "sections": [
+    {
+      "type": "notice",
+      "kind": "info",
+      "title": "About these labels:",
+      "text": "“Proposed” means the project is designed but has not started. We will update each status as work begins, and we will publish what we learn, including what did not work."
+    },
+    {
+      "type": "projects"
+    },
+    {
+      "type": "cta",
+      "title": "Want to work on one of these?",
+      "actions": [
+        {
+          "label": "Our methodology",
+          "href": "/research/methodology/"
+        }
+      ]
+    }
+  ]
+}

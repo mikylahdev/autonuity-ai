@@ -1,0 +1,9 @@
+{
+  "name": "autonuity-website",
+  "private": true,
+  "type": "module",
+  "description": "Dependencies of the Academy server code (worker/). Mentor's Claude provider uses Anthropic's official SDK (founder's approval, Dec 18, 2026). \"type\": \"module\" because every Node file here is an ES module.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.23.0"
+  }
+}

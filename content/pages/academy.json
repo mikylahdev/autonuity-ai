@@ -1,0 +1,356 @@
+{
+  "url": "/academy/",
+  "section": "academy",
+  "title": "Academy",
+  "description": {
+    "if_commerce": "AUTONUITY Academy: courses on autonomous AI and emerging technologies for every age, from North Star Kids (ages 4 to 7) to North Star Senior (ages 65 and over). Each programme begins with enrolment, a one-time fee with subsidized and sponsored places, and leads to a certificate anyone can check.",
+    "else": "AUTONUITY Academy: free courses on autonomous AI and emerging technologies for every age, from North Star Kids (ages 4 to 7) to North Star Senior (ages 65 and over), with free certificates anyone can check. Learning needs no registration."
+  },
+  "crumbs": [
+    [
+      "Academy",
+      null
+    ]
+  ],
+  "hero": {
+    "kind": "scene",
+    "scene": "lake",
+    "eyebrow": "AUTONUITY Academy · Draft",
+    "title": "Six programmes.",
+    "accent": "Find your path.",
+    "lede": "Explore AI at any age. A free two-minute check helps you find a programme and a starting point.",
+    "actions": [
+      {
+        "label": "Find my programme",
+        "href": "/academy/find/"
+      },
+      {
+        "label": "For institutions",
+        "href": "/academy/institutions/"
+      }
+    ],
+    "facts": {
+      "if_commerce": [
+        "**{{price.standard}} once per learner, per programme** · Certificate included",
+        "The check is free. Subsidized and sponsored places are available."
+      ],
+      "else": [
+        "Certificate included"
+      ]
+    },
+    "art": "compass",
+    "band": {
+      "label": "Already enrolled?",
+      "nav": true,
+      "items": [
+        {
+          "label": "Resume with my key",
+          "href": "/academy/learn/?with=key"
+        },
+        {
+          "label": "Use a school code",
+          "href": "/academy/learn/?with=code"
+        },
+        {
+          "label": "Staff portal",
+          "href": "/academy/institutions/portal/"
+        }
+      ]
+    },
+    "intro": {
+      "if_commerce": "At AUTONUITY, learners of all ages develop [autonuity](/about/#philosophy). Six programmes, from North Star Kids (ages 4 to 7) to North Star Senior (ages 65 and over), each with six modules and hands-on practice. Each programme begins with enrolment: a one-time fee of {{price.standard}}, with subsidized and sponsored places, opens every lesson and leads to the certificate.",
+      "else": "At AUTONUITY, learners of all ages develop [autonuity](/about/#philosophy). Six programmes, from North Star Kids (ages 4 to 7) to North Star Senior (ages 65 and over), each with six modules, hands-on practice and a free certificate. Learning needs no registration."
+    }
+  },
+  "sections": [
+    {
+      "type": "cards",
+      "id": "routes",
+      "eyebrow": "Ways in",
+      "title": "Start learning, or bring it to your institution",
+      "columns": 3,
+      "feature": true,
+      "items": [
+        {
+          "icon": "play",
+          "title": "Start learning",
+          "href": "/academy/find/",
+          "cta": "Find my programme",
+          "text": {
+            "if_commerce": "Choose a programme and enrol: a one-time fee, with subsidized and sponsored places, opens every lesson, saves your progress and leads to the certificate. A learner key needs no name and no email address.",
+            "else": "Choose a programme and begin. Save your progress with a free learner key, with no name and no email address, or explore without saving."
+          }
+        },
+        {
+          "icon": "users",
+          "title": "For institutions",
+          "href": "/academy/institutions/#enrolment",
+          "cta": "Request places or a quote",
+          "text": {
+            "if_commerce": "Schools, colleges, employers, libraries, community organizations and care homes: enrol learners at per-student rates, assign a programme to a group, follow progress, confirm completion and print certificates. Learners use codes, never accounts.",
+            "else": "Schools, colleges, employers, libraries, community organizations and care homes: assign a programme to a group, follow progress, confirm completion and print certificates. Learners use codes, never accounts."
+          }
+        },
+        {
+          "icon": "lock",
+          "title": "Staff portal",
+          "href": "/academy/institutions/portal/",
+          "cta": "Sign in to the staff portal",
+          "text": "For administrators and facilitators at a verified institution: groups, learner codes, progress, the facilitator's check and certificates. Sign in with your staff key."
+        }
+      ]
+    },
+    {
+      "type": "academy-programmes",
+      "id": "programmes",
+      "band": true,
+      "eyebrow": "The programmes",
+      "title": "Six programmes, one for every stage of life",
+      "intro": "Age ranges guide the design: anyone may choose any programme. Each has six modules, two lessons per module, a practice task in every module and a final task."
+    },
+    {
+      "type": "table",
+      "id": "in-practice",
+      "title": "Autonuity in practice",
+      "intro": "When you pause, ask questions and decide for yourself what to do, you’re practising *autonuity*.",
+      "columns": [
+        "Programme",
+        "A question to practise"
+      ],
+      "rows": [
+        [
+          "Kids",
+          "Your smart toy asks where you live. Who can you ask for help?"
+        ],
+        [
+          "Junior",
+          "An AI helper gives you a surprising fact. Where else could you check it?"
+        ],
+        [
+          "Youth",
+          "A video looks real. What would you check before sharing it?"
+        ],
+        [
+          "Foundations",
+          "An AI tool suggests a source. Can you find it and check what it says?"
+        ],
+        [
+          "Professional",
+          "An assistant drafts a client email. Who should review it before it goes out?"
+        ],
+        [
+          "Senior",
+          "A caller sounds like family and asks for money. How could you check who it is?"
+        ]
+      ]
+    },
+    {
+      "type": "academy-map",
+      "id": "scope",
+      "eyebrow": "Scope and sequence",
+      "title": "Every module at a glance",
+      "intro": "Programmes run down the side in order of age, modules across. The same questions come back at every stage, at a depth that suits each audience.",
+      "draft_note": false
+    },
+    {
+      "type": "roadmap",
+      "id": "roadmap",
+      "eyebrow": "The 2027 roadmap",
+      "title": "Every programme, and when it opens",
+      "text": "What is available now, and when each later programme and school licence opens. Nothing can be requested or bought before its month."
+    },
+    {
+      "type": "form",
+      "id": "notify",
+      "form": "notify",
+      "band": true,
+      "eyebrow": "Notify me",
+      "title": "Be told when a programme opens",
+      "text": "Tick what interests you. Signing up reserves nothing, and nothing is sold or charged."
+    },
+    {
+      "requires_commerce": true,
+      "type": "split",
+      "id": "fees",
+      "eyebrow": "Enrolment and fees",
+      "title": "A one-time fee, with subsidized and sponsored places",
+      "text": "Enrolment costs {{price.standard}}: one-time programme enrolment with lifetime access. No recurring payment required. Subsidized enrolment is {{price.subsidized}} for eligible learners, including eligible homeschool families, and sponsored places are free to the learner. Every pathway gives the same programme, the same assessments and the same certificate.\n\nEnrolment opens every lesson of the programme. Our public research and educational resources remain free.",
+      "actions": [
+        {
+          "label": "Enrolment and fees",
+          "href": "/academy/enrolment/"
+        },
+        {
+          "label": "Sponsor learners",
+          "href": "/academy/sponsor/",
+          "kind": "ghost"
+        }
+      ],
+      "aside": {
+        "type": "ticks",
+        "title": "Included in every enrolment",
+        "items": [
+          "Full programme access: every activity with saved progress, and the programme’s own final check (graded, or an adult’s check in Kids and Junior)",
+          "The digital certificate, at no additional cost, issued only after the programme is successfully completed",
+          "For learners under 18, a parent, legal guardian or school enrols and pays: children never give an email address"
+        ]
+      }
+    },
+    {
+      "type": "split",
+      "id": "certificates",
+      "eyebrow": {
+        "if_commerce": "Certificates included",
+        "else": "Free certificates"
+      },
+      "title": "Certificates anyone can check",
+      "text": {
+        "if_commerce": "Each certificate shows the learner's name, the programme, the date it was completed and a unique credential ID with a QR code. Anyone can check it on our verification page, and nobody's results are ever public.\n\nCertificates are included in every enrolment at no additional cost, and they are educational. They are not an academic degree, a professional licence or a regulatory qualification.",
+        "else": "Each certificate shows the learner's name, the programme, the date it was completed and a unique credential ID with a QR code. Anyone can check it on our verification page, and nobody's results are ever public.\n\nCertificates are free and educational. They are not an academic degree, a professional licence or a regulatory qualification."
+      },
+      "actions": [
+        {
+          "label": "Check a certificate",
+          "href": "/academy/verify/",
+          "kind": "ghost"
+        }
+      ],
+      "aside": {
+        "type": "ticks",
+        "title": "Two kinds of certificate",
+        "items": [
+          "**Certificate of Achievement:** the final assessment and a graded final task, each passed with 80% and every critical safety item right. Retakes are free.",
+          "**Certificate of Completion:** for Kids and Junior, and Senior's supported route. Every activity is finished, then a parent, guardian, educator or facilitator confirms what the learner showed.",
+          "Your certificate reflects the programme you enrolled in, never just your age."
+        ]
+      }
+    },
+    {
+      "type": "split",
+      "id": "privacy",
+      "band": true,
+      "eyebrow": "Privacy",
+      "title": {
+        "if_commerce": "Learning under a private key",
+        "else": "Learning without registration"
+      },
+      "text": {
+        "if_commerce": "A learner key, with no name and no email address, holds your enrolment and saves your progress. We ask for personal information in two places only: the payment, which Stripe or PayPal takes on its own page, and the certificate request, when a certificate is claimed.",
+        "else": "Every lesson and activity opens straight away, with no account. A free learner key saves your progress without a name or an email address. We ask for personal information in one place only: the certificate request, when a certificate is claimed."
+      },
+      "actions": [
+        {
+          "label": "Privacy at AUTONUITY Academy",
+          "href": "/academy/privacy/",
+          "kind": "ghost"
+        }
+      ],
+      "aside": {
+        "type": "ticks",
+        "items": [
+          "Learners under 18 never give us an email address",
+          "A certificate never depends on agreeing to updates",
+          "We never sell personal information or use it to train AI models",
+          "Download or delete your information at any time"
+        ]
+      }
+    },
+    {
+      "type": "split",
+      "id": "north-star",
+      "eyebrow": "Practise with North Star",
+      "title": "North Star, the AUTONUITY Simulator",
+      "text": "North Star is AUTONUITY’s interactive learning environment, where people of all ages practise understanding, questioning and supervising autonomous technologies through realistic, simulated scenarios.\n\nTake a short baseline assessment, work through scenarios that branch on your decisions, then measure what changed.",
+      "actions": [
+        {
+          "label": "Try a Free Simulation",
+          "href": "/academy/north-star/try/"
+        },
+        {
+          "label": "About North Star",
+          "href": "/academy/north-star/",
+          "kind": "ghost"
+        }
+      ],
+      "aside": {
+        "type": "card",
+        "icon": "play",
+        "title": "Accessible. Interactive. Private.",
+        "chip": "Educational prototype",
+        "chip_kind": "draft",
+        "text": "Runs in your browser, with no account. Not a professional certification or operational safety system."
+      }
+    },
+    {
+      "type": "audiences",
+      "id": "institutions",
+      "eyebrow": "For institutions",
+      "title": {
+        "if_commerce": "Education through the institutions people trust",
+        "else": "Free education, through the institutions people trust"
+      },
+      "intro": {
+        "if_commerce": "Resources for every setting that can bring North Star to its people, with per-student rates for enrolment and sponsored places where they are needed.",
+        "else": "Resources for every setting that can bring North Star to its people."
+      },
+      "link": {
+        "href": "/academy/institutions/",
+        "label": "All resources for institutions"
+      }
+    },
+    {
+      "type": "cards",
+      "id": "free-resources",
+      "band": true,
+      "eyebrow": "Start today",
+      "title": "Free resources you can use now",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "book",
+          "title": "Start here",
+          "href": "/resources/start-here/",
+          "cta": "Begin",
+          "text": "A guided path from AI basics to human oversight."
+        },
+        {
+          "icon": "check",
+          "title": "Human oversight checklist",
+          "href": "/resources/human-oversight-checklist/",
+          "cta": "Open the checklist",
+          "text": "A practical checklist for deciding who approves what an agent does."
+        },
+        {
+          "icon": "search",
+          "title": "Glossary",
+          "href": "/resources/glossary/",
+          "cta": "Look up a term",
+          "text": "Plain-language definitions of the key terms."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "eyebrow": "Our standard",
+      "title": "What every module will have",
+      "text": "We would rather launch later than launch something thin. Every module will be built on sources you can check, reviewed by people with the right expertise and tested with real learners before it opens.",
+      "aside": {
+        "type": "ticks",
+        "items": [
+          "Sources for every factual claim",
+          "Captions, transcripts and accessible materials",
+          "Honest labels for what is established and what is debated",
+          "Clear statements of what it does and does not qualify you for"
+        ]
+      }
+    },
+    {
+      "type": "form",
+      "form": "academy-interest",
+      "id": "interest",
+      "eyebrow": "Shape the Academy",
+      "title": "Tell us what you want to learn",
+      "text": "Your answers shape what we build next. We will email you only about the Academy and new learning resources."
+    }
+  ]
+}

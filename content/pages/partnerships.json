@@ -1,0 +1,96 @@
+{
+  "url": "/community/partnerships/",
+  "section": "community",
+  "title": "Partnerships",
+  "description": {
+    "if_commerce": "Partner with AUTONUITY: licensed digital access to North Star and AUTONUITY Academy for your institution, and sponsored learning places through AUTONUITY Access.",
+    "else": "Partner with AUTONUITY: bring free digital education to your institution, and support free education in future."
+  },
+  "crumbs": [
+    [
+      "Community",
+      "/community/"
+    ],
+    [
+      "Partnerships",
+      null
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Community",
+    "title": "Partnerships",
+    "lede": "For schools, universities, libraries, community organizations, public institutions and companies working towards trustworthy AI agents, and the people who use them."
+  },
+  "sections": [
+    {
+      "type": "cards",
+      "sr_title": "Ways to work with us",
+      "columns": 4,
+      "items": [
+        {
+          "icon": "book",
+          "title": {
+            "if_commerce": "Education for your people",
+            "else": "Free education for your people"
+          },
+          "text": {
+            "if_commerce": "Bring North Star to your learners, staff or community, with learner places at the institutional rates or sponsored.",
+            "else": "Bring North Star and our core education to your learners, staff or community."
+          },
+          "href": "/academy/institutions/",
+          "cta": "Resources for institutions"
+        },
+        {
+          "icon": "globe",
+          "title": "Sponsorship",
+          "text": {
+            "if_commerce": "Fund sponsored places at AUTONUITY Academy, free to the learners, with no influence on what we teach or publish. Sponsor places through [AUTONUITY Access](/academy/sponsor/). Any wider sponsorship will follow a sponsorship ethics policy we will publish first.",
+            "else": "Future support for free education, under a sponsorship ethics policy we will publish first. Nothing can be paid or pledged yet."
+          },
+          "chip": {
+            "if_commerce": null,
+            "else": "Future"
+          },
+          "chip_kind": "plan",
+          "href": {
+            "if_commerce": "/academy/sponsor/",
+            "else": null
+          },
+          "cta": {
+            "if_commerce": "Sponsor learners",
+            "else": null
+          }
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "band": true,
+      "eyebrow": "Our principles",
+      "title": "Partnerships that protect independence",
+      "text": "Our value depends on being trusted. These rules apply to every partnership, whatever its size.",
+      "aside": {
+        "type": "ticks",
+        "items": [
+          "We do not sell certifications, endorsements or guarantees",
+          "Partners and sponsors never influence research findings or editorial decisions",
+          "Funding and partnership relationships are disclosed wherever they are relevant",
+          "We decline partnerships that would compromise our independence"
+        ]
+      }
+    },
+    {
+      "type": "notice",
+      "kind": "info",
+      "title": "Before any funding:",
+      "text": {
+        "if_commerce": "AUTONUITY is not a charity, so we do not accept donations or pledges. The only payments this site takes are for AUTONUITY Academy enrolment and sponsored places, and they are not donations.",
+        "else": "AUTONUITY is not a charity, so we do not accept donations, sponsorship payments or pledges yet, and nothing on this site takes a payment."
+      }
+    },
+    {
+      "type": "form",
+      "form": "partnerships"
+    }
+  ]
+}

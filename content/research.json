@@ -1,0 +1,114 @@
+{
+  "areas": [
+    {
+      "id": "oversight",
+      "short": "Human oversight",
+      "icon": "eye",
+      "title": "Human oversight that scales",
+      "summary": "How people can meaningfully supervise agents that act faster and more often than anyone can review: approval gates, escalation, sampling and the limits of “human in the loop”.",
+      "questions": [
+        "Which actions should always need human approval, and which can safely be delegated?",
+        "When do approvals stop being meaningful, for example through fatigue or automation bias?",
+        "How should an agent decide when to stop and ask a person?"
+      ]
+    },
+    {
+      "id": "accountability",
+      "short": "Accountability",
+      "icon": "log",
+      "title": "Accountability and traceability",
+      "summary": "Making an agent's actions attributable and reviewable after the fact: identity, activity records, audit trails and incident reporting.",
+      "questions": [
+        "What should an agent record so that a decision can be reconstructed later?",
+        "How is responsibility assigned when several agents and people are involved?",
+        "What does useful incident reporting for agents look like?"
+      ]
+    },
+    {
+      "id": "evaluation",
+      "short": "Evaluation",
+      "icon": "flask",
+      "title": "Evaluation and assurance",
+      "summary": "Methods for testing how agents behave, and how well they are overseen, before and after they are deployed.",
+      "questions": [
+        "How well do laboratory evaluations predict an agent's behaviour in real use?",
+        "How can an organization assess its own oversight arrangements?",
+        "Which measurements are meaningful to people who are not specialists?"
+      ]
+    },
+    {
+      "id": "boundaries",
+      "short": "Safety boundaries",
+      "icon": "shield",
+      "title": "Safety boundaries",
+      "summary": "Permissions, least privilege, irreversible actions and containment: the engineering controls that limit what an agent can do.",
+      "questions": [
+        "How should permissions for agents differ from permissions for people?",
+        "Which actions are irreversible, and how should they be gated?",
+        "How can boundaries be tested without causing harm?"
+      ]
+    },
+    {
+      "id": "governance",
+      "short": "Governance",
+      "icon": "scale",
+      "title": "Governance in practice",
+      "summary": "How principles, standards and laws translate into day-to-day controls for systems that take actions.",
+      "questions": [
+        "How do leading frameworks describe human oversight, and where do they differ?",
+        "What do small organizations need in order to apply them?",
+        "Which obligations apply when an agent acts on someone's behalf?"
+      ]
+    },
+    {
+      "id": "people",
+      "short": "People and society",
+      "icon": "users",
+      "title": "People and society",
+      "summary": "The human side of agentic AI: trust, accessibility, public understanding and the effects of agents on work and decisions.",
+      "questions": [
+        "How do people calibrate their trust in what an agent tells them?",
+        "How can explanations of an agent's behaviour be made accessible?",
+        "What should the public know about agents acting on their behalf?"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "workforce-case-study",
+      "area": "oversight",
+      "status": "proposed",
+      "evidence": "internal-experiment",
+      "title": "Oversight in practice: a human-supervised AI workforce",
+      "summary": "AUTONUITY runs its own operations with AI agents that cannot take any external action without human approval. We plan to document what this oversight costs, what it catches and where it falls short, and to publish a case study once it has been reviewed.",
+      "output": "Case study and research notes"
+    },
+    {
+      "id": "oversight-checklist",
+      "area": "oversight",
+      "status": "drafting",
+      "evidence": "educational",
+      "title": "A practical oversight checklist for AI agents",
+      "summary": "A free, plain-language checklist that connects common oversight questions to public frameworks. An early draft is in our resource library for feedback.",
+      "output": "Free educational resource"
+    },
+    {
+      "id": "framework-map",
+      "area": "governance",
+      "status": "proposed",
+      "evidence": "working-paper",
+      "title": "Mapping human-oversight requirements across frameworks",
+      "summary": "A side-by-side reading of how leading frameworks, including the NIST AI Risk Management Framework, the OECD AI Principles and the EU AI Act, describe human oversight, and what that means for agents.",
+      "output": "Working paper"
+    },
+    {
+      "id": "approval-fatigue",
+      "area": "oversight",
+      "status": "proposed",
+      "evidence": "preprint",
+      "title": "When do human approvals stop working?",
+      "summary": "A study design for measuring approval fatigue: how the quality of review changes as approval requests become more frequent. Any study with human participants will wait until an ethics review process is in place.",
+      "output": "Study protocol, then a preprint"
+    }
+  ]
+}

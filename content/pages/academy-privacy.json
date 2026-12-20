@@ -1,0 +1,87 @@
+{
+  "url": "/academy/privacy/",
+  "section": "academy",
+  "title": "Privacy at the Academy",
+  "search_title": "Privacy at AUTONUITY Academy",
+  "description": {
+    "if_commerce": "How AUTONUITY Academy handles information: enrolment on a learner key with no name and no email address, payments taken on Stripe's or PayPal's own page, no email addresses from children, certificates that never depend on marketing consent, and how to download or delete your information.",
+    "else": "How AUTONUITY Academy handles information: learning without registration, no email addresses from children, certificates that never depend on marketing consent, and how to download or delete your information."
+  },
+  "crumbs": [
+    [
+      "Academy",
+      "/academy/"
+    ],
+    [
+      "Privacy",
+      null
+    ]
+  ],
+  "search": {
+    "k": "Academy",
+    "w": 2
+  },
+  "scripts": [
+    "module:/static/js/academy-verify.js"
+  ],
+  "hero": {
+    "eyebrow": "AUTONUITY Academy",
+    "title": "Privacy at AUTONUITY Academy",
+    "lede": {
+      "if_commerce": "Each enrolment is held by a learner key, with no name and no email address. We ask for personal information only for a payment, on the payment service's own page, and when a certificate is requested, and we never sell it or use it to train AI models.",
+      "else": "Learning needs no registration. We ask for personal information only when a certificate is requested, and we never sell it or use it to train AI models."
+    },
+    "chips": [
+      {
+        "text": "Draft for review",
+        "kind": "draft"
+      }
+    ],
+    "actions": [
+      {
+        "label": "Stop updates or delete your information",
+        "href": "#your-information"
+      },
+      {
+        "label": "Your data, with a learner key",
+        "href": "/academy/learn/#data",
+        "kind": "ghost"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "markdown",
+      "id": "short-version",
+      "eyebrow": "The short version",
+      "title": "Our commitments",
+      "md": {
+        "if_commerce": "- **Every programme begins with an enrolment, held by a learner key.** The key saves progress without a name or an email address, and only someone with the key can see what it holds.\n- **We ask for personal information in two places:** the payment, which Stripe or PayPal takes on its own page, and the certificate request form, when a certificate is claimed.\n- **Learners under 18 never give us an email address.** A parent or legal guardian completes the certificate request with their own address.\n- **A certificate never depends on agreeing to updates.** That choice is separate, optional and unticked.\n- **We never sell personal information, and we never use it to train AI models.**\n- **You can download or delete your information at any time,** as this page explains.",
+        "else": "- **Learning needs no registration.** Every lesson and activity opens without an account, a name or an email address.\n- **A free learner key saves progress without a name or an email address.** Only someone with the key can see what it holds.\n- **We ask for personal information in one place:** the certificate request form, when a certificate is claimed.\n- **Learners under 18 never give us an email address.** A parent or legal guardian completes the certificate request with their own address.\n- **A certificate never depends on agreeing to updates.** That choice is separate, optional and unticked.\n- **We never sell personal information, and we never use it to train AI models.**\n- **You can download or delete your information at any time,** as this page explains."
+      }
+    },
+    {
+      "requires_commerce": true,
+      "type": "markdown",
+      "id": "payments",
+      "eyebrow": "Fees and payments",
+      "title": "When you pay for an enrolment",
+      "md": "- **Card details never reach us.** You pay on Stripe's or PayPal's own page, and we never see or store card numbers.\n- **What the payment service tells us:** whether the payment succeeded, the amount, its own reference and fee, and the payer's name and email address as given there. We use them to enrol the learner, send the receipt and handle refunds and disputes.\n- **What we keep:** the order (programme, pathway, amount, currency, pricing version, dates and status) and the payer's name and email address. Learners under 18 never pay or give an email address: a parent, legal guardian or school does.\n- **Subsidized and sponsored places:** we ask for a reason from a short list, never documents or an explanation in your own words. [To confirm: eligibility rules before launch.]\n- **Institutions and sponsors:** the contact details given with a request, used to answer it, prepare a quotation or invoice and report on the places funded.\n- **If you delete your learner key:** the payment records stay for accounting, without the payer's name or email address and no longer linked to the key. [To confirm: how long payment records are kept under the applicable tax and accounting rules.]\n- **Stripe and PayPal** handle each payment under their own privacy notices. [To confirm: the payment services' terms and where they process data, before launch.]\n- **In this private version,** every payment is a test payment: no real payment can be made."
+    },
+    {
+      "type": "academy-app",
+      "app": "privacy",
+      "id": "your-information",
+      "label": "Stop updates or delete your information"
+    },
+    {
+      "type": "markdown",
+      "id": "details",
+      "sr_title": "The details",
+      "md": {
+        "if_commerce": "## What we keep, and why\n\n**When you use a learner key.** We keep your progress, your assessment answers and results, and any confirmation by a parent, guardian, educator or facilitator. They are linked to the key, not to a name. We store only a fingerprint of the key, so we can't show it again or recover it. To keep you signed in, your browser holds a cookie that only our Academy service can read, for up to 30 days, or until you sign out.\n\n**When a certificate is requested.** We collect the learner's full name, as it should appear on the certificate; the age group, 18 or older or under 18; and one email address: the adult learner's own, or a parent's or legal guardian's for a learner under 18. We also record when the required confirmation was given and its exact wording, and, only if you ticked it, your consent to updates and its wording. We use this information to issue, send and verify the certificate, and nothing else, unless you chose to receive updates.\n\n**When an institution uses the Academy.** For its workspace: the institution's name, kind and region, and the role of the person who applied. Staff appear under a label they choose, such as a role. Learners in a group use codes, so we don't receive their names or email addresses. When a facilitator prints a certificate for a learner under 18, the name is typed on the facilitator's device and is never sent to us.\n\n**To keep the service safe.** We log important actions, such as a certificate being issued, without names or email addresses. Short-lived counters linked to your connection's IP address slow down repeated attempts to guess keys and codes.\n\n## Checking a certificate\n\nAnyone with a credential ID can see what the certificate was awarded for, when it was issued and whether it is still valid. The holder's name is shown only if an adult holder chose to share it. Otherwise, someone who already knows the name can check whether it matches, and nothing more. The names of learners under 18 are never shown or checked.\n\n## How long we keep it\n\nThese periods are proposed, pending the founder's and a privacy adviser's review.\n\n- **Email addresses on certificate requests:** deleted 90 days after the request, unless you chose to receive updates. Then we keep the address until you stop them.\n- **Names on certificate requests, and the record of each consent:** deleted after 7 years. The name also stays on the certificate itself, so it can be downloaded again and, if an adult holder chose, shown or checked. You can ask us to remove it at any time.\n- **Learner keys not used for 2 years:** deleted, with everything saved with them.\n- **Learner codes in an institution's group:** deleted, with their progress and results, 90 days after the group ends.\n- **The safety log:** deleted after 2 years.\n- **Certificates:** their ID, programme, dates and status stay checkable for as long as the Academy runs, so a certificate keeps its value.\n\n## Where it is kept\n\nThe Academy's records are kept in the website's own database, apart from AUTONUITY's internal records. [To confirm: hosting provider and region before launch.]\n\nIf you choose to receive updates, your email address and the record of your consent are copied to AUTONUITY's internal records, from which we send updates. Certificate records are copied there too, without names or email addresses, so that we can report how many people learned with us. Those reports only ever show totals.\n\n## Children and teens\n\nAUTONUITY Academy has programmes for children and teens, designed so that a child never gives us personal information. Children don't have accounts of their own and never give an email address. A parent, guardian or educator sets up the programme, and a parent or legal guardian completes any certificate request. Schools can use learner codes instead, with no names at all.\n\n## Your choices\n\n- **With a learner key:** download or delete everything saved with it from [Your data](/academy/learn/#data).\n- **After a certificate request:** use the private link in the certificate email, or the form on this page, to stop updates or delete the name and email address.\n- **Learning with an institution's code:** your facilitator can remove your record at any time.\n- **Anything else:** write to [privacy@autonuity.ai](mailto:privacy@autonuity.ai). We respond within 30 days.\n\nOur [privacy notice](/privacy/) explains your rights, including how to complain to the Office of the Privacy Commissioner of Canada.\n\n## Before launch\n\nAUTONUITY Academy is in private preview. Until it launches, it collects no personal information from the public and sends no email. [To confirm: review of this page by a qualified privacy professional before launch.]",
+        "else": "## What we keep, and why\n\n**When you explore without saving.** Nothing is sent to us. Your browser remembers which lessons you finished, on your device only, in its local storage. Clearing your browser's data removes it.\n\n**When you use a learner key.** We keep your progress, your assessment answers and results, and any confirmation by a parent, guardian, educator or facilitator. They are linked to the key, not to a name. We store only a fingerprint of the key, so we can't show it again or recover it. To keep you signed in, your browser holds a cookie that only our Academy service can read, for up to 30 days, or until you sign out.\n\n**When a certificate is requested.** We collect the learner's full name, as it should appear on the certificate; the age group, 18 or older or under 18; and one email address: the adult learner's own, or a parent's or legal guardian's for a learner under 18. We also record when the required confirmation was given and its exact wording, and, only if you ticked it, your consent to updates and its wording. We use this information to issue, send and verify the certificate, and nothing else, unless you chose to receive updates.\n\n**When an institution uses the Academy.** For its workspace: the institution's name, kind and region, and the role of the person who applied. Staff appear under a label they choose, such as a role. Learners in a group use codes, so we don't receive their names or email addresses. When a facilitator prints a certificate for a learner under 18, the name is typed on the facilitator's device and is never sent to us.\n\n**To keep the service safe.** We log important actions, such as a certificate being issued, without names or email addresses. Short-lived counters linked to your connection's IP address slow down repeated attempts to guess keys and codes.\n\n## Checking a certificate\n\nAnyone with a credential ID can see what the certificate was awarded for, when it was issued and whether it is still valid. The holder's name is shown only if an adult holder chose to share it. Otherwise, someone who already knows the name can check whether it matches, and nothing more. The names of learners under 18 are never shown or checked.\n\n## How long we keep it\n\nThese periods are proposed, pending the founder's and a privacy adviser's review.\n\n- **Email addresses on certificate requests:** deleted 90 days after the request, unless you chose to receive updates. Then we keep the address until you stop them.\n- **Names on certificate requests, and the record of each consent:** deleted after 7 years. The name also stays on the certificate itself, so it can be downloaded again and, if an adult holder chose, shown or checked. You can ask us to remove it at any time.\n- **Learner keys not used for 2 years:** deleted, with everything saved with them.\n- **Learner codes in an institution's group:** deleted, with their progress and results, 90 days after the group ends.\n- **The safety log:** deleted after 2 years.\n- **Certificates:** their ID, programme, dates and status stay checkable for as long as the Academy runs, so a certificate keeps its value.\n\n## Where it is kept\n\nThe Academy's records are kept in the website's own database, apart from AUTONUITY's internal records. [To confirm: hosting provider and region before launch.]\n\nIf you choose to receive updates, your email address and the record of your consent are copied to AUTONUITY's internal records, from which we send updates. Certificate records are copied there too, without names or email addresses, so that we can report how many people learned with us. Those reports only ever show totals.\n\n## Children and teens\n\nAUTONUITY Academy has programmes for children and teens, designed so that a child never gives us personal information. Children don't have accounts of their own and never give an email address. A parent, guardian or educator sets up the programme, and a parent or legal guardian completes any certificate request. Schools can use learner codes instead, with no names at all.\n\n## Your choices\n\n- **With a learner key:** download or delete everything saved with it from [Your data](/academy/learn/#data).\n- **After a certificate request:** use the private link in the certificate email, or the form on this page, to stop updates or delete the name and email address.\n- **Learning with an institution's code:** your facilitator can remove your record at any time.\n- **Anything else:** write to [privacy@autonuity.ai](mailto:privacy@autonuity.ai). We respond within 30 days.\n\nOur [privacy notice](/privacy/) explains your rights, including how to complain to the Office of the Privacy Commissioner of Canada.\n\n## Before launch\n\nAUTONUITY Academy is in private preview. Until it launches, it collects no personal information from the public and sends no email. [To confirm: review of this page by a qualified privacy professional before launch.]"
+      }
+    }
+  ]
+}

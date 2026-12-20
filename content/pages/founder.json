@@ -1,0 +1,82 @@
+{
+  "url": "/about/founder/",
+  "section": "about",
+  "title": "Mikylah, Founder & CEO",
+  "description": "Mikylah is the Founder & CEO of AUTONUITY, building human intelligence for an autonomous world. She develops practical AI literacy learning that help people check unfamiliar messages and make informed decisions.",
+  "crumbs": [
+    [
+      "About",
+      "/about/"
+    ],
+    [
+      "Founder",
+      null
+    ]
+  ],
+  "search": {
+    "g": [
+      "founder",
+      "Mikylah"
+    ],
+    "w": 3
+  },
+  "hero": {
+    "eyebrow": "About · Founder",
+    "title": "Meet the founder",
+    "lede": "Mikylah began dedicated independent research into AI safety, governance and human oversight in November 2024. AUTONUITY launches publicly in January 2027.",
+    "treatment": "compass"
+  },
+  "sections": [
+    {
+      "type": "founder"
+    },
+    {
+      "type": "chapters",
+      "id": "chapters",
+      "channel": "YouTube",
+      "eyebrow": "Chapters",
+      "title": "Chapters",
+      "intro": "Video series by Mikylah, one chapter at a time.",
+      "items": []
+    },
+    {
+      "type": "cards",
+      "band": true,
+      "eyebrow": "Follow the work",
+      "title": "Where to find Mikylah's work",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "youtube",
+          "title": "Video explainers",
+          "href": "/resources/videos/",
+          "text": "Short videos on agents and oversight."
+        },
+        {
+          "icon": "mail",
+          "title": "The newsletter",
+          "href": "/community/newsletter/",
+          "text": "One email for everything AUTONUITY publishes, written in Mikylah's voice."
+        },
+        {
+          "icon": "pen",
+          "title": "Insights",
+          "href": "/insights/",
+          "text": "Articles, research notes and announcements."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Media and speaking requests",
+      "text": "For interviews, panels and speaking invitations, please get in touch.",
+      "actions": [
+        {
+          "label": "Contact us",
+          "href": "/contact/",
+          "icon": "mail"
+        }
+      ]
+    }
+  ]
+}

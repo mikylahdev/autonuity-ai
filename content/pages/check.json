@@ -1,0 +1,51 @@
+{
+  "url": "/check/",
+  "section": "resources",
+  "title": "The free AI Scam Readiness Check",
+  "description": "Try five everyday situations at your own pace and practise what to do when someone asks for money, privacy or a quick decision. No account, email or timer.",
+  "noindex": true,
+  "crumbs": [
+    [
+      "The free AI Scam Readiness Check",
+      null
+    ]
+  ],
+  "scripts": [
+    "module:/static/js/check.js"
+  ],
+  "hero": {
+    "compact": true,
+    "eyebrow": "Free practice",
+    "title": "The free AI Scam Readiness Check",
+    "lede": "Could your family spot an AI scam? Try our five-question check. Take as long as you like. Practise what to do when someone asks for money, privacy or a quick decision.",
+    "chips": [
+      {
+        "text": "Private preview",
+        "kind": "draft"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "check"
+    },
+    {
+      "type": "cta",
+      "id": "check-onward",
+      "eyebrow": "Keep practising",
+      "title": "Learn the basics at your own pace",
+      "text": "A guided path from the basics of AI to the questions that matter most for agents. No technical background needed.",
+      "actions": [
+        {
+          "label": "Free AI basics guide",
+          "href": "/resources/start-here/",
+          "icon": "book-open"
+        },
+        {
+          "label": "Explore the Senior programme",
+          "href": "/academy/programmes/senior/"
+        }
+      ]
+    }
+  ]
+}

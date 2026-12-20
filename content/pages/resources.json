@@ -1,0 +1,58 @@
+{
+  "url": "/resources/",
+  "section": "resources",
+  "title": "Resource library",
+  "og": "resources",
+  "description": "A free, searchable library on AI, agentic AI, autonomous systems, ethics, safety, governance and human oversight, organized by topic, level and format.",
+  "crumbs": [
+    [
+      "Resources",
+      null
+    ]
+  ],
+  "search": {
+    "g": [
+      "library",
+      "learn",
+      "guides"
+    ]
+  },
+  "hero": {
+    "kind": "scene",
+    "scene": "ridge",
+    "eyebrow": "Free resources",
+    "title": "Resource",
+    "accent": "library",
+    "accent_inline": true,
+    "lede": "Free, sourced resources on AI, agentic AI and human oversight, from first principles to frameworks.",
+    "search": true,
+    "guide": {
+      "label": "New here? Start with the free AI basics guide",
+      "href": "/resources/start-here/",
+      "icon": "book-open"
+    },
+    "art": "compass"
+  },
+  "sections": [
+    {
+      "type": "library",
+      "id": "library"
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Contribute",
+      "title": "Know a resource we should include?",
+      "text": "Suggest it, and we will review it against our editorial standards.",
+      "actions": [
+        {
+          "label": "Suggest a resource",
+          "href": "/community/contribute/?type=resource"
+        },
+        {
+          "label": "Our editorial standards",
+          "href": "/about/editorial-standards/"
+        }
+      ]
+    }
+  ]
+}

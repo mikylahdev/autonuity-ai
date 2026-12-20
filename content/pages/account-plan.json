@@ -1,0 +1,58 @@
+{
+  "url": "/account/plan/",
+  "section": "academy",
+  "search": {
+    "k": "Page",
+    "w": 1
+  },
+  "title": "Your plan",
+  "search_title": "Your AUTONUITY plan",
+  "description": "Your AUTONUITY plan, your Mentor responses this month and the date they renew.",
+  "noindex": true,
+  "crumbs": [
+    [
+      "Programmes",
+      "/academy/"
+    ],
+    [
+      "Your plan",
+      null
+    ]
+  ],
+  "scripts": [
+    "module:/static/js/mentor-allowance.js"
+  ],
+  "hero": {
+    "compact": true,
+    "eyebrow": "Your account",
+    "title": "Your plan and usage",
+    "lede": "Your plan, your Mentor responses this month, and the exact date they renew."
+  },
+  "sections": [
+    {
+      "type": "account_plan",
+      "id": "plan",
+      "title": "This month",
+      "messages": {
+        "loading": "Loading your plan…",
+        "closed": "Your plan appears here once Mentor and accounts open. Nothing is charged, and free learning is open now.",
+        "signin": "Sign in to see your plan.",
+        "signin_link": "Sign in",
+        "signin_href": "/academy/start/",
+        "not_started": "You haven’t used Mentor yet. Your monthly allowance starts the first time you do.",
+        "plan": "Plan",
+        "used": "Mentor responses used",
+        "renews": "Renews",
+        "pending": "This plan’s allowance isn’t set yet, so the free allowance applies.",
+        "ending": "Your subscription ends on {date}. You keep its access until then.",
+        "past_due": "Your last payment didn’t go through. Please update your payment details to keep your plan.",
+        "billing": "Manage billing or cancel",
+        "compare": "Compare plans",
+        "compare_href": "/pricing/",
+        "done": "Thank you. Your plan updates here as soon as the payment is confirmed.",
+        "canceled": "Checkout was cancelled. Nothing was charged.",
+        "error": "Your plan couldn’t be loaded. Please try again."
+      }
+    }
+  ]
+}

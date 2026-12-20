@@ -1,0 +1,45 @@
+{
+  "title": "Impact, verified",
+  "intro": "This is where we will report what our education achieves. A figure appears only once it has been verified, with its date, its source and how it was measured. Until then, each one says so.",
+  "empty": "Not yet reported",
+  "metrics": [
+    {
+      "id": "completions",
+      "label": "Verified learner completions",
+      "measure": "Unique learners who finished North Star: the baseline assessment, the practice scenarios and the post-training assessment. Registrations are never counted as completions.",
+      "value": null,
+      "as_of": null,
+      "source": null
+    },
+    {
+      "id": "outcomes",
+      "label": "Educational outcomes",
+      "measure": "The change between each learner's paired baseline and post-training scores, reported with the sample size, attrition and limitations.",
+      "value": null,
+      "as_of": null,
+      "source": null
+    },
+    {
+      "id": "partners",
+      "label": "Institutional partnerships",
+      "measure": "Institutions with a signed agreement to deliver North Star or our learning materials. Conversations are not partnerships.",
+      "value": null,
+      "as_of": null,
+      "source": null
+    },
+    {
+      "id": "research",
+      "label": "Research contributions",
+      "measure": "Published research outputs, each labelled with the kind of evidence it is.",
+      "value": null,
+      "as_of": null,
+      "source": null
+    }
+  ],
+  "principles": [
+    "**Verified before shown.** Every figure carries the date it was checked and where it comes from.",
+    "**Measured honestly.** Completions count learners who finished, not people who signed up.",
+    "**With its limits.** Outcomes come with the sample size, attrition and what the measure cannot show.",
+    "**Targets are not results.** An internal goal is never presented as an achievement, and we do not claim reduced harm without evidence."
+  ]
+}

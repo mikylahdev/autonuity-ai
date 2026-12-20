@@ -1,0 +1,398 @@
+{
+  "status": "draft",
+  "terms": [
+    {
+      "id": "agent",
+      "term": "AI agent",
+      "see": [
+        "agentic-ai",
+        "tool-use",
+        "workflow"
+      ],
+      "def": "A software system, usually built around a language model, that works towards a goal by deciding on its own which steps to take, such as searching, writing, calling tools or asking for help, and then acting on the results."
+    },
+    {
+      "id": "agentic-ai",
+      "term": "Agentic AI",
+      "see": [
+        "agent",
+        "autonomy"
+      ],
+      "def": "AI systems that do more than answer: they plan and carry out multi-step tasks, use tools and act in software or the physical world with some degree of independence."
+    },
+    {
+      "id": "ai",
+      "term": "Artificial intelligence (AI)",
+      "see": [
+        "machine-learning"
+      ],
+      "def": "Machine-based systems that, for a given objective, infer from the input they receive how to produce outputs such as predictions, content, recommendations or decisions. Systems vary in how autonomous and adaptive they are.",
+      "source": "Paraphrased from the [OECD's revised definition of an AI system](https://oecd.ai/en/wonk/ai-system-definition-update) (2023)."
+    },
+    {
+      "id": "alignment",
+      "term": "Alignment",
+      "see": [
+        "guardrail"
+      ],
+      "def": "The effort to make an AI system pursue the goals and respect the limits its designers and users actually intend, including in situations nobody anticipated."
+    },
+    {
+      "id": "approval-gate",
+      "term": "Approval gate",
+      "see": [
+        "human-in-the-loop",
+        "escalation"
+      ],
+      "def": "A point where an agent must stop and obtain a person's explicit approval before it continues, typically before an action that is costly, external or hard to undo."
+    },
+    {
+      "id": "audit-trail",
+      "term": "Audit trail",
+      "see": [
+        "traceability",
+        "incident"
+      ],
+      "def": "A tamper-resistant record of what a system did, when, on whose authority and with what result, kept so actions can be reviewed and explained later."
+    },
+    {
+      "id": "automation-bias",
+      "term": "Automation bias",
+      "see": [
+        "human-oversight"
+      ],
+      "def": "The tendency to over-trust automated output: accepting a system's suggestion or approval request without the scrutiny the decision deserves."
+    },
+    {
+      "id": "autonomy",
+      "term": "Autonomy",
+      "see": [
+        "agentic-ai",
+        "human-on-the-loop"
+      ],
+      "def": "How much a system can decide and act without a person's involvement. It is a spectrum, from suggesting an action, to acting after approval, to acting alone within set limits."
+    },
+    {
+      "id": "benchmark",
+      "term": "Benchmark",
+      "see": [
+        "evaluation"
+      ],
+      "def": "A standard set of tasks used to compare systems. Useful for tracking progress, but a high score does not guarantee good behaviour in real use."
+    },
+    {
+      "id": "bias",
+      "term": "Bias (in AI)",
+      "see": [
+        "training-data"
+      ],
+      "def": "Systematic differences in how a system treats people or situations, often inherited from its training data or design choices, that can lead to unfair outcomes."
+    },
+    {
+      "id": "context-window",
+      "term": "Context window",
+      "see": [
+        "llm",
+        "prompt"
+      ],
+      "def": "The amount of text (and other input) a language model can consider at one time, including instructions, documents and the conversation so far."
+    },
+    {
+      "id": "deep-learning",
+      "term": "Deep learning",
+      "see": [
+        "machine-learning"
+      ],
+      "def": "A family of machine-learning methods using neural networks with many layers. It underpins most modern AI for language, images and speech."
+    },
+    {
+      "id": "escalation",
+      "term": "Escalation",
+      "see": [
+        "approval-gate"
+      ],
+      "def": "When an agent hands a decision to a person, for example because it is uncertain, the stakes are high or a rule requires human judgement."
+    },
+    {
+      "id": "evaluation",
+      "term": "Evaluation (evals)",
+      "see": [
+        "benchmark",
+        "red-teaming"
+      ],
+      "def": "Structured testing of what a system can do and how it behaves, including its failure modes, before and after deployment."
+    },
+    {
+      "id": "explainability",
+      "term": "Explainability",
+      "see": [
+        "transparency"
+      ],
+      "def": "The degree to which people can understand why a system produced a particular output or took a particular action."
+    },
+    {
+      "id": "fine-tuning",
+      "term": "Fine-tuning",
+      "see": [
+        "foundation-model"
+      ],
+      "def": "Further training of an existing model on a narrower set of examples, to adapt its behaviour to a task or style."
+    },
+    {
+      "id": "foundation-model",
+      "term": "Foundation model",
+      "see": [
+        "llm",
+        "fine-tuning"
+      ],
+      "def": "A large model trained on broad data that can be adapted to many tasks. Large language models are the best-known example."
+    },
+    {
+      "id": "generative-ai",
+      "term": "Generative AI",
+      "see": [
+        "llm"
+      ],
+      "def": "AI that produces new content, such as text, images, audio, video or code, in response to a prompt."
+    },
+    {
+      "id": "governance",
+      "term": "AI governance",
+      "see": [
+        "risk-management",
+        "responsible-ai"
+      ],
+      "def": "The policies, roles, processes and controls an organization or society uses to direct how AI is built, used and held to account."
+    },
+    {
+      "id": "guardrail",
+      "term": "Guardrail",
+      "see": [
+        "least-privilege",
+        "sandbox"
+      ],
+      "def": "A technical or procedural limit that keeps a system within acceptable behaviour, such as blocked actions, content filters or spending limits."
+    },
+    {
+      "id": "hallucination",
+      "term": "Hallucination",
+      "see": [
+        "llm"
+      ],
+      "def": "Output that sounds plausible but is false or unsupported, such as an invented citation. For agents it matters more, because a false belief can lead to a wrong action."
+    },
+    {
+      "id": "human-in-the-loop",
+      "term": "Human-in-the-loop",
+      "see": [
+        "human-on-the-loop",
+        "approval-gate"
+      ],
+      "def": "An arrangement where a person must review or approve a system's decision before it takes effect."
+    },
+    {
+      "id": "human-on-the-loop",
+      "term": "Human-on-the-loop",
+      "see": [
+        "human-in-the-loop",
+        "autonomy"
+      ],
+      "def": "An arrangement where a system acts on its own while a person monitors it and can intervene or stop it."
+    },
+    {
+      "id": "human-oversight",
+      "term": "Human oversight",
+      "see": [
+        "human-in-the-loop",
+        "automation-bias"
+      ],
+      "def": "The ability of people to understand, monitor, correct and, when necessary, stop an AI system, with the authority and information to do so effectively."
+    },
+    {
+      "id": "incident",
+      "term": "AI incident",
+      "see": [
+        "audit-trail"
+      ],
+      "def": "An event in which an AI system's development or use leads to, or nearly leads to, harm. Reporting incidents helps everyone learn from them."
+    },
+    {
+      "id": "inference",
+      "term": "Inference",
+      "see": [
+        "training-data"
+      ],
+      "def": "Running a trained model to produce an output for new input, as opposed to training it."
+    },
+    {
+      "id": "llm",
+      "term": "Large language model (LLM)",
+      "see": [
+        "foundation-model",
+        "context-window"
+      ],
+      "def": "A model trained on very large amounts of text to predict and generate language. LLMs power most chat assistants and AI agents."
+    },
+    {
+      "id": "least-privilege",
+      "term": "Least privilege",
+      "see": [
+        "guardrail",
+        "sandbox"
+      ],
+      "def": "A security principle: give a person or an agent only the access it needs for the task at hand, and nothing more."
+    },
+    {
+      "id": "machine-learning",
+      "term": "Machine learning",
+      "see": [
+        "deep-learning",
+        "training-data"
+      ],
+      "def": "Methods that let computers learn patterns from data rather than following only hand-written rules."
+    },
+    {
+      "id": "model-card",
+      "term": "Model card",
+      "see": [
+        "transparency"
+      ],
+      "def": "A short document that accompanies a model and reports what it is for, how it was evaluated, and where it performs poorly.",
+      "source": "Mitchell et al., [Model Cards for Model Reporting](https://arxiv.org/abs/1810.03993) (FAT* 2019)."
+    },
+    {
+      "id": "multi-agent",
+      "term": "Multi-agent system",
+      "see": [
+        "orchestration"
+      ],
+      "def": "Several agents working together or in parallel, often with different roles, which raises new questions about coordination and responsibility."
+    },
+    {
+      "id": "orchestration",
+      "term": "Orchestration",
+      "see": [
+        "workflow",
+        "multi-agent"
+      ],
+      "def": "The software that coordinates models, tools and agents: deciding what runs, in what order and with what information."
+    },
+    {
+      "id": "peer-review",
+      "term": "Peer review",
+      "see": [
+        "preprint"
+      ],
+      "def": "Independent evaluation of research by experts before publication in a journal or refereed conference."
+    },
+    {
+      "id": "preprint",
+      "term": "Preprint",
+      "see": [
+        "peer-review"
+      ],
+      "def": "A research paper shared publicly before peer review. Many important AI papers first appear as preprints."
+    },
+    {
+      "id": "prompt",
+      "term": "Prompt",
+      "see": [
+        "prompt-injection"
+      ],
+      "def": "The instructions and input given to a language model. For agents, prompts also include tool results and documents the agent reads."
+    },
+    {
+      "id": "prompt-injection",
+      "term": "Prompt injection",
+      "see": [
+        "prompt",
+        "least-privilege"
+      ],
+      "def": "An attack in which text the system reads, such as a web page or email, contains instructions that try to make it act against its user's wishes."
+    },
+    {
+      "id": "red-teaming",
+      "term": "Red teaming",
+      "see": [
+        "evaluation"
+      ],
+      "def": "Deliberately probing a system for weaknesses by simulating misuse or attacks, so problems can be fixed before others find them."
+    },
+    {
+      "id": "reinforcement-learning",
+      "term": "Reinforcement learning",
+      "see": [
+        "machine-learning"
+      ],
+      "def": "Training a system through trial and feedback, rewarding outcomes that are judged better."
+    },
+    {
+      "id": "responsible-ai",
+      "term": "Responsible AI",
+      "see": [
+        "governance"
+      ],
+      "def": "Developing and using AI in ways that are safe, fair, transparent and accountable, and that respect people's rights."
+    },
+    {
+      "id": "risk-management",
+      "term": "Risk management framework",
+      "see": [
+        "governance"
+      ],
+      "def": "A structured approach for identifying, measuring and reducing risks. The NIST AI Risk Management Framework is a widely used example for AI.",
+      "source": "[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) (2023)."
+    },
+    {
+      "id": "sandbox",
+      "term": "Sandbox",
+      "see": [
+        "least-privilege"
+      ],
+      "def": "An isolated environment where a system can run or be tested without affecting real data, accounts or people."
+    },
+    {
+      "id": "tool-use",
+      "term": "Tool use",
+      "see": [
+        "agent"
+      ],
+      "def": "A model's ability to call external functions, such as search, code execution, email or databases, to get information or take actions. Sometimes called function calling."
+    },
+    {
+      "id": "traceability",
+      "term": "Traceability",
+      "see": [
+        "audit-trail"
+      ],
+      "def": "Being able to follow a result back to the data, decisions, instructions and people that produced it."
+    },
+    {
+      "id": "training-data",
+      "term": "Training data",
+      "see": [
+        "bias"
+      ],
+      "def": "The examples a model learns from. Its quality, coverage and provenance shape what the model can do and where it fails."
+    },
+    {
+      "id": "transparency",
+      "term": "Transparency",
+      "see": [
+        "explainability",
+        "model-card"
+      ],
+      "def": "Being open about when AI is used, how it works, what it was tested for and where its limits lie."
+    },
+    {
+      "id": "workflow",
+      "term": "Workflow (vs. agent)",
+      "see": [
+        "agent",
+        "orchestration"
+      ],
+      "def": "A system where models and tools follow steps defined in advance by developers. In an agent, by contrast, the model decides its own steps as it goes.",
+      "source": "Distinction described in Anthropic, [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) (2024)."
+    }
+  ]
+}

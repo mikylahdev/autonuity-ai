@@ -1,0 +1,44 @@
+{
+ "schema": "workshop.enquiry.v1",
+ "enquiry_id": "enq_exampleaaaaaaaaaaaaaaaaaaa",
+ "idempotency_key": "EXAMPLEkey_2027-0001-abcdEFGH",
+ "created_at": "2027-01-20T15:04:05.000Z",
+ "route": "/workshops/seniors/",
+ "offer": {
+  "id": "residence-90",
+  "version": "2026-12-15.1"
+ },
+ "organization": {
+  "name": "Example Residence"
+ },
+ "contact": {
+  "name": "Alex Example",
+  "work_email": "alex@example.org",
+  "phone": "+1 416 555 0100"
+ },
+ "preferred_dates": {
+  "timezone": "America/Toronto",
+  "options": [
+   {
+    "date": "2027-02-16",
+    "part_of_day": "afternoon"
+   },
+   {
+    "date": "2027-02-23",
+    "part_of_day": "afternoon"
+   }
+  ]
+ },
+ "headcount": 24,
+ "room_request": [
+  "step-free",
+  "hearing-loop"
+ ],
+ "marketing_consent": {
+  "choice": false,
+  "purpose": "workshop-news",
+  "copy_version": "workshop-news-v1:e1eac0c0a05e",
+  "source": "/workshops/seniors/",
+  "timestamp": "2027-01-20T15:04:05.000Z"
+ }
+}

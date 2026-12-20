@@ -1,0 +1,154 @@
+{
+  "spec": "academy/1.0",
+  "title": "AUTONUITY Academy",
+  "tagline": "Understand. Question. Use thoughtfully.",
+  "order": [
+    "kids",
+    "junior",
+    "youth",
+    "foundations",
+    "professional",
+    "senior"
+  ],
+  "draft_note": "Waiting for review by our curriculum team and by independent experts in technology, ethics, accessibility and child safeguarding. Times and requirements are design targets.",
+  "timing": {
+    "note": "Times are estimates from the lesson plans. A pilot with learners will confirm them.",
+    "plus": {
+      "kids": "a grown-up check",
+      "junior": "a short conversation with an adult",
+      "youth": "the final exam",
+      "foundations": "the final exam",
+      "professional": "the final exam",
+      "senior": "the final check"
+    }
+  },
+  "thresholds": {
+    "pass_percent": 80,
+    "task_pass_percent": 80,
+    "critical": "all",
+    "note": "Proposed launch rule: 80% overall and every critical safety question correct. It is waiting for validation by human reviewers."
+  },
+  "credentials": {
+    "kids": {
+      "routes": [
+        {
+          "type": "completion",
+          "requires": [
+            "modules",
+            "final",
+            "attestation"
+          ],
+          "attestation": "picture-prompts"
+        }
+      ]
+    },
+    "junior": {
+      "routes": [
+        {
+          "type": "completion",
+          "requires": [
+            "modules",
+            "final",
+            "attestation"
+          ],
+          "attestation": "rubric"
+        }
+      ]
+    },
+    "youth": {
+      "routes": [
+        {
+          "type": "achievement",
+          "requires": [
+            "modules",
+            "assessment",
+            "task"
+          ]
+        }
+      ]
+    },
+    "foundations": {
+      "routes": [
+        {
+          "type": "achievement",
+          "requires": [
+            "modules",
+            "assessment",
+            "task"
+          ]
+        }
+      ]
+    },
+    "professional": {
+      "routes": [
+        {
+          "type": "achievement",
+          "requires": [
+            "modules",
+            "assessment",
+            "task"
+          ]
+        }
+      ]
+    },
+    "senior": {
+      "routes": [
+        {
+          "type": "achievement",
+          "requires": [
+            "modules",
+            "assessment",
+            "task"
+          ]
+        },
+        {
+          "type": "completion",
+          "requires": [
+            "modules",
+            "task-attempted",
+            "attestation"
+          ],
+          "attestation": "support"
+        }
+      ]
+    }
+  },
+  "limits": {
+    "enrollments_per_account": 12,
+    "seats_per_group": 200,
+    "groups_per_institution": 100,
+    "join_code_days": 14,
+    "seat_code_days": 365,
+    "invite_days": 7,
+    "session_hours": {
+      "account": 720,
+      "staff": 12,
+      "seat": 8
+    },
+    "retention_days": {
+      "inactive_account": 730,
+      "seat_after_group_end": 90,
+      "audit": 730,
+      "certificate_email": 90,
+      "consent_record": 2555,
+      "session_grace": 1
+    },
+    "retention_note": "Proposed, pending the founder's and a privacy adviser's review. Email addresses on certificate requests are erased 90 days after delivery unless the person chose to receive updates (then until they stop them); the record that consent was given, without the address, is kept 7 years. Learner keys unused for 2 years are deleted with their records. Seats are deleted 90 days after their group ends. Credentials stay verifiable by ID."
+  },
+  "certificate": {
+    "issuer": "AUTONUITY™",
+    "academy": "AUTONUITY Academy",
+    "tagline": "Understand. Question. Use thoughtfully.",
+    "founder_name": "Mikylah",
+    "founder_title": "Founder & CEO",
+    "signature": null,
+    "titles": {
+      "achievement": "Certificate of Achievement",
+      "completion": "Certificate of Completion"
+    },
+    "disclaimer": "This educational credential recognizes the successful completion of an AUTONUITY learning programme. It is not an academic degree, professional licence or regulatory qualification."
+  },
+  "verification": {
+    "path": "/academy/verify/"
+  }
+}

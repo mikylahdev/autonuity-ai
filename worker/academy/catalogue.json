@@ -1,0 +1,327 @@
+{
+ "format": "autonuity-catalogue-worker/1",
+ "version": "2026-12-16.1",
+ "sha256": "336a2cf10f0770e2e56cf5f50cd4ee584d933090309e5b7eea7dcc87f65e900b",
+ "schedule": {
+  "current": "2027-01",
+  "programmes": {
+   "kids": "2027-04",
+   "junior": "2027-04",
+   "youth": "2027-04",
+   "foundations": "2027-09",
+   "professional": "2027-04",
+   "senior": "2027-01"
+  }
+ },
+ "offers": [
+  {
+   "id": "family-two",
+   "version": "2026-12-16.1",
+   "kind": "household",
+   "status": "disabled",
+   "name": "Senior/Family Platform Pass",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 3500
+   },
+   "price_basis": "once",
+   "term": {
+    "kind": "once",
+    "text": "Optional online practice with more examples at home, after the free five-question check. One payment, no automatic renewal."
+   },
+   "limits": {
+    "learners": 2,
+    "programmes": [
+     "senior",
+     "professional"
+    ]
+   },
+   "includes": [
+    "More exercises to practise at home, after the free check",
+    "Separate progress for each learner"
+   ],
+   "access": {
+    "academy": "invitations",
+    "count": 2
+   },
+   "approvals": {
+    "display": false,
+    "fulfilment": false,
+    "sale": false
+   },
+   "payment": {
+    "route": "checkout",
+    "recurring": false
+   },
+   "duration": {
+    "status": "pending",
+    "text": "The access term is shown before purchase once decided."
+   },
+   "refunds": {
+    "status": "pending",
+    "text": "The refund policy is shown before purchase once decided."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is shown before purchase."
+   },
+   "launch": null
+  },
+  {
+   "id": "campus-one",
+   "version": "2026-12-16.1",
+   "kind": "household",
+   "status": "disabled",
+   "name": "Foundations student pass",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 2500
+   },
+   "price_basis": "once, per eligible learner",
+   "term": {
+    "kind": "once",
+    "text": "One Foundations place for a learner aged 18 to 24. Separate from the standard USD enrolment."
+   },
+   "limits": {
+    "learners": 1,
+    "programmes": [
+     "foundations"
+    ]
+   },
+   "access": {
+    "academy": "invitations",
+    "count": 1
+   },
+   "approvals": {
+    "display": false,
+    "fulfilment": false,
+    "sale": false
+   },
+   "payment": {
+    "route": "checkout",
+    "recurring": false
+   },
+   "refunds": {
+    "status": "pending"
+   },
+   "tax": {
+    "review": "pending"
+   },
+   "launch": "2027-09"
+  },
+  {
+   "id": "camp-pair",
+   "version": "2026-12-15.1",
+   "kind": "household",
+   "status": "proposed",
+   "name": "Camp household pilot",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 2500
+   },
+   "price_basis": "once, one adult and one child",
+   "term": {
+    "kind": "once",
+    "text": "A proposed adult place and one age-appropriate child place, with guardian controls. Never advertised as a 30% discount."
+   },
+   "limits": {
+    "learners": 2,
+    "guardian_managed": true
+   },
+   "access": {
+    "academy": "invitations",
+    "count": 2,
+    "guardian_managed": true
+   },
+   "approvals": {
+    "display": false,
+    "fulfilment": false,
+    "sale": false
+   },
+   "payment": {
+    "route": "checkout",
+    "recurring": false
+   },
+   "refunds": {
+    "status": "pending"
+   },
+   "tax": {
+    "review": "pending"
+   },
+   "launch": null
+  },
+  {
+   "id": "family-addition",
+   "version": "2026-12-16.1",
+   "kind": "household",
+   "status": "disabled",
+   "name": "Workshop family addition",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 2500
+   },
+   "price_basis": "once, for one more person",
+   "term": {
+    "kind": "once",
+    "text": "One more family member enrols in a programme that is open, after you have activated your included workshop seat. One payment, no automatic renewal."
+   },
+   "limits": {
+    "learners": 1,
+    "programmes": [
+     "kids",
+     "junior",
+     "youth",
+     "foundations",
+     "professional",
+     "senior"
+    ],
+    "requires": "workshop-seat"
+   },
+   "includes": [
+    "One single-use invitation for one person",
+    "That person's own progress, assessment and certificate"
+   ],
+   "access": {
+    "academy": "invitations",
+    "count": 1,
+    "guardian_managed": true
+   },
+   "approvals": {
+    "display": false,
+    "fulfilment": false,
+    "sale": false
+   },
+   "payment": {
+    "route": "checkout",
+    "recurring": false
+   },
+   "duration": {
+    "status": "pending",
+    "text": "The access term is shown before purchase once decided."
+   },
+   "refunds": {
+    "status": "pending",
+    "text": "The refund policy is shown before purchase once decided."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is shown before purchase."
+   },
+   "launch": "2027-01"
+  },
+  {
+   "id": "holiday-four",
+   "version": "2026-12-15.1",
+   "kind": "household",
+   "status": "disabled",
+   "name": "Household Pass",
+   "currency": "CAD",
+   "price": {
+    "amount_minor": 4900
+   },
+   "price_basis": "once, for up to four people",
+   "term": {
+    "kind": "once",
+    "text": "Up to four different people, each on their own age-appropriate path across the six programmes. One payment, no automatic renewal."
+   },
+   "limits": {
+    "learners": 4,
+    "programmes": [
+     "kids",
+     "junior",
+     "youth",
+     "foundations",
+     "professional",
+     "senior"
+    ]
+   },
+   "includes": [
+    "Four single-use invitations, one per person",
+    "Separate progress for each learner",
+    "A printable gift card with To and From fields"
+   ],
+   "access": {
+    "academy": "invitations",
+    "count": 4,
+    "guardian_managed": true
+   },
+   "approvals": {
+    "display": false,
+    "fulfilment": false,
+    "sale": false
+   },
+   "payment": {
+    "route": "checkout",
+    "recurring": false
+   },
+   "duration": {
+    "status": "pending",
+    "text": "The access term is shown before purchase once decided."
+   },
+   "refunds": {
+    "status": "pending",
+    "text": "The refund policy is shown before purchase once decided."
+   },
+   "tax": {
+    "review": "pending",
+    "text": "Any applicable tax is shown before purchase."
+   },
+   "lifetime": {
+    "proposed": true,
+    "enabled": false,
+    "text": "No lifetime claim until its meaning and cost are approved."
+   },
+   "launch": "2027-12"
+  }
+ ],
+ "seats": {
+  "residence-90": {
+   "programme": "senior",
+   "places": 30
+  },
+  "five-sites": {
+   "programme": null,
+   "places": 150
+  },
+  "guardian-sponsor": {
+   "programme": null,
+   "places": 75
+  },
+  "corridor-sponsor": {
+   "programme": null,
+   "places": 150
+  },
+  "workplace-essentials": {
+   "programme": "professional",
+   "places": 20
+  },
+  "workplace-governance": {
+   "programme": "professional",
+   "places": 50
+  },
+  "school-spring": {
+   "programme": null,
+   "places": 100
+  },
+  "camp-week": {
+   "programme": null,
+   "places": 75
+  },
+  "orientation-50": {
+   "programme": "foundations",
+   "places": 50
+  },
+  "prepaid-2028": {
+   "programme": "professional",
+   "places": 100
+  },
+  "cyber-session": {
+   "programme": "professional",
+   "places": null
+  },
+  "senior-refresher": {
+   "programme": "senior",
+   "places": null
+  }
+ }
+}

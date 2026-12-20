@@ -1,0 +1,129 @@
+{
+ "format": "autonuity-plan-policy-check/1",
+ "website_version": "2026-12-18.5",
+ "hq_policy_version": "2027.8-1",
+ "status": "proposed",
+ "currency": "CAD",
+ "warning_after": 12,
+ "period": {
+  "kind": "account-monthly",
+  "zone": "America/Toronto",
+  "rollover": false,
+  "renews_at": "00:00 local time in the zone, on the anchor day or the month's last day"
+ },
+ "budget_set": true,
+ "mentor_provider": {
+  "name": "anthropic",
+  "model": "claude-opus-5-5",
+  "enabled": true,
+  "monthly_cost_usd_cents": 1000
+ },
+ "plans": [
+  {
+   "hq_id": "platform-free",
+   "website_id": "free",
+   "price_minor": 0,
+   "period": null,
+   "mentor_allowance": 15,
+   "card_required": false,
+   "sale_approved": false
+  },
+  {
+   "hq_id": "platform-individual",
+   "website_id": "individual",
+   "price_minor": 999,
+   "period": "month",
+   "mentor_allowance": null,
+   "card_required": null,
+   "sale_approved": false
+  },
+  {
+   "hq_id": "platform-household",
+   "website_id": "household",
+   "price_minor": 2499,
+   "period": "month",
+   "mentor_allowance": null,
+   "card_required": null,
+   "sale_approved": false
+  },
+  {
+   "hq_id": "platform-enterprise",
+   "website_id": "enterprise",
+   "price_minor": null,
+   "period": null,
+   "mentor_allowance": null,
+   "card_required": null,
+   "sale_approved": false
+  },
+  {
+   "hq_id": "access-seat",
+   "website_id": "access",
+   "price_minor": 0,
+   "period": null,
+   "mentor_allowance": null,
+   "card_required": null,
+   "sale_approved": false
+  }
+ ],
+ "video": {
+  "unit": "personalized tutorial, delivered and validated (a playable video or a labelled timed visual tutorial), counted once",
+  "separate_from_text": true,
+  "allowances": {
+   "platform-free": 1,
+   "platform-individual": null,
+   "platform-household": null,
+   "platform-enterprise": null,
+   "access-seat": null
+  },
+  "allowance_per": {
+   "platform-free": "account",
+   "platform-individual": "month",
+   "platform-household": "month",
+   "platform-enterprise": "month",
+   "access-seat": "month"
+  },
+  "free_decision": {
+   "decided_by": "founder",
+   "date": "2026-12-18",
+   "allowance": 1,
+   "per": "account"
+  },
+  "sample": {
+   "approved": false,
+   "label": "Sample tutorial: not personalized"
+  },
+  "job_states": [
+   "queued",
+   "generating",
+   "rendering",
+   "ready",
+   "failed",
+   "canceled"
+  ],
+  "never_counted": [
+   "a failed, canceled or timed-out job",
+   "a validation failure that falls back to the written guide",
+   "a duplicate delivery of the same request",
+   "a replay, a transcript download or a switch between modes",
+   "the approved sample"
+  ],
+  "limits": {
+   "max_video_seconds": null,
+   "render_timeout_seconds": null,
+   "max_attempts": null,
+   "jobs_per_account_per_day": null,
+   "concurrent_jobs_per_account": null,
+   "concurrent_jobs_total": null
+  },
+  "limits_set": false,
+  "budget": {
+   "daily_jobs": null,
+   "monthly_jobs": null,
+   "daily_cost_minor": null,
+   "monthly_cost_minor": null,
+   "provider_caps": null
+  },
+  "retention_days": 30,
+  "retention_status": "proposed"
+ }
+}

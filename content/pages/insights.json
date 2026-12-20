@@ -1,0 +1,59 @@
+{
+  "url": "/insights/",
+  "section": "insights",
+  "title": "Insights",
+  "description": "Explainers, commentary, research notes and announcements from AUTONUITY, each labelled with the kind of evidence it contains.",
+  "crumbs": [
+    [
+      "Insights",
+      null
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Insights",
+    "title": "Insights",
+    "lede": "Explainers, commentary, research notes and announcements, each labelled so you know what kind of evidence you are reading.",
+    "treatment": "horizon"
+  },
+  "sections": [
+    {
+      "type": "insights",
+      "eyebrow": "Latest",
+      "title": "Articles",
+      "empty": "Our first articles are being written and reviewed."
+    },
+    {
+      "type": "cards",
+      "band": true,
+      "eyebrow": "In the works",
+      "title": "Coming soon",
+      "columns": 3,
+      "planned": true,
+      "chip": "Planned",
+      "chip_kind": "plan",
+      "items": [
+        {
+          "title": "What is an AI agent, really?",
+          "text": "Beyond the hype: what agents are, what they can do today, and how they fail."
+        },
+        {
+          "title": "Why “human in the loop” isn't enough",
+          "text": "Approval buttons are not oversight. What meaningful supervision requires."
+        },
+        {
+          "title": "What the research says about overseeing agents",
+          "text": "A sourced tour of the papers and standards that matter most."
+        }
+      ]
+    },
+    {
+      "type": "newsletter",
+      "title": "Get new articles first",
+      "text": "Every new article is announced in the newsletter.",
+      "points": [
+        "Plain language, with sources",
+        "Unsubscribe in one click"
+      ]
+    }
+  ]
+}

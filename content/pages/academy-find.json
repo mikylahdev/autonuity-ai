@@ -1,0 +1,43 @@
+{
+  "url": "/academy/find/",
+  "section": "academy",
+  "search": {
+    "k": "Academy",
+    "w": 2
+  },
+  "title": "Find my programme",
+  "search_title": "Find my programme at AUTONUITY Academy",
+  "description": "A short check that suggests an AUTONUITY Academy programme and where to begin. It isn't graded, nothing is saved or sent, and anyone may choose any programme.",
+  "crumbs": [
+    [
+      "Academy",
+      "/academy/"
+    ],
+    [
+      "Find my programme",
+      null
+    ]
+  ],
+  "scripts": [
+    "module:/static/js/academy-find.js"
+  ],
+  "hero": {
+    "compact": true,
+    "eyebrow": "AUTONUITY Academy",
+    "title": "Find my programme",
+    "chips": [
+      {
+        "text": "Draft curriculum",
+        "kind": "draft"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "academy-app",
+      "app": "find",
+      "id": "find",
+      "label": "Find my programme"
+    }
+  ]
+}

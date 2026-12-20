@@ -1,0 +1,72 @@
+{
+  "url": "/academy/north-star/simulator/",
+  "section": "academy",
+  "title": "North Star simulator",
+  "search_title": "North Star simulator",
+  "description": "Practise supervising AI agents in safe, fictional situations: a baseline assessment, branching scenarios with feedback, a post-training assessment and a record of completion. No account is needed.",
+  "crumbs": [
+    [
+      "Academy",
+      "/academy/"
+    ],
+    [
+      "North Star",
+      "/academy/north-star/"
+    ],
+    [
+      "Simulator",
+      null
+    ]
+  ],
+  "search": {
+    "k": "Academy",
+    "w": 3
+  },
+  "scripts": [
+    "/static/js/northstar.js"
+  ],
+  "hero": {
+    "treatment": "quiet",
+    "eyebrow": "North Star · AUTONUITY Simulator",
+    "title": "Practise supervising AI agents",
+    "lede": "Make decisions in fictional situations, see what follows and learn from the feedback. No account is needed: your progress stays in this browser."
+  },
+  "sections": [
+    {
+      "type": "northstar",
+      "id": "simulator"
+    },
+    {
+      "type": "faq",
+      "id": "questions",
+      "eyebrow": "Questions",
+      "title": "About the simulator",
+      "items": [
+        {
+          "q": "Is there a free simulation?",
+          "a": "Yes. [What if a scam call sounds like family?](/academy/north-star/try/) is a short practice call that anyone can try, with no account. It was written for our Senior programme."
+        },
+        {
+          "q": "Is my progress saved?",
+          "a": "Yes, in this browser only, so you can stop and come back. Nothing is sent to AUTONUITY. **Clear my progress**, on your learning path, deletes it."
+        },
+        {
+          "q": "What does the record of completion show?",
+          "a": "That you completed the learning activities in this browser. It is not a professional certification: North Star is an educational prototype, not an operational safety system."
+        },
+        {
+          "q": "Who writes the scenarios?",
+          "a": "The current scenarios and questions are samples, written to test the simulator. The North Star curriculum is being written separately and will be reviewed for technical accuracy and ethics before it replaces them. The demonstration's four scenarios come from our founding materials."
+        },
+        {
+          "q": "Can I use North Star with a group?",
+          "a": "Yes, it is open to schools, libraries, community organizations, employers and other institutions. A facilitator guide is in preparation. See [resources for institutions](/academy/institutions/)."
+        },
+        {
+          "q": "Does it work with assistive technology?",
+          "a": "It is built to work with a keyboard, a screen reader and browser zoom, with no time limits. If anything gets in your way, please [tell us](/contact/)."
+        }
+      ]
+    }
+  ]
+}

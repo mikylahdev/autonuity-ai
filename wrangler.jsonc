@@ -1,0 +1,80 @@
+// AUTONUITY public website: Cloudflare configuration for Wrangler 4.x.
+//
+// PREPARED, NOT DEPLOYED. This is a template: the IDs below are placeholders. Uploads go only through
+// tools/deploy.py, which runs every check first, needs a person typing in a terminal, refuses this file if it gains
+// anything outside its allowlist, and refuses production uploads while the site phase is "private".
+//
+// How it runs: one Worker with static assets. Cloudflare serves the pages in dist-production/ directly. Only /api/*
+// and the retired addresses reach worker/index.js, which handles the forms, the closed early interest registry's
+// unsubscribe links, AUTONUITY Academy, and 410 Gone pages for retired addresses.
+//
+// Deliberately absent:
+//   - "routes" and custom domains: attaching a domain changes DNS and is done by hand. deploy.py refuses a route.
+//   - any binding other than the four below.
+//
+// Secrets never go in this file. Set them with `wrangler secret put <NAME>` (names listed in .env.example):
+//   UNSUBSCRIBE_KEY, ANTHROPIC_API_KEY, STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET, PAYPAL_CLIENT_ID,
+//   PAYPAL_CLIENT_SECRET, PAYPAL_WEBHOOK_ID.
+// The payment mode is not a variable here: it is "commerce" in content/pricing.json, and the build refuses test
+// payments for production.
+{
+  "name": "autonuity-ai-website",
+  // Your own Cloudflare account ID. deploy.py refuses to upload while this placeholder is here.
+  "account_id": "SET-AFTER-ACCOUNT-IS-CREATED",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-07",
+
+  // No public *.workers.dev address. Version URLs (private previews) stay on and should be protected with
+  // Cloudflare Access before the first upload.
+  "workers_dev": false,
+  "preview_urls": true,
+
+  // Wrangler sends no usage data or package lists to Cloudflare from this project.
+  "send_metrics": false,
+  "dependencies_instrumentation": { "enabled": false },
+  "upload_source_maps": false,
+
+  "assets": {
+    "directory": "./dist-production",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*", "/summit", "/summit/*", "/unlock", "/unlock/*"]
+  },
+
+  // Email from the forms. Locked to one destination (must be a verified destination address in Cloudflare) and one
+  // sender, so even a fault in the code could not email anyone else.
+  "send_email": [
+    {
+      "name": "INBOX",
+      "destination_address": "hello@autonuity.ai",
+      "allowed_sender_addresses": ["website@forms.autonuity.ai"]
+    }
+  ],
+
+  // Five posts a minute per form and visitor, counted separately in each Cloudflare location (approximate).
+  // namespace_id is a number you choose so that no other Worker shares the counters.
+  "ratelimits": [
+    { "name": "FORM_RATE_LIMITER", "namespace_id": "20270119", "simple": { "limit": 5, "period": 60 } }
+  ],
+
+  // The website's own D1 database (Cloudflare's SQLite): the closed registry, AUTONUITY Academy's records and
+  // workshop requests. Create it with  wrangler d1 create autonuity-website-registry  and put its ID here.
+  // deploy.py refuses to upload while the placeholder is here.
+  "d1_databases": [
+    {
+      "binding": "REGISTRY",
+      "database_name": "autonuity-website-registry",
+      "database_id": "SET-AFTER-DATABASE-IS-CREATED",
+      "migrations_dir": "worker/migrations"
+    }
+  ],
+
+  "vars": {
+    "FORM_FROM": "website@forms.autonuity.ai",
+    "FORM_TO": "hello@autonuity.ai",
+    // "private" keeps every form closed, so the Worker stores and sends nothing. It changes to "public" only
+    // together with "phase" in content/site.json. deploy.py refuses the two if they differ.
+    "SITE_PHASE": "private"
+  }
+}

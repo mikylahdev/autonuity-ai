@@ -1,0 +1,66 @@
+{
+  "url": "/community/write-for-us/",
+  "section": "community",
+  "title": "Write for us",
+  "description": "Pitch an article to AUTONUITY: explainers, analysis, research summaries and case studies on agentic AI and human oversight.",
+  "crumbs": [
+    [
+      "Community",
+      "/community/"
+    ],
+    [
+      "Write for us",
+      null
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Community",
+    "title": "Write for us",
+    "lede": "We publish clear, evidence-based writing on agentic AI and oversight, from researchers, practitioners and thoughtful newcomers."
+  },
+  "sections": [
+    {
+      "type": "split",
+      "eyebrow": "What we look for",
+      "title": "Writing that helps people think clearly",
+      "text": "The best pieces start from a real question, use evidence honestly and are written for intelligent readers who are not specialists.",
+      "aside": {
+        "type": "ticks",
+        "items": [
+          "An argument or finding, not a product announcement",
+          "Sources for factual claims, and a clear line between evidence and opinion",
+          "Plain language: if a term needs explaining, explain it",
+          "Original work, with any AI assistance disclosed"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "band": true,
+      "eyebrow": "How it works",
+      "title": "From pitch to publication",
+      "items": [
+        {
+          "title": "You send a pitch",
+          "text": "A working title and a short summary are enough."
+        },
+        {
+          "title": "An editor replies",
+          "text": "If it is a fit, we agree the angle, length and timing."
+        },
+        {
+          "title": "We edit together",
+          "text": "Including fact-checking and an evidence label."
+        },
+        {
+          "title": "You approve the final version",
+          "text": "Nothing is published in your name without your agreement."
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "form": "write-for-us"
+    }
+  ]
+}

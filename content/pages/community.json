@@ -1,0 +1,71 @@
+{
+  "url": "/community/",
+  "section": "community",
+  "title": "Get involved",
+  "description": "Ways to take part in AUTONUITY: the newsletter, writing, partnerships and contributions.",
+  "crumbs": [
+    [
+      "Community",
+      null
+    ]
+  ],
+  "hero": {
+    "eyebrow": "Community",
+    "title": "Get involved",
+    "lede": "AUTONUITY is built with its community. Here is every way to take part, from reading the newsletter to writing for us.",
+    "treatment": "horizon"
+  },
+  "sections": [
+    {
+      "type": "cards",
+      "sr_title": "Ways to take part",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "mail",
+          "title": "Join the newsletter",
+          "href": "/community/newsletter/",
+          "cta": "Subscribe",
+          "text": "Research notes, new resources and platform news, in plain language."
+        },
+        {
+          "icon": "pen",
+          "title": "Write for us",
+          "href": "/community/write-for-us/",
+          "cta": "Pitch an article",
+          "text": "Explainers, analysis and case studies, edited and fact-checked with you."
+        },
+        {
+          "icon": "handshake",
+          "title": "Partnerships",
+          "href": "/community/partnerships/",
+          "cta": "Start a conversation",
+          "text": "For companies, universities, non-profits and public institutions."
+        },
+        {
+          "icon": "spark",
+          "title": "Contribute",
+          "href": "/community/contribute/",
+          "cta": "Make a contribution",
+          "text": "Suggest resources, share initiatives, report errors or offer expertise."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "band": true,
+      "eyebrow": "How we moderate",
+      "title": "Every submission is read by a person",
+      "text": "We are starting with simple, moderated forms rather than open forums. Nothing you send is published automatically, and nothing is published in your name without your agreement.",
+      "aside": {
+        "type": "ticks",
+        "items": [
+          "Submissions go to a moderation queue, never straight to the site",
+          "Spam protection that does not track you",
+          "Your details are used only for the purpose you sent them",
+          "We reply to every genuine submission"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:autonuity:contract:workshop.enquiry.v1.response",
+  "title": "workshop.enquiry.v1 response",
+  "description": "What the receiving system answers. Minimal: a reference and a state, nothing about the enquiry itself. HTTP 200 or 201 with accepted or duplicate; 409 with review when the same idempotency key arrives with different content; 400 or 422 with rejected when the payload fails the schema. Anything else (timeouts, 408, 429, 5xx) is retried later with the same idempotency key.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["reference", "state"],
+  "properties": {
+    "reference": {"type": "string", "pattern": "^[A-Za-z0-9_-]{4,64}$"},
+    "state": {"enum": ["accepted", "duplicate", "review", "rejected"]}
+  }
+}

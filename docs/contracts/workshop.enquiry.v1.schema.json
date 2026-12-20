@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:autonuity:contract:workshop.enquiry.v1",
+  "title": "workshop.enquiry.v1",
+  "description": "One workshop or organization enquiry, as the website hands it to the Headquarters. Shared by both projects. The website builds it on its server: prices, approvals and offer versions never come from a browser. Nothing outside these fields may be sent: no resident or learner identities, assessment details, incident accounts, children's email addresses, card data, internal notes or passwords.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "enquiry_id", "idempotency_key", "created_at", "route", "offer", "organization", "contact", "preferred_dates"],
+  "properties": {
+    "schema": {"const": "workshop.enquiry.v1"},
+    "enquiry_id": {"type": "string", "pattern": "^enq_[a-z2-7]{26}$", "description": "Opaque and random. Means nothing on its own."},
+    "idempotency_key": {"type": "string", "pattern": "^[A-Za-z0-9_-]{16,80}$", "description": "Stable for one request however many times it is sent. The same key with the same content is the same enquiry."},
+    "created_at": {"type": "string", "format": "date-time", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,3})?Z$", "description": "When the website durably saved it, in UTC."},
+    "route": {"type": "string", "enum": ["/workshops/seniors/", "/workshops/sponsor/", "/academy/institutions/corporations/", "/academy/institutions/schools/", "/academy/institutions/universities-and-colleges/"], "description": "The page the request came from."},
+    "offer": {
+      "type": "object", "additionalProperties": false, "required": ["id", "version"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "A stable ID from the shared catalogue (catalogue.public.json)."},
+        "version": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}\\.\\d+$", "description": "The catalogue version the page showed. An agreement keeps the version it was made on."}
+      }
+    },
+    "organization": {
+      "type": "object", "additionalProperties": false, "required": ["name"],
+      "properties": {"name": {"type": "string", "minLength": 2, "maxLength": 120}}
+    },
+    "contact": {
+      "type": "object", "additionalProperties": false, "required": ["name", "work_email"],
+      "description": "An adult contact at the organization.",
+      "properties": {
+        "name": {"type": "string", "minLength": 2, "maxLength": 100},
+        "work_email": {"type": "string", "format": "email", "maxLength": 254},
+        "phone": {"type": "string", "pattern": "^\\+?[0-9 ().-]{7,25}$", "description": "Optional business phone."}
+      }
+    },
+    "preferred_dates": {
+      "type": "object", "additionalProperties": false, "required": ["timezone", "options"],
+      "properties": {
+        "timezone": {"const": "America/Toronto"},
+        "options": {
+          "type": "array", "maxItems": 2, "uniqueItems": true,
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["date", "part_of_day"],
+            "properties": {
+              "date": {"type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+              "part_of_day": {"enum": ["morning", "afternoon", "evening", "flexible"]}
+            }
+          }
+        }
+      }
+    },
+    "headcount": {"type": "integer", "minimum": 1, "maximum": 5000, "description": "An estimate, not a booking."},
+    "room_request": {
+      "type": "array", "uniqueItems": true, "maxItems": 5,
+      "items": {"enum": ["display", "audio", "step-free", "hearing-loop", "virtual"]},
+      "description": "Optional room needs, as fixed codes: never free text."
+    },
+    "marketing_consent": {
+      "type": "object", "additionalProperties": false, "required": ["choice", "purpose", "copy_version", "source", "timestamp"],
+      "description": "Present when the page offered the choice. Unchecked unless the person ticked it. A suppression held by the receiving system always wins: importing this record never re-subscribes anyone.",
+      "properties": {
+        "choice": {"type": "boolean"},
+        "purpose": {"const": "workshop-news"},
+        "copy_version": {"type": "string", "pattern": "^workshop-news-v\\d+:[0-9a-f]{12}$", "description": "Names the exact wording shown, with a hash of it."},
+        "source": {"type": "string", "description": "The route where the choice was made."},
+        "timestamp": {"type": "string", "format": "date-time"}
+      }
+    }
+  }
+}

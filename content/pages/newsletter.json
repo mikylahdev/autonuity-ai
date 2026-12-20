@@ -1,0 +1,57 @@
+{
+  "url": "/community/newsletter/",
+  "section": "community",
+  "title": "Newsletter",
+  "description": "Subscribe to the AUTONUITY newsletter: research notes, new learning resources and platform news, in plain language.",
+  "crumbs": [
+    [
+      "Community",
+      "/community/"
+    ],
+    [
+      "Newsletter",
+      null
+    ]
+  ],
+  "search": {
+    "g": [
+      "subscribe",
+      "email",
+      "newsletter"
+    ],
+    "w": 3
+  },
+  "hero": {
+    "eyebrow": "Community",
+    "title": "The newsletter",
+    "lede": "Research notes, new resources and platform news, in plain language. Free, and you can unsubscribe at any time."
+  },
+  "sections": [
+    {
+      "type": "form",
+      "form": "newsletter",
+      "eyebrow": "What you will get",
+      "title": "One email for everything we do",
+      "points": [
+        "New research notes and articles, with sources",
+        "Each issue an episode of the current chapter: one lesson, and how it was made",
+        "New resources in the library",
+        "News of new programmes and free practice",
+        "No advertising, and your address is never sold"
+      ],
+      "notice": {
+        "kind": "info",
+        "title": "Double opt-in:",
+        "text": "after you subscribe, we send one email asking you to confirm. You are subscribed only once you click the link."
+      }
+    },
+    {
+      "type": "insights",
+      "band": true,
+      "eyebrow": "Recently published",
+      "title": "Read the latest",
+      "limit": 3,
+      "empty": "Our first articles are on their way."
+    }
+  ]
+}
