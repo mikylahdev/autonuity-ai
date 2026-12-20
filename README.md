@@ -64,7 +64,7 @@ flowchart LR
   end
   C --> G
   S --> G
-  G -->|python3 build.py| D[dist/ (preview)<br/>dist-production/ (approved only)]
+  G -->|python3 build.py| D["dist/ (preview)<br/>dist-production/ (approved only)"]
   G -->|generated| WJ[worker/_schema.json<br/>worker/academy/bank.json<br/>docs/contracts/*.public.json]
 
   subgraph Cloudflare["Cloudflare (prepared, not deployed)"]
@@ -275,8 +275,8 @@ I'm the founder and the only person behind AUTONUITY. I built it with **Claude**
 working under my direction:
 
 - **What I did:** I set the vision (AI literacy for every age, with a person kept in charge), decided what each
-  programme and page should teach, wrote and approved the founder and story content, chose the design direction and
-  brand, and approved or rejected each piece of work at its approval gate. I tested the site and its flows myself.
+  programme and page should teach, wrote the founder bio and story, approved the rest of the content, chose the design direction and
+  brand, and approved or rejected each piece of work at its approval gate.
 - **What Claude did:** most of the code (the Python generator, the Worker, the Academy server, Mentor's integration,
   the tests and tools), written to my instructions and changed until I approved it.
 - **How it's controlled:** [`CLAUDE.md`](CLAUDE.md) records the standing rules I gave Claude. Publishing, deploying,

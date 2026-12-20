@@ -83,7 +83,7 @@ sequenceDiagram
   B->>P: pays on the provider's own page (no card data on the site)
   P->>W: signed webhook (paid / failed / refunded / disputed)
   W->>W: verify signature, timestamp, test mode
-  W->>DB: settle order once; enrol; replay changes nothing
+  W->>DB: settle order once, enrol, replay changes nothing
   B->>W: GET /payments/orders/:reference
   W-->>B: state (pending, enrolled, failed)
 ```
@@ -112,7 +112,7 @@ sequenceDiagram
   C->>A: messages.create (official SDK): cached system prompt,<br/>JSON-schema output, effort low, 25 s timeout, 1 retry
   A-->>C: answer + usage
   C-->>M: status, text, follow-ups, tokens, estimated cost
-  M->>DB: count only a complete, substantive answer; otherwise release the reservation
+  M->>DB: count only a complete, substantive answer, otherwise release the reservation
   M-->>B: answer, follow-ups, usage (no text stored anywhere)
 ```
 

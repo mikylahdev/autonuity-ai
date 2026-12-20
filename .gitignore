@@ -31,3 +31,6 @@ node_modules/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Compiled helper binaries (built locally)
+tools/.cache/
